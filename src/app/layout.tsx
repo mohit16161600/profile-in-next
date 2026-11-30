@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
+
+// ponytail: plain next/script instead of @next/third-parties — one less dependency
+// for two tags. Enhanced Measurement in GA4 handles outbound affiliate clicks, so
+// there is nothing to wire up per link.
+const GA_ID = "G-XSGF2K6ZG7";
 
 export const metadata: Metadata = {
   title: "Mohit Koli | Freelance Web Developer, Programmer & Coder",
@@ -200,6 +206,16 @@ export default function RootLayout({
             ]),
           }}
         />
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_ID}');`}
+        </Script>
       </body>
     </html>
   );
