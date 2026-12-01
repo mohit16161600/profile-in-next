@@ -292,7 +292,7 @@ export const CATEGORIES: LanderCategory[] = [
                 },
                 {
                     heading: "Hosting renewal, which is the part that surprises people",
-                    body: "Indian hosting renewal rates run far above the introductory rate. The shared tier commonly used for a WooCommerce store goes from ₹149/mo on a long term to ₹449/mo at renewal, and no coupon or referral code ever applies to a renewal. Work out the four-year total before committing.",
+                    body: "Indian hosting renewal rates run far above the introductory rate. The shared tier commonly used for a WooCommerce store goes from ₹139/mo on a long term to ₹449/mo at renewal, and no coupon or referral code ever applies to a renewal. Work out the four-year total before committing.",
                 },
             ],
             note:
@@ -317,7 +317,7 @@ export const CATEGORIES: LanderCategory[] = [
             },
             {
                 question: "Online store banane me kitna kharcha aata hai?",
-                answer: "Do alag kharche hote hain aur log sirf pehla jodte hain. Ek baar ka build cost, aur phir har saal ka hosting aur domain renewal. India me hosting ka renewal rate intro rate se kaafi zyada hota hai — jo shared plan ₹149/mo pe milta hai, wo renewal pe ₹449/mo ho jaata hai, aur kisi bhi coupon ya referral code ka renewal pe koi asar nahi hota. Isliye pehle saal ka price dekh kar faisla karna galti hai; chaar saal ka total nikaalein.",
+                answer: "Do alag kharche hote hain aur log sirf pehla jodte hain. Ek baar ka build cost, aur phir har saal ka hosting aur domain renewal. India me hosting ka renewal rate intro rate se kaafi zyada hota hai — jo shared plan ₹139/mo pe milta hai, wo renewal pe ₹449/mo ho jaata hai, aur kisi bhi coupon ya referral code ka renewal pe koi asar nahi hota. Isliye pehle saal ka price dekh kar faisla karna galti hai; chaar saal ka total nikaalein.",
             },
             {
                 question: "COD pincode checker kahan lagana chahiye?",
@@ -525,7 +525,7 @@ export const CATEGORIES: LanderCategory[] = [
                 },
                 {
                     heading: "The renewal, every year",
-                    body: "Hosting advertised at ₹149/mo on a four-year term renews at ₹449/mo, and 18% GST is added at checkout. The advertised monthly figure is also a division, not a billing cycle — the full term is one upfront invoice.",
+                    body: "Hosting advertised at ₹139/mo on a four-year term renews at ₹449/mo, and 18% GST is added at checkout. The advertised monthly figure is also a division, not a billing cycle — the full term is one upfront invoice.",
                 },
             ],
             note:
@@ -550,7 +550,7 @@ export const CATEGORIES: LanderCategory[] = [
             },
             {
                 question: "Business website banane me kitna kharcha aata hai?",
-                answer: "Kharcha do hisson me hota hai. Ek, build ka one-time cost — jo is baat pe nirbhar karta hai ki kitne page chahiye aur content kaun likhega. Do, har saal ka domain aur hosting renewal, jise log budget me hi nahi jodte. India me hosting ka renewal intro rate se kaafi upar hota hai: ₹149/mo wala plan renewal pe ₹449/mo, aur 18% GST alag. Jo \"₹149/mo\" likha hota hai wo billing cycle nahi, bhaag hai — poora term ek hi invoice me dena padta hai.",
+                answer: "Kharcha do hisson me hota hai. Ek, build ka one-time cost — jo is baat pe nirbhar karta hai ki kitne page chahiye aur content kaun likhega. Do, har saal ka domain aur hosting renewal, jise log budget me hi nahi jodte. India me hosting ka renewal intro rate se kaafi upar hota hai: ₹139/mo wala plan renewal pe ₹449/mo, aur 18% GST alag. Jo \"₹139/mo\" likha hota hai wo billing cycle nahi, bhaag hai — poora term ek hi invoice me dena padta hai.",
             },
             {
                 question: "Kya website ke liye Hindi page banana chahiye?",
@@ -1085,7 +1085,7 @@ export const CATEGORIES: LanderCategory[] = [
                 },
                 {
                     heading: "Hosting, which is small here",
-                    body: "A brochure-style institute site is static and light. The entry shared tier is enough — ₹149/mo on a long term, renewing at ₹449/mo, plus 18% GST. Only a login area or video hosting changes that requirement.",
+                    body: "A brochure-style institute site is static and light. The entry shared tier is enough — ₹139/mo on a long term, renewing at ₹449/mo, plus 18% GST. Only a login area or video hosting changes that requirement.",
                 },
             ],
             note:
@@ -1227,7 +1227,7 @@ export const CATEGORIES: LanderCategory[] = [
                 },
                 {
                     heading: "Hosting, which is minimal",
-                    body: "A clinic site is static and small. The entry shared tier covers it — ₹149/mo on a long term, ₹449/mo at renewal, plus 18% GST. Live booking may need more, depending on how it is built.",
+                    body: "A clinic site is static and small. The entry shared tier covers it — ₹139/mo on a long term, ₹449/mo at renewal, plus 18% GST. Live booking may need more, depending on how it is built.",
                 },
             ],
             note:
@@ -1369,7 +1369,7 @@ export const CATEGORIES: LanderCategory[] = [
                 },
                 {
                     heading: "Hosting, genuinely small",
-                    body: "A static local site is as light as a site gets. The cheapest shared tier is enough — ₹149/mo on a long term, renewing at ₹449/mo, plus 18% GST. A domain renews yearly on top.",
+                    body: "A static local site is as light as a site gets. The cheapest shared tier is enough — ₹139/mo on a long term, renewing at ₹449/mo, plus 18% GST. A domain renews yearly on top.",
                 },
             ],
             note:
@@ -1390,7 +1390,7 @@ export const CATEGORIES: LanderCategory[] = [
             },
             {
                 question: "Salon ya gym ki website banane me kitna kharcha aata hai?",
-                answer: "Ye is list me sabse chhota build hai — chaar se chhe page. Sabse bada kharcha aksar photography hota hai, aur wo wajib hai. Ek cheez ke liye paisa dena worth hai: price khud update kar paane ki suvidha, kyunki rate badalte hain aur purani price list nuksaan karti hai. Hosting bohot kam padti hai — ₹149/mo wala plan kaafi hai, par renewal ₹449/mo hai, GST alag.",
+                answer: "Ye is list me sabse chhota build hai — chaar se chhe page. Sabse bada kharcha aksar photography hota hai, aur wo wajib hai. Ek cheez ke liye paisa dena worth hai: price khud update kar paane ki suvidha, kyunki rate badalte hain aur purani price list nuksaan karti hai. Hosting bohot kam padti hai — ₹139/mo wala plan kaafi hai, par renewal ₹449/mo hai, GST alag.",
             },
             {
                 question: "How many pages does a local business website need?",

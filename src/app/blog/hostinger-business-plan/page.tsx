@@ -5,16 +5,18 @@ import ShareButtons from "@/components/ShareButtons";
 import RelatedPosts from "@/components/RelatedPosts";
 
 const REFERRAL_URL = "https://www.hostinger.com/in/pricing?REFERRALCODE=mohitkoli";
-// Direct cart link for THIS plan (Unlimited, 48-month term = the ₹199.20/mo figure quoted here)
+// Direct cart link for THIS plan (Unlimited, 48-month term = the ₹159.20/mo figure quoted here)
 const CART_UNLIMITED_48 = "https://www.hostinger.com/in/cart?product=hosting%3Ahostinger_business&period=48&referral_type=cart_link&REFERRALCODE=mohitkoli&referral_id=01a06612-ac18-72fd-adc3-4fce44121064";
 const CANONICAL = "https://mohitkoli.in/blog/hostinger-business-plan";
 const IMAGE = "https://mohitkoli.in/assets/blog/hostinger-business-plan.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
+// Prices re-verified on Hostinger India's own pricing page; bump both on every price sweep.
+const MODIFIED = "2026-11-30T00:00:00.000Z";
 
 export const metadata: Metadata = {
     title: "Hostinger Business Plan 2026: It’s Now Called Unlimited",
     description:
-        "Business is now Unlimited at ₹249/mo — and it renews at ₹649. What actually changed, who should skip it, and when Premium is genuinely enough.",
+        "Business is now Unlimited at ₹199/mo — and it renews at ₹649. What actually changed, who should skip it, and when Premium is genuinely enough.",
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
     // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -37,11 +39,11 @@ export const metadata: Metadata = {
     openGraph: {
         title: "Hostinger Business Plan 2026: It’s Now Called Unlimited",
         description:
-            "Business was renamed Unlimited in July 2026. What changed, the real ₹199.20/mo price, and whether it's still the plan to buy.",
+            "Business was renamed Unlimited in July 2026. What changed, the real ₹159.20/mo price, and whether it's still the plan to buy.",
         url: CANONICAL,
         type: "article",
         publishedTime: PUBLISHED,
-        modifiedTime: PUBLISHED,
+        modifiedTime: MODIFIED,
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Hostinger Business plan renamed to Unlimited in 2026" }],
     },
     twitter: {
@@ -53,17 +55,17 @@ export const metadata: Metadata = {
 };
 
 /**
- * Prices read off Hostinger India's pricing page on 24 Aug 2026 with the referral code
- * applied. The code takes exactly 20% off the live sale price (₹249 -> ₹199.20).
+ * Prices read off Hostinger India's pricing page on 30 Nov 2026 with the referral code
+ * applied. The code takes exactly 20% off the live sale price (₹199 -> ₹159.20).
  */
 const COMPARE = [
     {
-        name: "Premium", sale: "₹149", referral: "₹119.20", renews: "₹449",
+        name: "Premium", sale: "₹139", referral: "₹111.20", renews: "₹449",
         sites: "3", storage: "20 GB SSD", backups: "Weekly", cdn: false, ecom: false,
         ai: false, node: false, priority: false, mail: "2 per site",
     },
     {
-        name: "Unlimited", sale: "₹249", referral: "₹199.20", renews: "₹649",
+        name: "Unlimited", sale: "₹199", referral: "₹159.20", renews: "₹649",
         sites: "Unlimited", storage: "50 GB NVMe", backups: "Daily + easy restore", cdn: true, ecom: true,
         ai: true, node: true, priority: true, mail: "Unlimited", highlight: true,
     },
@@ -86,13 +88,13 @@ const CHANGES = [
 
 const FAQ = [
     { q: "Does Hostinger still have a Business plan?", a: "Not under that name on the main hosting pages. Since July 2026 the plan is sold as Unlimited, which is a rebrand of Business rather than a new product. Business is still offered on a few select landing pages such as the Website Builder pages, so you may occasionally still see the old name floating around." },
-    { q: "What is the Hostinger Business plan price in India?", a: "The plan that replaced it — Unlimited — is ₹249/mo on the 48-month term, which becomes ₹199.20/mo once a referral code is applied. That's ₹9,561.60 charged upfront for the full four years, against a regular price of ₹33,552. It renews at ₹649/mo." },
+    { q: "What is the Hostinger Business plan price in India?", a: "The plan that replaced it — Unlimited — is ₹199/mo on the 48-month term, which becomes ₹159.20/mo once a referral code is applied. That's ₹7,641.60 charged upfront for the full four years, against a regular price of ₹33,552. It renews at ₹649/mo." },
     { q: "What happens to my existing Hostinger Business plan?", a: "Nothing. Existing Business customers keep their plan and their existing limits — Hostinger didn't migrate anyone off it. You carry on exactly as before, and your renewal terms are the ones you originally agreed to. The rename only affects what new customers can buy." },
     { q: "Is Unlimited the same as the old Business plan?", a: "Broadly yes, with some upgrades. It keeps the NVMe storage, daily backups, CDN and priority support that made Business worth buying, and adds unlimited websites, unlimited mailboxes for the first year, 15 Horizons AI credits and free AI email marketing for a year. The one restriction added is that you can't downgrade an Unlimited plan to a lower tier." },
     { q: "Hostinger Business vs Premium — which should I buy?", a: "Unlimited (formerly Business) for ₹80/mo more than Premium, in almost every case. That ₹80 buys NVMe storage instead of SSD, daily backups instead of weekly, a CDN, integrated ecommerce, Node.js support and priority support. Premium only wins if you genuinely run one small brochure site and never will need those." },
     { q: "Is the Hostinger Business plan good for WooCommerce?", a: "Yes — it's the entry point where a store starts making sense. NVMe keeps admin pages and checkout responsive under load, integrated ecommerce is included, and daily backups mean a broken plugin update is a ten-minute problem rather than a disaster. Premium can technically run WooCommerce but will feel slow as the catalogue grows." },
     { q: "What does 'unlimited websites' actually mean?", a: "It means no hard cap on how many sites you add, subject to Hostinger's fair usage policy. It does not mean unlimited resources — all those sites share the same 50 GB of NVMe storage and the plan's CPU and memory allocation. Ten small brochure sites are fine. Ten busy stores are not." },
-    { q: "What is the renewal price?", a: "Unlimited renews at ₹649/mo against the ₹249 promotional rate — roughly 2.6x. Buying the 48-month term is how you delay that for four years, which is exactly why the long term carries the advertised price. Put a reminder in your calendar six weeks before the term ends." },
+    { q: "What is the renewal price?", a: "Unlimited renews at ₹649/mo against the ₹199 promotional rate — roughly 3.3x. Buying the 48-month term is how you delay that for four years, which is exactly why the long term carries the advertised price. Put a reminder in your calendar six weeks before the term ends." },
     { q: "Can I upgrade from Premium to Unlimited later?", a: "Yes, upgrading inside hPanel is straightforward and you pay the difference for the remaining term. What you can't do is go the other way — Hostinger doesn't allow downgrading an Unlimited plan. Buy the tier you need rather than assuming you can step back down." },
     { q: "Does the Business plan include a free domain?", a: "Yes. Unlimited includes a domain free for the first year, along with free SSL, a free CDN and free website migration. From year two the domain renews at standard registry rates, so budget roughly ₹1,000-₹1,400 for a .com in your second year." },
     { q: "How many email accounts do I get?", a: "Unlimited mailboxes per website, free for the first year — one of the genuine upgrades over the old Business plan, which capped the number. After year one, email moves to Hostinger's standard pricing, so check that rate before you build a workflow around fifty mailboxes." },
@@ -107,7 +109,7 @@ const jsonLd = [
         description: "Hostinger renamed Business to Unlimited in July 2026. What changed, the real price, and whether it's still the right plan.",
         image: IMAGE,
         datePublished: PUBLISHED,
-        dateModified: PUBLISHED,
+        dateModified: MODIFIED,
         author: {
             "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile",
             jobTitle: "Senior Full Stack Developer",
@@ -178,7 +180,7 @@ export default function HostingerBusinessPlan() {
                             You went looking for Hostinger&apos;s Business plan and it isn&apos;t there. You&apos;re not
                             imagining it — in July 2026 they renamed it <strong className="text-white">Unlimited</strong>.
                             Same plan underneath, a few things added, and right now it&apos;s{" "}
-                            <strong className="text-white">₹199.20/mo</strong> with a referral code instead of ₹249.
+                            <strong className="text-white">₹159.20/mo</strong> with a referral code instead of ₹199.
                         </p>
                         <p className="mt-4 text-lg text-gray-300 leading-8">
                             Here&apos;s the full story: what actually changed, what every plan costs, and whether this is
@@ -196,7 +198,7 @@ export default function HostingerBusinessPlan() {
                     <p className="mb-10 text-sm text-gray-500 border-l-2 border-primary-500/40 pl-4">
                         This article has affiliate links. If you buy through one I earn a commission at no extra cost to
                         you — and the referral code knocks 20% off your price, so it cuts both ways. Every number here was
-                        read off Hostinger India&apos;s pricing page on 24 August 2026 with the code applied. Hosting
+                        read off Hostinger India&apos;s pricing page on 30 November 2026 with the code applied. Hosting
                         prices move; check at checkout.
                     </p>
 
@@ -217,14 +219,14 @@ export default function HostingerBusinessPlan() {
                         <p className="text-xs uppercase tracking-[0.25em] text-emerald-400 mb-3">What it costs today</p>
                         <div className="flex flex-wrap items-baseline gap-4 mb-4">
                             <span className="text-gray-500 line-through text-2xl">₹699</span>
-                            <span className="text-4xl font-bold text-white">₹199.20</span>
+                            <span className="text-4xl font-bold text-white">₹159.20</span>
                             <span className="text-gray-400">/mo</span>
                             <span className="text-sm font-semibold text-emerald-400 uppercase tracking-wider">72% off</span>
                         </div>
                         <p className="text-gray-300 leading-8 mb-6">
-                            The sale price is ₹249/mo. A referral code takes another 20% off that, landing at{" "}
-                            <strong className="text-white">₹199.20/mo</strong> on the 48-month term — that&apos;s{" "}
-                            <strong className="text-white">₹9,561.60 paid upfront</strong> for four years, against a regular
+                            The sale price is ₹199/mo. A referral code takes another 20% off that, landing at{" "}
+                            <strong className="text-white">₹159.20/mo</strong> on the 48-month term — that&apos;s{" "}
+                            <strong className="text-white">₹7,641.60 paid upfront</strong> for four years, against a regular
                             price of ₹33,552. Yes, upfront. I&apos;ll come back to that, because it matters.
                         </p>
                         <Cta label="Check This Price Yourself →" note="Opens with the code applied — look for the 'Referral code applied' badge" />
@@ -340,7 +342,7 @@ export default function HostingerBusinessPlan() {
                         <div className="rounded-2xl border border-purple-500/30 bg-gradient-to-br from-purple-900/25 to-indigo-900/15 p-7">
                             <h3 className="text-xl font-bold text-white mb-3">Decided it&apos;s the Business tier?</h3>
                             <p className="text-gray-300 leading-8 mb-5">
-                                ₹199.20/mo with the code, free domain for year one, and 30 days to change your mind if
+                                ₹159.20/mo with the code, free domain for year one, and 30 days to change your mind if
                                 you&apos;re wrong about it.
                             </p>
                             <Cta label="Get Unlimited at 72% Off →" href={CART_UNLIMITED_48} note="Opens the Unlimited cart with the discount already applied" />
@@ -408,7 +410,7 @@ export default function HostingerBusinessPlan() {
                                 <p className="text-gray-300 leading-8">
                                     Buy this tier. Not because the store needs it on day one — it doesn&apos;t — but because
                                     the day it does, you&apos;ll be mid-sale with a slow checkout and no recent backup.
-                                    NVMe plus daily backups plus integrated ecommerce for ₹199.20/mo is the cheapest version
+                                    NVMe plus daily backups plus integrated ecommerce for ₹159.20/mo is the cheapest version
                                     of &ldquo;I don&apos;t want to think about this.&rdquo;
                                 </p>
                             </div>
@@ -424,7 +426,7 @@ export default function HostingerBusinessPlan() {
                                 <h3 className="text-lg font-bold text-white mb-2">You have one blog with modest traffic</h3>
                                 <p className="text-gray-300 leading-8">
                                     Don&apos;t buy this tier.{" "}
-                                    <Link href="/blog/hostinger-plans-pricing-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Premium at ₹119.20/mo</Link>{" "}
+                                    <Link href="/blog/hostinger-plans-pricing-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Premium at ₹111.20/mo</Link>{" "}
                                     is genuinely enough, and you can upgrade in about two minutes the day it isn&apos;t.
                                     I&apos;d rather you spend the ₹80 difference on anything else.
                                 </p>
@@ -436,8 +438,8 @@ export default function HostingerBusinessPlan() {
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">The upfront thing, and the four-year maths</h2>
                         <p className="text-gray-300 leading-8 mb-5">
-                            ₹199.20/mo is not a monthly bill. Hostinger charges the whole term at once — so it&apos;s{" "}
-                            <strong className="text-white">₹9,561.60 today</strong>, and the monthly figure is just that
+                            ₹159.20/mo is not a monthly bill. Hostinger charges the whole term at once — so it&apos;s{" "}
+                            <strong className="text-white">₹7,641.60 today</strong>, and the monthly figure is just that
                             total divided by 48. Their pricing page says so plainly, but the big number on the card is the
                             monthly one, so it&apos;s worth repeating.
                         </p>
@@ -449,8 +451,8 @@ export default function HostingerBusinessPlan() {
                                 <tbody className="text-gray-300">
                                     <tr className="border-t border-white/5">
                                         <td className="p-4 font-medium text-white">48-month term, code applied</td>
-                                        <td className="p-4">₹199.20/mo locked</td>
-                                        <td className="p-4 font-semibold text-emerald-300">₹9,561.60</td>
+                                        <td className="p-4">₹159.20/mo locked</td>
+                                        <td className="p-4 font-semibold text-emerald-300">₹7,641.60</td>
                                     </tr>
                                     <tr className="border-t border-white/5">
                                         <td className="p-4 font-medium text-white">Short term, then renew</td>
@@ -468,9 +470,9 @@ export default function HostingerBusinessPlan() {
                             <Link href="/blog/hostinger-renewal-price-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">renewal price guide</Link>.
                         </p>
                         <div className="rounded-2xl border border-emerald-500/30 bg-emerald-500/[0.07] p-7">
-                            <h3 className="text-xl font-bold text-white mb-3">Lock the ₹199.20 rate for four years</h3>
+                            <h3 className="text-xl font-bold text-white mb-3">Lock the ₹159.20 rate for four years</h3>
                             <p className="text-gray-300 leading-8 mb-5">
-                                ₹9,561.60 upfront instead of roughly ₹28,000 the slow way. Free domain, free SSL, free
+                                ₹7,641.60 upfront instead of roughly ₹28,000 the slow way. Free domain, free SSL, free
                                 migration, 30-day refund window.
                             </p>
                             <Cta label="Compare Hostinger Plans →" note="Referral discount applies automatically — no code to type" />
@@ -495,7 +497,7 @@ export default function HostingerBusinessPlan() {
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">Four ways people overpay for this plan</h2>
                         <ul className="space-y-4 text-gray-300 leading-8 list-disc list-inside">
-                            <li><strong className="text-white">Not opening it through a referral link.</strong> That&apos;s ₹249 instead of ₹199.20 — around ₹2,390 over four years, for nothing.</li>
+                            <li><strong className="text-white">Not opening it through a referral link.</strong> That&apos;s ₹199 instead of ₹159.20 — around ₹1,910 over four years, for nothing.</li>
                             <li><strong className="text-white">Leaving the checkout add-ons ticked.</strong> Hostinger pre-selects extras. This is where a good deal quietly turns average. Untick everything you didn&apos;t come for.</li>
                             <li><strong className="text-white">Buying a 12-month term to &ldquo;try it.&rdquo;</strong> You get 30 days to decide anyway. A short term just means renewing at ₹649 sooner.</li>
                             <li><strong className="text-white">Forgetting the renewal date.</strong> Four years is long enough to forget completely. Set the calendar reminder the same day you buy.</li>
@@ -504,12 +506,12 @@ export default function HostingerBusinessPlan() {
 
                     {/* How to get it + CTA #4 */}
                     <section className="mb-12">
-                        <h2 className="text-3xl font-bold text-white mb-4">How to get ₹199.20 instead of ₹249</h2>
+                        <h2 className="text-3xl font-bold text-white mb-4">How to get ₹159.20 instead of ₹199</h2>
                         <ol className="space-y-3 text-gray-300 leading-8 list-decimal list-inside mb-6">
                             <li>Open Hostinger India <strong className="text-white">through a referral link</strong> — the 20% only applies that way.</li>
                             <li>Check the <strong className="text-white">&ldquo;Referral code applied&rdquo;</strong> badge is showing above the plan cards.</li>
                             <li>Pick the <strong className="text-white">48-month term</strong> — that&apos;s where the advertised rate comes from.</li>
-                            <li>Choose <strong className="text-white">Unlimited</strong>, the plan that was Business. Confirm it reads ₹199.20/mo.</li>
+                            <li>Choose <strong className="text-white">Unlimited</strong>, the plan that was Business. Confirm it reads ₹159.20/mo.</li>
                             <li><strong className="text-white">Untick the pre-selected extras.</strong></li>
                             <li>Claim the free domain, then set that renewal reminder.</li>
                         </ol>
@@ -520,7 +522,7 @@ export default function HostingerBusinessPlan() {
                             and the entry-level{" "}
                             <Link href="/blog/hostinger-55-per-month-offer" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">₹55/mo offer</Link>.
                         </p>
-                        <Cta label="Start Your Website With Hostinger →" href={CART_UNLIMITED_48} note="₹199.20/mo · Free domain · 30-day money-back" />
+                        <Cta label="Start Your Website With Hostinger →" href={CART_UNLIMITED_48} note="₹159.20/mo · Free domain · 30-day money-back" />
                     </section>
 
                     {/* FAQ */}
@@ -546,13 +548,13 @@ export default function HostingerBusinessPlan() {
                             along for the ride, and the lower tiers simply don&apos;t offer either.
                         </p>
                         <p className="text-gray-300 leading-8 mb-6">
-                            At ₹199.20/mo with a referral code, this is the plan I&apos;d point most people at — a store, a
+                            At ₹159.20/mo with a referral code, this is the plan I&apos;d point most people at — a store, a
                             business site, or anyone juggling more than one project. Buy the long term, untick the add-ons,
                             diary the renewal. Skip it only if you genuinely run one small blog, in which case Premium does
                             the job for less and you can upgrade later.
                         </p>
                         <div className="rounded-2xl border border-purple-500/30 bg-gradient-to-br from-purple-900/30 to-indigo-900/20 p-8">
-                            <h3 className="text-2xl font-bold text-white mb-3">Get the Business tier at ₹199.20/mo</h3>
+                            <h3 className="text-2xl font-bold text-white mb-3">Get the Business tier at ₹159.20/mo</h3>
                             <p className="text-gray-300 leading-8 mb-6">
                                 Unlimited websites, 50 GB NVMe, daily backups, free CDN, integrated ecommerce, Node.js,
                                 priority support, and a free domain for year one. 30-day money-back guarantee, free

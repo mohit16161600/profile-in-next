@@ -104,7 +104,7 @@ const PLANS = VPS_PLANS.map((p) => ({
 const FAQ = [
     {
         q: "How much does Hostinger VPS cost in India?",
-        a: "On the current sale, KVM 1 is ₹599/mo, KVM 2 is ₹799/mo, KVM 4 is ₹1,099/mo and KVM 8 is ₹2,199/mo. Those rates require paying the full term upfront and apply to your first purchase only — the plans renew at ₹999, ₹1,199, ₹2,399 and ₹4,399 per month respectively. Prices verified on Hostinger's India VPS page in September 2026.",
+        a: "On the current sale, KVM 1 is ₹599/mo, KVM 2 is ₹779/mo, KVM 4 is ₹1,099/mo and KVM 8 is ₹2,199/mo. Those rates require paying the full term upfront and apply to your first purchase only — the plans renew at ₹999, ₹1,199, ₹2,399 and ₹4,399 per month respectively. Prices verified on Hostinger's India VPS page on 30 November 2026.",
     },
     {
         q: "How much is Hostinger VPS for one year?",
@@ -342,7 +342,7 @@ export default function HostingerKvmVpsPlans() {
                         <ul className="space-y-3 text-gray-300 leading-7">
                             <li>
                                 <strong className="text-white">Buying your first production VPS?</strong> KVM 2 at
-                                ₹799/mo. Two cores and 8 GB is the smallest box I would put a real app on.
+                                ₹779/mo. Two cores and 8 GB is the smallest box I would put a real app on.
                             </li>
                             <li>
                                 <strong className="text-white">Want the best value in the range?</strong> KVM 4 at
@@ -365,7 +365,7 @@ export default function HostingerKvmVpsPlans() {
                     <section className="mb-14">
                         <div className="grid gap-4 md:grid-cols-3 mb-6">
                             {[
-                                ["Best budget pick", "KVM 2", "₹799/mo · 2 vCPU · 8 GB RAM — the realistic floor for a production app."],
+                                ["Best budget pick", "KVM 2", "₹779/mo · 2 vCPU · 8 GB RAM — the realistic floor for a production app."],
                                 ["Best overall value", "KVM 4", "₹1,099/mo · 4 vCPU · 16 GB RAM — the biggest discount in the range."],
                                 ["Best for scale", "KVM 8", "₹2,199/mo · 8 vCPU · 32 GB RAM — for heavy databases and many services."],
                             ].map(([label, plan, why]) => (

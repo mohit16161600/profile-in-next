@@ -17,7 +17,7 @@ const CANONICAL = "https://mohitkoli.in/blog/hostinger-business-email-price-indi
 const IMAGE = "https://mohitkoli.in/assets/blog/hostinger-domain-price-india-2026.png";
 const TITLE = "Hostinger Business Email ₹23/mo: 84% Off Ka Hisaab";
 const DESCRIPTION =
-    "name@apnibrand.com sirf ₹23.20/mo par. Teeno plan ka storage, renewal rate, aur kitni GB aapko sach me chahiye — bina bakwaas ke. Sept 2026 verified.";
+    "name@apnibrand.com sirf ₹23.20/mo par. Teeno plan ka storage, renewal rate, aur kitni GB aapko sach me chahiye — bina bakwaas ke. Nov 2026 verified.";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -80,7 +80,7 @@ const PLANS = EMAIL_PLANS.map((p) => ({ ...PLAN_COPY[p.name], ...p, code: priceW
 const FAQ = [
     {
         q: "Hostinger business email ka price kitna hai India me?",
-        a: "Starter ₹29/mo, Standard ₹49/mo aur Premium ₹79/mo hai — per mailbox, 48-month term par. Referral code lagane par yahi ₹23.20, ₹39.20 aur ₹63.20 ho jaata hai. Renewal par ₹69, ₹119 aur ₹179 per month ho jaate hain. Prices 20 September 2026 ko Hostinger ke India business email page se check kiye gaye, GST alag hai.",
+        a: "Starter ₹29/mo, Standard ₹49/mo aur Premium ₹79/mo hai — per mailbox, 48-month term par. Referral code lagane par yahi ₹23.20, ₹39.20 aur ₹63.20 ho jaata hai. Renewal par ₹69, ₹119 aur ₹179 per month ho jaate hain. Prices 30 November 2026 ko Hostinger ke India business email page se check kiye gaye, GST alag hai.",
     },
     {
         q: "Price per mailbox hai ya poore domain ka?",

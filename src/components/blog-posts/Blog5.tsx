@@ -78,7 +78,7 @@ const plans = [
     name: "KVM 2",
     type: "Growth",
     desc: "Better for business websites and small production apps",
-    price: "₹799/mo",
+    price: "₹779/mo",
     renews: "renews ₹1,199/mo",
     cpu: "2 vCPU",
     ram: "8 GB RAM",
@@ -156,7 +156,7 @@ export default function Blog5() {
         <ul className="list-disc list-inside text-gray-300 space-y-3">
           <li><strong>Best for:</strong> developers, agencies, WordPress power users, ecommerce projects, learning server management</li>
           <li><strong>Less ideal for:</strong> users who want fully managed enterprise hosting with zero server responsibility</li>
-          <li><strong>Best overall value:</strong> KVM 2 at ₹799/mo — 8 GB RAM and 100 GB NVMe hits the sweet spot for most production sites</li>
+          <li><strong>Best overall value:</strong> KVM 2 at ₹779/mo — 8 GB RAM and 100 GB NVMe hits the sweet spot for most production sites</li>
           <li><strong>Prices checked August 2026:</strong> KVM 1 ₹599, KVM 2 ₹799, KVM 4 ₹1,099, KVM 8 ₹2,199 per month on the promotional term — renewals run roughly 1.7-2.2× higher, so factor that in before you commit</li>
         </ul>
       </section>

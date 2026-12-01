@@ -88,7 +88,7 @@ const jsonLd = [
             "GoDaddy renewal price in India 2026: .com renews at ₹1,599/yr and hosting jumps 2–4× (Economy ₹219 → ₹599). Check your real cost before you pay.",
         image: "https://mohitkoli.in/assets/blog/godaddy-renewal-price-increase-india.png",
         datePublished: "2026-08-09T00:00:00.000Z",
-        dateModified: "2026-09-13T00:00:00.000Z",
+        dateModified: "2026-11-30T00:00:00.000Z",
         author: {
             "@type": "Person",
             name: "Mohit Koli",
@@ -147,7 +147,7 @@ export default function GodaddyRenewalPrice() {
                         </ol>
                     </nav>
 
-                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Problem Solver · Updated September 13, 2026</p>
+                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Problem Solver · Updated November 30, 2026</p>
                     <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
                         GoDaddy Domain Renewal Price in India: Why Your Bill Jumped 2–4× — and What You Can Do About It
                     </h1>
@@ -169,7 +169,7 @@ export default function GodaddyRenewalPrice() {
                         the page, which is no use to a reader who already knows what they want. */}
                     <div className="mb-10 rounded-2xl border border-emerald-500/25 bg-emerald-500/[0.06] p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
                         <div className="mb-4 sm:mb-0">
-                            <p className="font-semibold text-white leading-6">Leaving GoDaddy? Hostinger Premium is ₹149/mo on 48 months</p>
+                            <p className="font-semibold text-white leading-6">Leaving GoDaddy? Hostinger Premium is ₹139/mo on 48 months</p>
                             <p className="mt-1 text-sm text-gray-400 leading-6">Free migration, free domain for a year, and a renewal rate that is not 4x the intro</p>
                         </div>
                         <a
@@ -296,8 +296,8 @@ export default function GodaddyRenewalPrice() {
                                         ["GoDaddy Economy (3-yr term)", "₹219 → ₹599 (2.7×)"],
                                         ["GoDaddy Deluxe (3-yr term)", "₹329 → ₹849 (2.6×)"],
                                         ["GoDaddy Ultimate (3-yr term)", "₹399 → ₹1,099 (2.75×)"],
-                                        ["Escape hatch: Hostinger Premium", "₹149 on 48 months → ₹449"],
-                                        ["Escape hatch: Hostinger Unlimited", "₹249 → ₹649"],
+                                        ["Escape hatch: Hostinger Premium", "₹139 on 48 months → ₹449"],
+                                        ["Escape hatch: Hostinger Unlimited", "₹199 → ₹649"],
                                     ].map(([label, value], i) => (
                                         <tr key={label} className={`border-t border-white/5 ${i % 2 === 0 ? "bg-white/[0.02]" : ""}`}>
                                             <td className="p-4 font-medium text-white">{label}</td>
@@ -345,7 +345,7 @@ export default function GodaddyRenewalPrice() {
                         <div className="space-y-4">
                             {[
                                 ["Scenario 1: Only a domain at GoDaddy", "Compare renewal quotes at 2–3 registrars (always the RENEWAL column, not the transfer offer). If GoDaddy is meaningfully higher, transfer: unlock the domain → copy the EPP/auth code → initiate transfer at the new registrar. Takes 5–7 days, usually adds a year to your registration, zero downtime if DNS stays untouched.", "border-blue-500/40 bg-blue-500/[0.06]"],
-                                ["Scenario 2: Hosting renewal feels too high", "Get your exact renewal quote, then price the SAME specs elsewhere at sale rates. Example: GoDaddy economy renewal vs Hostinger Premium at ₹149/mo (48-month lock) — the switch usually pays for itself in month one. Migration is a weekend job: backup files + DB, restore, repoint DNS.", "border-purple-500/40 bg-purple-500/[0.06]"],
+                                ["Scenario 2: Hosting renewal feels too high", "Get your exact renewal quote, then price the SAME specs elsewhere at sale rates. Example: GoDaddy economy renewal vs Hostinger Premium at ₹139/mo (48-month lock) — the switch usually pays for itself in month one. Migration is a weekend job: backup files + DB, restore, repoint DNS.", "border-purple-500/40 bg-purple-500/[0.06]"],
                                 ["Scenario 3: You want to stay at GoDaddy", "Legit levers: renew multi-year during a sale event, open retention chat and directly ask what offers they can apply, and strip add-ons you don't use before renewing. One offer applied by a retention agent often knocks a real chunk off the invoice — but you have to ask, they never volunteer it.", "border-green-500/40 bg-green-500/[0.06]"],
                             ].map(([title, body, cls]) => (
                                 <div key={title} className={`rounded-2xl border p-6 ${cls}`}>
@@ -461,7 +461,7 @@ export default function GodaddyRenewalPrice() {
                         <div className="rounded-3xl border border-primary-500/40 bg-gradient-to-br from-primary-900/40 to-indigo-900/30 p-8 text-center">
                             <h2 className="text-3xl font-bold text-white mb-3">Done with renewal shocks?</h2>
                             <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
-                                Lock 4 years of Hostinger at the sale price (from ~₹119/mo with the referral stack) — free SSL,
+                                Lock 4 years of Hostinger at the sale price (from ~₹111/mo with the referral stack) — free SSL,
                                 backups and email included, free WordPress migration, 30-day money-back.
                             </p>
                             <a

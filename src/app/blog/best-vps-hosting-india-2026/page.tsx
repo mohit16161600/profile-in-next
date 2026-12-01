@@ -9,7 +9,7 @@ const REFERRAL_URL = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
 const CANONICAL = "https://mohitkoli.in/blog/best-vps-hosting-india-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/best-vps-hosting-india-2026.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
-const UPDATED = "2026-09-07T00:00:00.000Z";
+const UPDATED = "2026-11-30T00:00:00.000Z";
 
 export const metadata: Metadata = {
     title: "Best VPS Hosting India 2026: What 4 Years Really Costs",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
 
 const HOSTINGER_KVM = [
     { plan: "KVM 1", price: "₹599", renewal: "₹999", cpu: "1 vCPU", ram: "4 GB", disk: "50 GB NVMe", bw: "4 TB" },
-    { plan: "KVM 2", price: "₹799", renewal: "₹1,199", cpu: "2 vCPU", ram: "8 GB", disk: "100 GB NVMe", bw: "8 TB" },
+    { plan: "KVM 2", price: "₹779", renewal: "₹1,199", cpu: "2 vCPU", ram: "8 GB", disk: "100 GB NVMe", bw: "8 TB" },
     { plan: "KVM 4", price: "₹1,099", renewal: "₹2,399", cpu: "4 vCPU", ram: "16 GB", disk: "200 GB NVMe", bw: "16 TB" },
     { plan: "KVM 8", price: "₹2,199", renewal: "₹4,399", cpu: "8 vCPU", ram: "32 GB", disk: "400 GB NVMe", bw: "32 TB" },
 ];
@@ -79,12 +79,12 @@ const KVM_CARDS = [
     },
     {
         plan: "KVM 2",
-        price: "₹799",
+        price: "₹779",
         was: "₹2,099",
         off: "62% off",
         renewal: "₹1,199",
         specs: "2 vCPU · 8 GB RAM · 100 GB NVMe · 8 TB bandwidth",
-        gst: "₹943 with 18% GST",
+        gst: "₹919 with 18% GST",
         who: "A WooCommerce store up to roughly a thousand products, or two or three real sites that must not slow each other down. The second vCPU is what makes checkout feel different.",
         cta: "Get KVM 2",
     },
@@ -114,7 +114,7 @@ const KVM_CARDS = [
 
 const GST_ROWS = [
     ["KVM 1", "₹599", "₹707", "₹999", "₹1,179"],
-    ["KVM 2", "₹799", "₹943", "₹1,199", "₹1,415"],
+    ["KVM 2", "₹779", "₹919", "₹1,199", "₹1,415"],
     ["KVM 4", "₹1,099", "₹1,297", "₹2,399", "₹2,831"],
     ["KVM 8", "₹2,199", "₹2,595", "₹4,399", "₹5,191"],
 ];
@@ -132,7 +132,7 @@ const SIZING = [
     ["1 GB", "A static site, a small API, a learning box, a bot. Nothing with MySQL under real load.", "Not sold by Hostinger — this is DigitalOcean $6 or Vultr $5 territory."],
     ["2 GB", "WordPress with light traffic. But WordPress plus MySQL plus Redis plus Nginx on 2GB is permanent memory pressure, and the kernel kills MySQL first.", "DigitalOcean $12, or step up."],
     ["4 GB", "A real WordPress site, or a Node/Next.js app with PM2 and a database on the same box.", "KVM 1 — ₹599/mo"],
-    ["8 GB", "WooCommerce up to roughly a thousand products, or a handful of client sites on one server.", "KVM 2 — ₹799/mo"],
+    ["8 GB", "WooCommerce up to roughly a thousand products, or a handful of client sites on one server.", "KVM 2 — ₹779/mo"],
     ["16 GB", "Large stores, heavy concurrent checkout traffic, or a Docker stack with a database and a queue worker.", "KVM 4 — ₹1,099/mo"],
     ["32 GB", "Measured need only. If you cannot point at the graph that justifies it, you do not need it yet.", "KVM 8 — ₹2,199/mo"],
 ];
@@ -148,7 +148,7 @@ const FAQ = [
     },
     {
         q: "Is 2GB of RAM enough to run WordPress or WooCommerce on a VPS?",
-        a: "For a low-traffic WordPress blog, 2GB is workable. For WooCommerce it is not. Cart, checkout and account pages cannot be page-cached, so every one of them hits PHP and MySQL directly, and 2GB running Nginx, PHP-FPM, MySQL and Redis together sits close to the ceiling all day. Start a store at 8GB — Hostinger KVM 2 at ₹799/month — and treat 4GB as the floor for anything transactional.",
+        a: "For a low-traffic WordPress blog, 2GB is workable. For WooCommerce it is not. Cart, checkout and account pages cannot be page-cached, so every one of them hits PHP and MySQL directly, and 2GB running Nginx, PHP-FPM, MySQL and Redis together sits close to the ceiling all day. Start a store at 8GB — Hostinger KVM 2 at ₹779/month — and treat 4GB as the floor for anything transactional.",
     },
     {
         q: "Does Hostinger have a VPS data centre in India?",
@@ -200,7 +200,7 @@ const FAQ = [
     },
     {
         q: "What is the VPS renewal price at Hostinger?",
-        a: "KVM 1 renews at ₹999/month against a ₹599 intro rate, KVM 2 at ₹1,199 against ₹799, KVM 4 at ₹2,399 against ₹1,099, and KVM 8 at ₹4,399 against ₹2,199 — all before 18% GST. The shape matters: KVM 1 rises by about two-thirds, but KVM 4 more than doubles. The bigger the plan, the more the long term decides whether it was a good buy.",
+        a: "KVM 1 renews at ₹999/month against a ₹599 intro rate, KVM 2 at ₹1,199 against ₹779, KVM 4 at ₹2,399 against ₹1,099, and KVM 8 at ₹4,399 against ₹2,199 — all before 18% GST. The shape matters: KVM 1 rises by about two-thirds, but KVM 4 more than doubles. The bigger the plan, the more the long term decides whether it was a good buy.",
     },
     {
         q: "Can I run WordPress on a VPS?",
@@ -353,7 +353,7 @@ export default function BestVpsHostingIndia() {
                             get, and the renewal rate that never makes it into anyone else&apos;s comparison table.
                         </p>
                         <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-gray-400">
-                            <span>By Mohit Koli</span><span>•</span><span>Updated September 7, 2026</span><span>•</span><span>20 min read</span>
+                            <span>By Mohit Koli</span><span>•</span><span>Updated November 30, 2026</span><span>•</span><span>20 min read</span>
                         </div>
                     </header>
 
@@ -392,7 +392,7 @@ export default function BestVpsHostingIndia() {
                             <li><strong className="text-white">Best infrastructure:</strong> DigitalOcean — from $4/mo, mature API, snapshots, proper docs, a Bangalore region and no renewal cliff.</li>
                             <li><strong className="text-white">Cheapest entry:</strong> Vultr — Cloud Compute from $5/mo, hourly billing, and three Indian locations (Mumbai, Delhi NCR, Bangalore).</li>
                             <li><strong className="text-white">Best if you don&apos;t want to be a sysadmin:</strong> Cloudways — managed layer on top of DO/Vultr, from $11/mo, with a 3-day trial that needs no card.</li>
-                            <li><strong className="text-white">Don&apos;t buy a VPS at all</strong> if you run one WordPress blog. <Link href="/blog/hostinger-plans-pricing-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Shared hosting from ₹149/mo</Link> is genuinely enough.</li>
+                            <li><strong className="text-white">Don&apos;t buy a VPS at all</strong> if you run one WordPress blog. <Link href="/blog/hostinger-plans-pricing-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Shared hosting from ₹139/mo</Link> is genuinely enough.</li>
                         </ul>
                     </section>
 
@@ -848,7 +848,7 @@ export default function BestVpsHostingIndia() {
                         <div className="rounded-2xl border border-emerald-500/25 bg-emerald-500/[0.06] p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
                             <div className="mb-4 sm:mb-0">
                                 <p className="font-semibold text-white leading-6">Sized it up and landed on 8GB?</p>
-                                <p className="mt-1 text-sm text-gray-400 leading-6">KVM 2 — ₹799/mo, 2 vCPU, 8 GB RAM, 100 GB NVMe. ₹943 with GST.</p>
+                                <p className="mt-1 text-sm text-gray-400 leading-6">KVM 2 — ₹779/mo, 2 vCPU, 8 GB RAM, 100 GB NVMe. ₹919 with GST.</p>
                             </div>
                             <a href={REFERRAL_URL} target="_blank" rel="nofollow sponsored noopener"
                                className="inline-block shrink-0 bg-gradient-to-r from-purple-600 to-indigo-500 hover:from-purple-500 hover:to-indigo-400 text-white font-bold px-6 py-3 rounded-xl transition-all shadow-lg shadow-purple-900/30 hover:scale-[1.02] whitespace-nowrap">
@@ -873,7 +873,7 @@ export default function BestVpsHostingIndia() {
                         </ul>
                         <p className="text-gray-300 leading-8 mb-4">
                             Now the other side, argued properly, because most VPS articles will not. Hostinger&apos;s
-                            Premium shared plan is ₹149/month and Unlimited is ₹249/month, and either is genuinely enough
+                            Premium shared plan is ₹139/month and Unlimited is ₹199/month, and either is genuinely enough
                             for a blog or a small business site — with someone else handling the patching. Cloud Startup at
                             ₹599/month costs exactly the same as KVM 1 while being fully managed. If what you want is
                             &ldquo;my site should be faster&rdquo; rather than &ldquo;I need to install something&rdquo;, a
@@ -1070,7 +1070,7 @@ export default function BestVpsHostingIndia() {
                         <h2 className="text-3xl font-bold text-white mb-6">Which one should you buy?</h2>
                         <div className="grid gap-5 md:grid-cols-2">
                             {[
-                                ["You want the most RAM for your rupee", "Hostinger KVM 1 or KVM 2. 4–8GB of RAM at ₹599–₹799/mo with rupee billing, a Mumbai region and a free domain for year one is not matched by anyone here. Budget for the renewal from day one."],
+                                ["You want the most RAM for your rupee", "Hostinger KVM 1 or KVM 2. 4–8GB of RAM at ₹599–₹779/mo with rupee billing, a Mumbai region and a free domain for year one is not matched by anyone here. Budget for the renewal from day one."],
                                 ["You are a developer building something real", "DigitalOcean. The API, snapshots, hourly billing and documentation are worth the premium, and the price never changes at renewal — which is worth more over four years than most people calculate."],
                                 ["You want to test before you commit", "Vultr or DigitalOcean, billed hourly — a proper 48-hour trial costs less than a coffee. Or Cloudways, whose 3-day trial needs no credit card at all."],
                                 ["You want VPS performance but hate server admin", "Cloudways from $11/mo, or Hostinger Cloud Startup at ₹599/mo if you would rather stay in rupees. You are paying for the thing you do not want to do."],

@@ -59,7 +59,7 @@ const FAQ = [
     },
     {
         q: "What is the cheapest Hostinger plan in India right now?",
-        a: "Single, at ₹69/mo on the 48-month term (83% off ₹399), which drops to ₹55.20/mo once the extra 20% is applied. It hosts one website on 10 GB SSD and renews at ₹289/mo. If you need more than one site or a free domain, Premium at ₹119.20/mo after the extra discount is the realistic starting point instead.",
+        a: "Single, at ₹69/mo on the 48-month term (83% off ₹399), which drops to ₹55.20/mo once the extra 20% is applied. It hosts one website on 10 GB SSD and renews at ₹289/mo. If you need more than one site or a free domain, Premium at ₹111.20/mo after the extra discount is the realistic starting point instead.",
     },
     {
         q: "Can I use two Hostinger coupon codes on one order?",
@@ -71,11 +71,11 @@ const FAQ = [
     },
     {
         q: "Is the Hostinger price shown inclusive of 18% GST?",
-        a: "No. Indian orders show the pre-GST price and 18% GST is added at checkout, and the full term is billed upfront in one payment. Premium at ₹119.20/mo on 48 months is ₹5,721.60 pre-GST and ₹6,751.49 with GST. If you are a registered business you can enter your GSTIN at checkout, receive a tax invoice, and claim the 18% back as input credit.",
+        a: "No. Indian orders show the pre-GST price and 18% GST is added at checkout, and the full term is billed upfront in one payment. Premium at ₹111.20/mo on 48 months is ₹5,337.60 pre-GST and ₹6,298.37 with GST. If you are a registered business you can enter your GSTIN at checkout, receive a tax invoice, and claim the 18% back as input credit.",
     },
     {
         q: "How do I actually get the maximum Hostinger discount?",
-        a: "Stack two things that are allowed to stack: Hostinger's own sale, which runs almost year-round and is applied automatically by plan and term, plus the extra 20% discount that applies when you open Hostinger through a referral link. Choose the 48-month term, because the deep sale percentage exists only there. On Premium that turns ₹599/mo into ₹119.20/mo, which is about 80% off.",
+        a: "Stack two things that are allowed to stack: Hostinger's own sale, which runs almost year-round and is applied automatically by plan and term, plus the extra 20% discount that applies when you open Hostinger through a referral link. Choose the 48-month term, because the deep sale percentage exists only there. On Premium that turns ₹599/mo into ₹111.20/mo, which is about 81% off.",
     },
     {
         q: "Does the referral discount work on a renewal?",
@@ -87,7 +87,7 @@ const FAQ = [
     },
     {
         q: "Which plan and billing term gives the biggest discount?",
-        a: "The 48-month term always carries the deepest per-month discount. As of October 2026, Premium is ₹149/mo on the 48-month term (75% off ₹599) before the extra 20% is applied. Shorter terms get noticeably smaller discounts and monthly billing gets close to none, because the discount is really a four-year price lock rather than a giveaway.",
+        a: "The 48-month term always carries the deepest per-month discount. As of November 2026, Premium is ₹139/mo on the 48-month term (77% off ₹599) before the extra 20% is applied. Shorter terms get noticeably smaller discounts and monthly billing gets close to none, because the discount is really a four-year price lock rather than a giveaway.",
     },
     {
         q: "Do I get a free domain with the discount?",
@@ -136,7 +136,7 @@ const jsonLd = [
             "Hostinger's 90% OFF headline is an 83% sale plus a separate 20% discount. Real October 2026 India prices, GST-inclusive checkout totals, renewal rates and the one-coupon-per-order rule.",
         image: "https://mohitkoli.in/assets/blog/how-to-get-hostinger-90-off-2026.png",
         datePublished: "2026-07-02T00:00:00.000Z",
-        dateModified: "2026-09-07T00:00:00.000Z",
+        dateModified: "2026-11-30T00:00:00.000Z",
         author: {
             "@type": "Person",
             name: "Mohit Koli",
@@ -223,7 +223,7 @@ const jsonLd = [
             "@type": "Review",
             name: "Is the Hostinger discount stack worth taking in 2026?",
             reviewBody:
-                "Judged purely on value for money at the 48-month price, the stack is the cheapest legitimate route into Indian shared hosting: Single lands at ₹55.20/mo and Premium at ₹119.20/mo before GST. Half a point comes off for two real drawbacks — renewal rates are roughly three to four times the intro rate, and the entire four-year term is billed upfront in a single payment.",
+                "Judged purely on value for money at the 48-month price, the stack is the cheapest legitimate route into Indian shared hosting: Single lands at ₹55.20/mo and Premium at ₹111.20/mo before GST. Half a point comes off for two real drawbacks — renewal rates are roughly three to four times the intro rate, and the entire four-year term is billed upfront in a single payment.",
             datePublished: "2026-09-07",
             author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile" },
             reviewRating: { "@type": "Rating", ratingValue: "4.5", bestRating: "5", worstRating: "1" },
@@ -271,23 +271,23 @@ const PLANS = [
     {
         name: "Premium",
         regular: "₹599",
-        sale: "₹149",
+        sale: "₹139",
         saleOff: "75%",
-        stacked: "₹119.20",
+        stacked: "₹111.20",
         totalOff: "~80%",
         renewal: "₹449",
         specs: "3 websites · 20 GB SSD",
         note: "most popular",
         who:
             "The default recommendation for a blog, portfolio or small business site. Three websites and a free domain for the first year, at a per-month price most people can absorb even when the four years are billed upfront.",
-        cta: "Get Premium at ₹119/mo →",
+        cta: "Get Premium at ₹111/mo →",
     },
     {
         name: "Unlimited",
         regular: "₹699",
-        sale: "₹249",
+        sale: "₹199",
         saleOff: "64%",
-        stacked: "₹199.20",
+        stacked: "₹159.20",
         totalOff: "~72%",
         renewal: "₹649",
         specs: "Unlimited websites · 50 GB NVMe",
@@ -314,9 +314,9 @@ const PLANS = [
 
 const GST_ROWS = [
     ["Single, with the extra 20%", "₹55.20", "₹2,649.60", "₹3,126.53"],
-    ["Premium, public sale price", "₹149", "₹7,152", "₹8,439.36"],
-    ["Premium, with the extra 20%", "₹119.20", "₹5,721.60", "₹6,751.49"],
-    ["Unlimited, with the extra 20%", "₹199.20", "₹9,561.60", "₹11,282.69"],
+    ["Premium, public sale price", "₹139", "₹6,672", "₹7,872.96"],
+    ["Premium, with the extra 20%", "₹111.20", "₹5,337.60", "₹6,298.37"],
+    ["Unlimited, with the extra 20%", "₹159.20", "₹7,641.60", "₹9,017.09"],
     ["Cloud Startup, with the extra 20%", "₹479.20", "₹23,001.60", "₹27,141.89"],
 ];
 
@@ -332,7 +332,7 @@ const COUPON_FAILURES = [
 
 const KVM = [
     ["KVM 1", "₹1,649", "₹599", "64%", "₹479.20", "₹999", "1 vCPU · 4 GB RAM · 50 GB NVMe · 4 TB"],
-    ["KVM 2", "₹2,099", "₹799", "62%", "₹639.20", "₹1,199", "2 vCPU · 8 GB RAM · 100 GB NVMe · 8 TB"],
+    ["KVM 2", "₹2,099", "₹779", "63%", "₹623.20", "₹1,199", "2 vCPU · 8 GB RAM · 100 GB NVMe · 8 TB"],
     ["KVM 4", "₹3,499", "₹1,099", "69%", "₹879.20", "₹2,399", "4 vCPU · 16 GB RAM · 200 GB NVMe · 16 TB"],
     ["KVM 8", "₹6,199", "₹2,199", "65%", "₹1,759.20", "₹4,399", "8 vCPU · 32 GB RAM · 400 GB NVMe · 32 TB"],
 ];
@@ -347,20 +347,20 @@ const STEPS = [
     {
         title: "Pick your plan (Premium is right for most people)",
         detail:
-            "Premium at ₹149/mo on sale hosts up to 3 websites on 20 GB SSD with a free domain for year one. Take Single at ₹69/mo if you are launching exactly one site and want the floor price. Take Unlimited at ₹249/mo only if you really run more than three sites. Cloud Startup at ₹599/mo is for projects that have outgrown shared hosting.",
+            "Premium at ₹139/mo on sale hosts up to 3 websites on 20 GB SSD with a free domain for year one. Take Single at ₹69/mo if you are launching exactly one site and want the floor price. Take Unlimited at ₹199/mo only if you really run more than three sites. Cloud Startup at ₹599/mo is for projects that have outgrown shared hosting.",
         tip: "Undecided? The plan-by-plan breakdown linked at the end compares them on real workloads.",
     },
     {
         title: "Select the 48-month term — this is where the discount lives",
         detail:
-            "The advertised 75–83% applies to the 48-month term. Pick 12 months and the percentage shrinks; pay monthly and it is close to gone. The term is also what protects you from the renewal rate: four years at ₹119.20 costs less than sixteen months at Premium's ₹449 renewal.",
+            "The advertised 75–83% applies to the 48-month term. Pick 12 months and the percentage shrinks; pay monthly and it is close to gone. The term is also what protects you from the renewal rate: four years at ₹111.20 costs less than twelve months at Premium's ₹449 renewal.",
         tip: "The whole term is billed upfront in one payment — budget for the total, not the monthly figure.",
     },
     {
         title: "Verify the discount in the order summary before paying",
         detail:
             "On checkout, read the order summary line by line. You should see the sale discount already applied and the extra discount lowering the total again. If the extra one is missing, type MOHITKOLI into the coupon field under the summary. Remember only one code can be attached at a time.",
-        tip: "Premium should land at ₹119.20/mo, below the public ₹149 sale price. If it does not, the code has not attached.",
+        tip: "Premium should land at ₹111.20/mo, below the public ₹139 sale price. If it does not, the code has not attached.",
     },
     {
         title: "Pay in INR, then claim the domain and install",
@@ -387,7 +387,7 @@ export default function Hostinger90OffGuide() {
                         </ol>
                     </nav>
 
-                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Hosting Deal · Updated September 7, 2026</p>
+                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Hosting Deal · Updated November 30, 2026</p>
                     <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
                         Hostinger 90% OFF in 2026: What You Can Actually Pay
                     </h1>
@@ -445,7 +445,7 @@ export default function Hostinger90OffGuide() {
                             Here is the working. Single lists at ₹399/mo and sells at ₹69/mo on the 48-month term — that is 83% off. The extra
                             20% is not a second coupon; it is a multiplier applied to the already-discounted price. So ₹69 × 0.80 = ₹55.20/mo,
                             and ₹55.20 against ₹399 is <strong className="text-white">about 86% off</strong>, not 90%. On Premium the same
-                            method gives ₹149 × 0.80 = ₹119.20, or roughly 80% off ₹599.
+                            method gives ₹139 × 0.80 = ₹111.20, or roughly 81% off ₹599.
                         </p>
                         <p className="text-gray-300 leading-8 mb-4">
                             For 90% to be literally true on Single, the final price would have to be ₹39.90/mo, which means the base sale
@@ -527,7 +527,7 @@ export default function Hostinger90OffGuide() {
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">What you actually pay at checkout after 18% GST</h2>
                         <p className="text-gray-300 leading-8 mb-6">
-                            The ₹149/mo on Hostinger&apos;s site excludes GST, and the full 48-month term is billed upfront in one payment. So
+                            The ₹139/mo on Hostinger&apos;s site excludes GST, and the full 48-month term is billed upfront in one payment. So
                             the number that leaves your account is nothing like the monthly figure in the ad. Two multiplications get you to it:
                             monthly price × 48, then × 1.18. Here is what that produces:
                         </p>
@@ -556,7 +556,7 @@ export default function Hostinger90OffGuide() {
                         <p className="text-gray-300 leading-8">
                             There is a real advantage here for anyone with a GSTIN. Enter it at checkout and Hostinger issues a tax invoice,
                             which means a registered business claims the 18% back as input credit and the effective cost is the pre-GST column.
-                            For a freelancer or agency that turns Premium into ₹5,721.60 for four years rather than ₹6,751.49. If you are a
+                            For a freelancer or agency that turns Premium into ₹5,337.60 for four years rather than ₹6,298.37. If you are a
                             salaried buyer with no GSTIN, the GST is simply a cost — plan for the right-hand column. You can model other terms
                             in the <Link href="/tools/hosting-cost-calculator" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">hosting cost calculator</Link>.
                         </p>
@@ -572,7 +572,7 @@ export default function Hostinger90OffGuide() {
                         </p>
                         <p className="text-gray-300 leading-8 mb-4">
                             The honest way to look at it is total cost of ownership, not the monthly sticker. Premium with the stack is
-                            <strong className="text-white"> ₹5,721.60 for four years</strong> pre-GST. Buy twelve months instead and you will be
+                            <strong className="text-white"> ₹5,337.60 for four years</strong> pre-GST. Buy twelve months instead and you will be
                             renewing at ₹449/mo for the following three years, which is ₹16,164 for years two to four alone — before you count
                             the first year at all. That is roughly three times the cost of the four-year commitment for exactly the same hosting.
                         </p>
@@ -763,7 +763,7 @@ export default function Hostinger90OffGuide() {
                             sale percentage, and it moves by a few points, not by half.
                         </p>
                         <p className="text-gray-300 leading-8">
-                            Put rupees on it. If Premium&apos;s base sale went from 75% to 80%, the sale price would fall from ₹149 to ₹119.80 —
+                            Put rupees on it. If Premium&apos;s base sale went from 77% to 80%, the sale price would fall from ₹139 to ₹119.80 —
                             about ₹29/mo, or roughly ₹1,400 across the full 48-month term. After the extra 20% is applied to both, the real gap
                             narrows to about ₹1,121. That is the prize for waiting eleven weeks with a site that does not exist, is not being
                             indexed, and is not earning. For most people the arithmetic says buy now; if you already have a working site and are
@@ -840,7 +840,7 @@ export default function Hostinger90OffGuide() {
                         </p>
                         <p className="text-gray-300 leading-8">
                             The comparison that matters for a freelancer is Agency Startup against several separate Unlimited plans. Four Unlimited
-                            plans at ₹199.20 come to about ₹797/mo, which is far less money — so buy Agency Startup for the unbranded dashboard,
+                            plans at ₹159.20 come to about ₹637/mo, which is far less money — so buy Agency Startup for the unbranded dashboard,
                             the staging and the single point of administration, not because it is cheaper per site. If you are hosting three client
                             sites and billing them separately, separate plans remain the rational choice. My{" "}
                             <Link href="/blog/hostinger-business-plan" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
@@ -902,7 +902,7 @@ export default function Hostinger90OffGuide() {
                             </div>
                             <p className="text-gray-300 leading-7">
                                 That rating is for the offer, not the company as a whole. On value for money at the 48-month price it is the
-                                cheapest legitimate route into Indian shared hosting I can point at — ₹55.20/mo on Single, ₹119.20/mo on Premium.
+                                cheapest legitimate route into Indian shared hosting I can point at — ₹55.20/mo on Single, ₹111.20/mo on Premium.
                                 Half a point comes off for two things I would not call minor: the renewal rate is three to four times the intro
                                 rate, and the entire four-year term is billed upfront in one payment, which is a genuine cash-flow decision rather
                                 than a monthly subscription. If either of those is a problem for you, that is a reason to choose differently, not
@@ -945,7 +945,7 @@ export default function Hostinger90OffGuide() {
                             <h2 className="text-3xl font-bold text-white mb-3">The whole stack takes about 10 minutes</h2>
                             <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
                                 Sale price + the extra 20% + free domain on Premium and above + free SSL + a 30-day refund window. Single lands at
-                                ₹55.20/mo and Premium at ₹119.20/mo on the 48-month term, before 18% GST. No coupon hunting, and no fine print
+                                ₹55.20/mo and Premium at ₹111.20/mo on the 48-month term, before 18% GST. No coupon hunting, and no fine print
                                 I have not already put in front of you.
                             </p>
                             <DealButton label="Check Live Prices →" />

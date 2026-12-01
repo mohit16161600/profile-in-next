@@ -8,7 +8,7 @@ const REFERRAL_URL = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
 const CANONICAL = "https://mohitkoli.in/blog/cloudways-review-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/cloudways-review-2026.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
-const MODIFIED = "2026-09-07T00:00:00.000Z";
+const MODIFIED = "2026-11-30T00:00:00.000Z";
 
 const TITLE = "Cloudways Review India 2026: When $11/mo Becomes $25";
 
@@ -176,7 +176,7 @@ export default function CloudwaysReview() {
                             less comfortable question about what a dollar invoice does to an Indian budget.
                         </p>
                         <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-gray-400">
-                            <span>By Mohit Koli</span><span>•</span><span>Updated September 7, 2026</span><span>•</span><span>14 min read</span>
+                            <span>By Mohit Koli</span><span>•</span><span>Updated November 30, 2026</span><span>•</span><span>14 min read</span>
                         </div>
                     </header>
 
@@ -534,7 +534,7 @@ export default function CloudwaysReview() {
                                 <tbody className="text-gray-300">
                                     <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Cloudways DigitalOcean entry</td><td className="p-4">$11/mo</td><td className="p-4 text-emerald-400">$11/mo — no renewal hike</td><td className="p-4">1 vCPU, 2GB RAM, 50GB, 2TB</td><td className="p-4 text-emerald-400">Yes</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Hostinger KVM 1</td><td className="p-4">₹599/mo</td><td className="p-4 text-amber-300">₹999/mo</td><td className="p-4">1 vCPU, 4GB RAM, 50GB NVMe, 4TB</td><td className="p-4 text-red-300">No</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Hostinger KVM 2</td><td className="p-4">₹799/mo</td><td className="p-4 text-amber-300">₹1,199/mo</td><td className="p-4">2 vCPU, 8GB RAM, 100GB NVMe, 8TB</td><td className="p-4 text-red-300">No</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Hostinger KVM 2</td><td className="p-4">₹779/mo</td><td className="p-4 text-amber-300">₹1,199/mo</td><td className="p-4">2 vCPU, 8GB RAM, 100GB NVMe, 8TB</td><td className="p-4 text-red-300">No</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Hostinger KVM 4</td><td className="p-4">₹1,099/mo</td><td className="p-4 text-amber-300">₹2,399/mo</td><td className="p-4">4 vCPU, 16GB RAM, 200GB NVMe, 16TB</td><td className="p-4 text-red-300">No</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Hostinger Cloud Startup</td><td className="p-4">₹599/mo</td><td className="p-4 text-amber-300">₹1,599/mo</td><td className="p-4">Unlimited sites, 100GB NVMe</td><td className="p-4 text-emerald-400">Yes</td></tr>
                                 </tbody>

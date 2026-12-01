@@ -2,7 +2,7 @@
  * Hostinger India catalogue facts shared by the newer product-line guides (game servers,
  * business email, shared hosting, AI Builder), so one price change is made in one place.
  *
- * Every figure below was read off Hostinger's own India pages on 20 September 2026:
+ * Every figure below was read off Hostinger's own India pages on 30 November 2026:
  *   hostinger.com/in/web-hosting, /in/business-email, /in/vps/game-server-hosting,
  *   /in/self-hosted-n8n, /in/ai-builder/pricing
  *
@@ -15,8 +15,8 @@
 
 import { inr, withCode } from "./hostinger-vps";
 
-export const OFFERS_VERIFIED = "20 September 2026";
-export const OFFERS_VERIFIED_ISO = "2026-09-20T00:00:00.000Z";
+export const OFFERS_VERIFIED = "30 November 2026";
+export const OFFERS_VERIFIED_ISO = "2026-11-30T00:00:00.000Z";
 
 /** Referral links per product line. Always the page matching the article's topic. */
 export const REF = {
@@ -42,8 +42,8 @@ export type Tier = {
 /** Shared + cloud plans, 48-month term. hostinger.com/in/web-hosting */
 export const SHARED_PLANS: readonly (Tier & { sites: string; storage: string })[] = [
     { name: "Single", sale: 69, regular: 399, off: 83, renewal: 289, termMonths: 48, termTotal: 3312, sites: "1 website", storage: "10 GB SSD" },
-    { name: "Premium", sale: 149, regular: 599, off: 75, renewal: 449, termMonths: 48, termTotal: 7152, sites: "3 websites", storage: "20 GB SSD" },
-    { name: "Unlimited", sale: 249, regular: 699, off: 64, renewal: 649, termMonths: 48, termTotal: 11952, sites: "Unlimited", storage: "50 GB NVMe" },
+    { name: "Premium", sale: 139, regular: 599, off: 77, renewal: 449, termMonths: 48, termTotal: 6672, sites: "3 websites", storage: "20 GB SSD" },
+    { name: "Unlimited", sale: 199, regular: 699, off: 72, renewal: 649, termMonths: 48, termTotal: 9552, sites: "Unlimited", storage: "50 GB NVMe" },
     { name: "Cloud Startup", sale: 599, regular: 1699, off: 65, renewal: 1599, termMonths: 48, termTotal: 28752, sites: "Unlimited", storage: "100 GB NVMe" },
 ];
 

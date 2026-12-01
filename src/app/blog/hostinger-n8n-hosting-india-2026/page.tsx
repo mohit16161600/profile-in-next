@@ -10,7 +10,7 @@ const CANONICAL = "https://mohitkoli.in/blog/hostinger-n8n-hosting-india-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/best-vps-hosting-india-2026.png";
 const TITLE = "n8n Hosting India ₹479/mo: Unlimited Workflows, Fix Bill";
 const DESCRIPTION =
-    "Har VPS plan me n8n free included. KVM 1 ₹479.20/mo par, execution ke hisaab se paisa nahi. Kaunsa plan lena hai aur kya galat ho sakta hai — Sept 2026 verified.";
+    "Har VPS plan me n8n free included. KVM 1 ₹479.20/mo par, execution ke hisaab se paisa nahi. Kaunsa plan lena hai aur kya galat ho sakta hai — Nov 2026 verified.";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -78,7 +78,7 @@ const PLANS = VPS_PLANS.map((p) => ({ ...PLAN_COPY[p.name], ...p, code: priceWit
 const FAQ = [
     {
         q: "Hostinger par n8n host karne ka kitna kharcha aata hai?",
-        a: "n8n ke liye alag se koi paisa nahi lagta — Hostinger ke har KVM VPS plan me self-hosted n8n included hai. Aap sirf VPS ka paisa dete hain: KVM 1 ₹599/mo, KVM 2 ₹799/mo, KVM 4 ₹1,099/mo aur KVM 8 ₹2,199/mo. Referral code lagane par KVM 1 ₹479.20/mo par aa jaata hai. Prices 20 September 2026 ko verify kiye gaye, GST alag hai.",
+        a: "n8n ke liye alag se koi paisa nahi lagta — Hostinger ke har KVM VPS plan me self-hosted n8n included hai. Aap sirf VPS ka paisa dete hain: KVM 1 ₹599/mo, KVM 2 ₹779/mo, KVM 4 ₹1,099/mo aur KVM 8 ₹2,199/mo. Referral code lagane par KVM 1 ₹479.20/mo par aa jaata hai. Prices 30 November 2026 ko verify kiye gaye, GST alag hai.",
     },
     {
         q: "Self-hosted n8n me execution ke hisaab se paisa lagta hai?",
@@ -110,7 +110,7 @@ const FAQ = [
     },
     {
         q: "Data India me rahega?",
-        a: "Hostinger ke VPS regions North America, Europe, Asia aur South America hain. Asia chun sakte hain, par 20 September 2026 tak Hostinger apne page par India-specific data centre nahi batata. Agar aapka data India me hi rehna zaroori hai (compliance ki wajah se), to kharidne se pehle support se likhit me confirm kar lein.",
+        a: "Hostinger ke VPS regions North America, Europe, Asia aur South America hain. Asia chun sakte hain, par 30 November 2026 tak Hostinger apne page par India-specific data centre nahi batata. Agar aapka data India me hi rehna zaroori hai (compliance ki wajah se), to kharidne se pehle support se likhit me confirm kar lein.",
     },
     {
         q: "Windows par n8n chal jaayega?",
@@ -278,7 +278,7 @@ export default function HostingerN8n() {
                             Self-hosting ka sasta hona sirf paise ka hisaab nahi hai — aapka time bhi cost hai. Server
                             ek din chup-chaap band hoga, ya n8n ka version upgrade kuch tod dega, aur us din woh aapki
                             problem hogi. Hostinger malware scanner, firewall management, weekly backups aur snapshots
-                            deta hai jo kaam aasan karte hain, par 20 September 2026 tak uske VPS page par koi uptime
+                            deta hai jo kaam aasan karte hain, par 30 November 2026 tak uske VPS page par koi uptime
                             SLA percentage likha nahi hai. Business-critical automation chala rahe hain to ye baat pehle
                             se maan kar chaliye.
                         </p>

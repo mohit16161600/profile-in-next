@@ -9,7 +9,7 @@ const CANONICAL = "https://mohitkoli.in/blog/domain-kaise-kharide-galtiyan-2026"
 const IMAGE = "https://mohitkoli.in/assets/blog/best-domain-registrars-india-2026.png";
 const TITLE = "Domain Ke Paise Mat Dein: Hosting Me Free Aata Hai";
 const DESCRIPTION =
-    "Har Hostinger plan me domain free listed hai, phir bhi log alag se kharid lete hain. Domain chunne ki 7 galtiyan aur renewal ka trap — Sept 2026 verified.";
+    "Har Hostinger plan me domain free listed hai, phir bhi log alag se kharid lete hain. Domain chunne ki 7 galtiyan aur renewal ka trap — Nov 2026 verified.";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -91,7 +91,7 @@ const MISTAKES = [
 const FAQ = [
     {
         q: "Kya sach me hosting ke saath domain free milta hai?",
-        a: "Haan. 20 September 2026 ko Hostinger ke India web hosting page par Single plan me “Free domain” aur Premium, Unlimited aur Cloud Startup me “Domain — free for 1 year” listed hai. Matlab pehle saal domain ka alag paisa nahi lagta. Doosre saal se domain ka apna renewal charge lagta hai, jo hosting ke renewal se alag hota hai.",
+        a: "Haan. 30 November 2026 ko Hostinger ke India web hosting page par Single plan me “Free domain” aur Premium, Unlimited aur Cloud Startup me “Domain — free for 1 year” listed hai. Matlab pehle saal domain ka alag paisa nahi lagta. Doosre saal se domain ka apna renewal charge lagta hai, jo hosting ke renewal se alag hota hai.",
     },
     {
         q: "Pehle domain lein ya pehle hosting?",
@@ -204,7 +204,7 @@ export default function DomainKaiseKharide() {
                             </table>
                         </div>
                         <p className="mt-4 text-sm text-gray-400">
-                            48-month term ke rate, GST se pehle, 20 September 2026 ko Hostinger ke India page se. Domain
+                            48-month term ke rate, GST se pehle, 30 November 2026 ko Hostinger ke India page se. Domain
                             ka renewal hosting ke renewal se alag lagta hai — doosre saal se domain ka apna charge
                             shuru ho jaata hai.
                         </p>
@@ -249,7 +249,7 @@ export default function DomainKaiseKharide() {
                     <HostingerCta
                         href={REF.shared}
                         heading="Domain included plan par extra 20%"
-                        sub="Checkout par code daalne se sale price par aur 20% kat jaata hai. Single ₹69 se ₹55.20, Premium ₹149 se ₹119.20 — domain dono me included."
+                        sub="Checkout par code daalne se sale price par aur 20% kat jaata hai. Single ₹69 se ₹55.20, Premium ₹139 se ₹111.20 — domain dono me included."
                         buttonLabel="Domain wale plans dekhein"
                     />
 

@@ -13,6 +13,8 @@ const CART_PROFESSIONAL_48 = "https://www.hostinger.com/in/cart?product=hosting%
 const CANONICAL = "https://mohitkoli.in/blog/hostinger-cloud-hosting-india-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/hostinger-cloud-hosting-india-2026.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
+// Bumped on every price sweep; PUBLISHED stays at first publication.
+const MODIFIED = "2026-11-30T00:00:00.000Z";
 
 export const metadata: Metadata = {
     title: "Hostinger Cloud Hosting India: ₹599 Now, ₹1,599 Later",
@@ -45,7 +47,7 @@ export const metadata: Metadata = {
         url: CANONICAL,
         type: "article",
         publishedTime: PUBLISHED,
-        modifiedTime: PUBLISHED,
+        modifiedTime: MODIFIED,
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Hostinger Cloud hosting pricing for India 2026" }],
     },
     twitter: {
@@ -153,7 +155,7 @@ const jsonLd = [
             "Every Hostinger Cloud plan priced for India — Startup, Professional and Enterprise, the renewal jump, and how to stack an extra 20% off.",
         image: IMAGE,
         datePublished: PUBLISHED,
-        dateModified: PUBLISHED,
+        dateModified: MODIFIED,
         author: {
             "@type": "Person",
             name: "Mohit Koli",
@@ -258,7 +260,7 @@ export default function HostingerCloudHostingIndia() {
                             <li><strong className="text-white">The catch:</strong> that ₹599 renews at ₹1,599/mo. The long first term is where the savings actually live.</li>
                             <li><strong className="text-white">Best value plan:</strong> Cloud Professional. Double the storage and 50% more RAM than Startup for ₹300/mo more.</li>
                             <li><strong className="text-white">Skip Cloud entirely</strong> if you need root access, Docker or Node.js — buy a <Link href="/blog/hostinger-vps-hosting-review-discount" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">KVM VPS</Link> instead, it is cheaper per GB of RAM.</li>
-                            <li><strong className="text-white">Skip Cloud too</strong> if you run one normal WordPress blog — <Link href="/blog/hostinger-plans-pricing-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Premium at ₹149/mo</Link> is genuinely enough.</li>
+                            <li><strong className="text-white">Skip Cloud too</strong> if you run one normal WordPress blog — <Link href="/blog/hostinger-plans-pricing-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Premium at ₹139/mo</Link> is genuinely enough.</li>
                         </ul>
                     </section>
 
@@ -412,7 +414,7 @@ export default function HostingerCloudHostingIndia() {
                                         ["Run Node.js, Docker", "❌", "❌", "✅"],
                                         ["Managed updates &amp; security", "✅", "✅", "❌ You manage it"],
                                         ["hPanel + 1-click WordPress", "✅", "✅", "Optional"],
-                                        ["Starting price", "₹149/mo", "₹599/mo", "₹599/mo"],
+                                        ["Starting price", "₹139/mo", "₹599/mo", "₹599/mo"],
                                     ].map((row) => (
                                         <tr key={row[0]} className="border-t border-white/5">
                                             <td className="p-4 font-medium text-white" dangerouslySetInnerHTML={{ __html: row[0] }} />

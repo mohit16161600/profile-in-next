@@ -17,7 +17,7 @@ const CANONICAL = "https://mohitkoli.in/blog/hostinger-game-server-hosting-india
 const IMAGE = "https://mohitkoli.in/assets/blog/best-vps-hosting-india-2026.png";
 const TITLE = "Minecraft Server Sirf ₹519/mo: Game Panel Ka Poora Hisaab";
 const DESCRIPTION =
-    "Game Panel 1 ₹519.20/mo, Panel 4 par 66% off + extra 20%. Kitne players jhelega, renewal par bill kitna, aur kaunsa plan lena bekaar hai — Sept 2026 verified.";
+    "Game Panel 1 ₹519.20/mo, Panel 4 par 66% off + extra 20%. Kitne players jhelega, renewal par bill kitna, aur kaunsa plan lena bekaar hai — Nov 2026 verified.";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -87,7 +87,7 @@ const PLANS = GAME_PLANS.map((p) => ({ ...PLAN_COPY[p.name], ...p, code: priceWi
 const FAQ = [
     {
         q: "Hostinger par Minecraft server ka price kitna hai India me?",
-        a: "Game Panel 1 ₹649/mo, Game Panel 2 ₹849/mo, Game Panel 4 ₹1,199/mo aur Game Panel 8 ₹2,399/mo hai. Ye 24-month term ka rate hai aur sirf pehli kharid par milta hai. Referral code lagane par yahi ₹519.20, ₹679.20, ₹959.20 aur ₹1,919.20 ho jaate hain. Prices 20 September 2026 ko Hostinger ke India game server page se check kiye gaye, aur GST alag lagta hai.",
+        a: "Game Panel 1 ₹649/mo, Game Panel 2 ₹849/mo, Game Panel 4 ₹1,199/mo aur Game Panel 8 ₹2,399/mo hai. Ye 24-month term ka rate hai aur sirf pehli kharid par milta hai. Referral code lagane par yahi ₹519.20, ₹679.20, ₹959.20 aur ₹1,919.20 ho jaate hain. Prices 30 November 2026 ko Hostinger ke India game server page se check kiye gaye, aur GST alag lagta hai.",
     },
     {
         q: "Kaunsa Game Panel plan kitne players jhel lega?",
@@ -119,7 +119,7 @@ const FAQ = [
     },
     {
         q: "Kya server India me host hota hai?",
-        a: "Hostinger ke VPS region North America, Europe, Asia aur South America hain. Iska matlab Asia region chun sakte hain, par 20 September 2026 tak Hostinger apne page par India-specific data centre ka dawa nahi karta. Ping matter karti hai to purchase ke baad 30-day window me test kar lein.",
+        a: "Hostinger ke VPS region North America, Europe, Asia aur South America hain. Iska matlab Asia region chun sakte hain, par 30 November 2026 tak Hostinger apne page par India-specific data centre ka dawa nahi karta. Ping matter karti hai to purchase ke baad 30-day window me test kar lein.",
     },
     {
         q: "Referral code se kitna sasta padta hai?",
@@ -334,7 +334,7 @@ export default function HostingerGameServer() {
                             <li><strong className="text-white">Poora paisa ek saath jaata hai.</strong> ₹649/mo dikhta hai, par 24 mahine ka ₹15,576 ek hi baar card se katega.</li>
                             <li><strong className="text-white">GST alag hai.</strong> Hostinger ka footer khud kehta hai &ldquo;Prices are listed without GST&rdquo; — 18% upar jodkar sochiye.</li>
                             <li><strong className="text-white">Renewal par discount nahi milta.</strong> Na coupon, na referral. Isliye lamba term hi asli bachat hai.</li>
-                            <li><strong className="text-white">Uptime SLA ka dawa nahi hai.</strong> 20 September 2026 tak Hostinger apne game server page par koi uptime percentage nahi likhta — kahin aur likha 99.9% iske liye confirmed mat maaniye.</li>
+                            <li><strong className="text-white">Uptime SLA ka dawa nahi hai.</strong> 30 November 2026 tak Hostinger apne game server page par koi uptime percentage nahi likhta — kahin aur likha 99.9% iske liye confirmed mat maaniye.</li>
                         </ul>
                     </section>
 

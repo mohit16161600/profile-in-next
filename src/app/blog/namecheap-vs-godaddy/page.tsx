@@ -7,7 +7,7 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/namecheap-vs-godaddy";
 const IMAGE = "https://mohitkoli.in/assets/blog/namecheap-vs-godaddy.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
-const MODIFIED = "2026-09-07T00:00:00.000Z";
+const MODIFIED = "2026-11-30T00:00:00.000Z";
 
 const HOSTINGER = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
 const NAMECHEAP = "https://namecheap.pxf.io/c/7673063/1632743/5618";
@@ -201,7 +201,7 @@ export default function NamecheapVsGoDaddy() {
                             written for an American reader will tell you that.
                         </p>
                         <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-gray-400">
-                            <span>By Mohit Koli</span><span>•</span><span>Updated September 7, 2026</span><span>•</span><span>14 min read</span>
+                            <span>By Mohit Koli</span><span>•</span><span>Updated November 30, 2026</span><span>•</span><span>14 min read</span>
                         </div>
                     </header>
 
@@ -665,16 +665,16 @@ export default function NamecheapVsGoDaddy() {
                                 </thead>
                                 <tbody className="text-gray-300">
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Single</td><td className="p-4">₹69</td><td className="p-4 text-amber-300">₹289</td><td className="p-4">1 website, 10 GB SSD — no free domain</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Premium</td><td className="p-4">₹149</td><td className="p-4 text-amber-300">₹449</td><td className="p-4">3 websites, 20 GB SSD, free domain year 1</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Unlimited</td><td className="p-4">₹249</td><td className="p-4 text-amber-300">₹649</td><td className="p-4">Unlimited sites, 50 GB NVMe, free domain year 1</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Premium</td><td className="p-4">₹139</td><td className="p-4 text-amber-300">₹449</td><td className="p-4">3 websites, 20 GB SSD, free domain year 1</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Unlimited</td><td className="p-4">₹199</td><td className="p-4 text-amber-300">₹649</td><td className="p-4">Unlimited sites, 50 GB NVMe, free domain year 1</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Cloud Startup</td><td className="p-4">₹599</td><td className="p-4 text-amber-300">₹1,599</td><td className="p-4">Unlimited sites, 100 GB NVMe</td></tr>
                                 </tbody>
                             </table>
                         </div>
                         <p className="text-gray-300 leading-8 mb-4">
                             The referral link on this page takes a further 20% off the sale price on a
-                            <strong className="text-white"> new</strong> purchase — Premium at ₹119.20, Unlimited at
-                            ₹199.20, Cloud Startup at ₹479.20 — and never applies to a renewal. There is a 30-day
+                            <strong className="text-white"> new</strong> purchase — Premium at ₹111.20, Unlimited at
+                            ₹159.20, Cloud Startup at ₹479.20 — and never applies to a renewal. There is a 30-day
                             money-back guarantee if it does not suit you.
                         </p>
                         <p className="text-gray-300 leading-8 mb-4">
@@ -833,7 +833,7 @@ export default function NamecheapVsGoDaddy() {
                                 <h3 className="text-lg font-bold text-white mb-1">Hostinger (if you need hosting)</h3>
                                 <p className="text-3xl font-bold text-violet-300 mb-3">4.5<span className="text-base text-gray-400"> / 5</span></p>
                                 <p className="text-sm text-gray-300 leading-7">
-                                    Cheapest combined bill for hosting plus a first-year domain, from ₹149/mo on
+                                    Cheapest combined bill for hosting plus a first-year domain, from ₹139/mo on
                                     Premium. Same renewal caution as everyone else: it renews at ₹449.
                                 </p>
                             </div>

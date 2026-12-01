@@ -143,8 +143,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 65,
-        title: "Hostinger AI Builder ₹119/mo: 5 Credits Ka Sach",
-        description: "Hostinger AI Builder prompt se site bana deta hai. Premium ₹119.20/mo, par AI credits one-time milte hain — har mahine nahi. Poora sach.",
+        title: "Hostinger AI Builder ₹111/mo: 5 Credits Ka Sach",
+        description: "Hostinger AI Builder prompt se site bana deta hai. Premium ₹111.20/mo, par AI credits one-time milte hain — har mahine nahi. Poora sach.",
         date: "September 20, 2026",
         updated: "September 20, 2026",
         readTime: "10 min read",
@@ -252,7 +252,7 @@ export const BLOG_POSTS: BlogPost[] = [
     {
         id: 59,
         title: "Hostinger Business Plan 2026: It's Now Called Unlimited",
-        description: "Hostinger renamed Business to Unlimited in July 2026. What changed, the real ₹199.20/mo price with a referral code, and who should buy it.",
+        description: "Hostinger renamed Business to Unlimited in July 2026. What changed, the real ₹159.20/mo price with a referral code, and who should buy it.",
         date: "August 24, 2026",
         updated: "September 7, 2026",
         readTime: "12 min read",
@@ -665,8 +665,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 41,
-        title: "Hostinger WordPress Hosting India 2026: ₹149/mo Real Review",
-        description: "Is Hostinger good for WordPress? Real speed on LiteSpeed, best plan for blog vs WooCommerce, price list from ₹149/mo, free migration and the renewal trap — from real client sites.",
+        title: "Hostinger WordPress Hosting India 2026: ₹139/mo Real Review",
+        description: "Is Hostinger good for WordPress? Real speed on LiteSpeed, best plan for blog vs WooCommerce, price list from ₹139/mo, free migration and the renewal trap — from real client sites.",
         date: "August 9, 2026",
         updated: "September 7, 2026",
         readTime: "12 min read",
@@ -749,7 +749,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 37,
-        title: "Hostinger Review 2026: Is ₹149/mo Hosting Worth It?",
+        title: "Hostinger Review 2026: Is ₹139/mo Hosting Worth It?",
         description: "A year of real client sites on Hostinger — speed, uptime, hPanel, the renewal trap, and an honest Hostinger Horizons AI builder review.",
         date: "July 17, 2026",
         updated: "September 7, 2026",
@@ -822,7 +822,7 @@ export const BLOG_POSTS: BlogPost[] = [
     {
         id: 34,
         title: "Best Web Hosting in India 2026: Top 7 Ranked",
-        description: "7 hosts ranked on real INR prices, renewal traps and speed for Indian visitors — from ₹149/mo, with per-use-case picks for WordPress, budget and Node.js.",
+        description: "7 hosts ranked on real INR prices, renewal traps and speed for Indian visitors — from ₹139/mo, with per-use-case picks for WordPress, budget and Node.js.",
         date: "June 30, 2026",
         updated: "September 1, 2026",
         readTime: "15 min read",
@@ -846,7 +846,7 @@ export const BLOG_POSTS: BlogPost[] = [
     {
         id: 33,
         title: "Hostinger vs GoDaddy 2026: India Pricing From ₹149 (+Bluehost)",
-        description: "Hostinger vs GoDaddy head-to-head for India: real INR pricing from ₹149/mo, renewal traps, Mumbai data center speed and support — plus Bluehost compared. One clear 2026 winner.",
+        description: "Hostinger vs GoDaddy head-to-head for India: real INR pricing from ₹139/mo, renewal traps, Mumbai data center speed and support — plus Bluehost compared. One clear 2026 winner.",
         date: "June 27, 2026",
         updated: "September 7, 2026",
         readTime: "14 min read",

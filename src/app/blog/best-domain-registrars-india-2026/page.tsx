@@ -7,7 +7,7 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/best-domain-registrars-india-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/best-domain-registrars-india-2026.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
-const UPDATED = "2026-09-07T00:00:00.000Z";
+const UPDATED = "2026-11-30T00:00:00.000Z";
 const TITLE = "Best Domain Registrars India 2026: Ranked by Renewal Cost";
 
 const HOSTINGER = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
@@ -251,7 +251,7 @@ export default function BestDomainRegistrars() {
                             an advertisement; the renewal is the bill, and it is the only number worth comparing.
                         </p>
                         <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-gray-400">
-                            <span>By Mohit Koli</span><span>•</span><span>Updated September 7, 2026</span><span>•</span><span>20 min read</span>
+                            <span>By Mohit Koli</span><span>•</span><span>Updated November 30, 2026</span><span>•</span><span>20 min read</span>
                         </div>
                     </header>
 
@@ -755,12 +755,12 @@ export default function BestDomainRegistrars() {
                         </p>
                         <p className="text-gray-300 leading-8 mb-4">
                             Concretely, on Hostinger&apos;s 48-month shared terms:{" "}
-                            <strong className="text-white">Premium at ₹149/mo</strong> (75% off ₹599, renewing at
-                            ₹449/mo) and <strong className="text-white">Unlimited at ₹249/mo</strong> (64% off ₹699,
+                            <strong className="text-white">Premium at ₹139/mo</strong> (77% off ₹599, renewing at
+                            ₹449/mo) and <strong className="text-white">Unlimited at ₹199/mo</strong> (72% off ₹699,
                             renewing at ₹649/mo), with 18% GST added at checkout and the domain free for year one on
                             both. Premium covers three websites on 20 GB SSD; Unlimited covers unlimited sites on 50 GB
-                            NVMe. A referral takes a further 20% off the sale price on new purchases only — ₹119.20 and
-                            ₹199.20 respectively — and never applies to renewals, which is the number that actually
+                            NVMe. A referral takes a further 20% off the sale price on new purchases only — ₹111.20 and
+                            ₹159.20 respectively — and never applies to renewals, which is the number that actually
                             decides whether a host is cheap. The full ladder, including Single at ₹69/mo and Cloud
                             Startup at ₹599/mo, is in{" "}
                             <Link href="/blog/hostinger-plans-pricing-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger plans and pricing</Link>{" "}

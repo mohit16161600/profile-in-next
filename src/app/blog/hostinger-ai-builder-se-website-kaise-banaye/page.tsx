@@ -16,9 +16,9 @@ import {
 
 const CANONICAL = "https://mohitkoli.in/blog/hostinger-ai-builder-se-website-kaise-banaye";
 const IMAGE = "https://mohitkoli.in/assets/blog/how-to-build-ai-agent-no-code-2026.png";
-const TITLE = "Hostinger AI Builder ₹119/mo: 5 Credits Ka Sach";
+const TITLE = "Hostinger AI Builder ₹111/mo: 5 Credits Ka Sach";
 const DESCRIPTION =
-    "Hostinger AI Builder prompt se site bana deta hai. Premium ₹119.20/mo, par AI credits one-time milte hain — har mahine nahi. Poora sach, Sept 2026 verified.";
+    "Hostinger AI Builder prompt se site bana deta hai. Premium ₹111.20/mo, par AI credits one-time milte hain — har mahine nahi. Poora sach, Nov 2026 verified.";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "AI Se Website ₹119/mo: 5 Credits Ka Sach",
+        title: "AI Se Website ₹111/mo: 5 Credits Ka Sach",
         description: "Prompt likhein, site ban jaati hai. Par credits one-time hain — pehle ye samajh lein.",
         images: [IMAGE],
     },
@@ -66,11 +66,11 @@ const BUILDER_PLANS = SHARED_PLANS.filter((p) => p.name in AI_CREDITS).map((p) =
 const FAQ = [
     {
         q: "Hostinger AI Builder ka price kitna hai?",
-        a: "AI Builder alag se nahi bikta — ye hosting plan ke saath aata hai. Premium ₹149/mo, Unlimited ₹249/mo aur Cloud Startup ₹599/mo par milta hai, 48-month term par. Referral code lagane par ₹119.20, ₹199.20 aur ₹479.20 ho jaata hai. Renewal par ₹449, ₹649 aur ₹1,599 per month. Prices 20 September 2026 ko Hostinger ke India AI Builder pricing page se check kiye gaye, GST alag hai.",
+        a: "AI Builder alag se nahi bikta — ye hosting plan ke saath aata hai. Premium ₹139/mo, Unlimited ₹199/mo aur Cloud Startup ₹599/mo par milta hai, 48-month term par. Referral code lagane par ₹111.20, ₹159.20 aur ₹479.20 ho jaata hai. Renewal par ₹449, ₹649 aur ₹1,599 per month. Prices 30 November 2026 ko Hostinger ke India AI Builder pricing page se check kiye gaye, GST alag hai.",
     },
     {
         q: "AI credits har mahine milte hain ya ek baar?",
-        a: "Ek baar. Hostinger apne pricing page par saaf likhta hai “one-time gift” — Premium me 5 credits aur Unlimited me 15 credits, sirf shuruaat me. Ye hi woh cheez hai jo zyadatar log samajhne me galti karte hain: ₹149/mo dene par har mahine 5 naye credits nahi aate. Khatam hone par aur credits khareedne padte hain.",
+        a: "Ek baar. Hostinger apne pricing page par saaf likhta hai “one-time gift” — Premium me 5 credits aur Unlimited me 15 credits, sirf shuruaat me. Ye hi woh cheez hai jo zyadatar log samajhne me galti karte hain: ₹139/mo dene par har mahine 5 naye credits nahi aate. Khatam hone par aur credits khareedne padte hain.",
     },
     {
         q: "Credits khatam ho gaye to site band ho jaayegi?",
@@ -102,7 +102,7 @@ const FAQ = [
     },
     {
         q: "Referral code se kitna sasta padta hai?",
-        a: "Sale price par extra 20%. Premium ka regular rate ₹599 hai, sale me ₹149, aur code lagane par ₹119.20 — yaani regular se 80% kam. Sirf nayi kharid par, renewal par nahi.",
+        a: "Sale price par extra 20%. Premium ka regular rate ₹599 hai, sale me ₹139, aur code lagane par ₹111.20 — yaani regular se 81% kam. Sirf nayi kharid par, renewal par nahi.",
     },
 ];
 
@@ -162,7 +162,7 @@ export default function HostingerAiBuilder() {
                             AI Website Builder · India · {OFFERS_VERIFIED} ko verified
                         </p>
                         <h1 className="text-4xl sm:text-5xl font-bold text-white leading-tight mb-4">
-                            AI Se Website ₹119/mo Me — Par 5 Credits Ka Sach Pehle Padh Lein
+                            AI Se Website ₹111/mo Me — Par 5 Credits Ka Sach Pehle Padh Lein
                         </h1>
                         <p className="text-lg text-gray-300 leading-8">
                             Hostinger ka AI Builder kaam karta hai: prompt likhein, site ban jaati hai, koi coding nahi.
@@ -222,7 +222,7 @@ export default function HostingerAiBuilder() {
                     <HostingerCta
                         href={REF.aiBuilder}
                         heading="AI Builder par extra 20%"
-                        sub="Checkout par code daalne se sale price par aur 20% kat jaata hai. Premium ₹149 se ₹119.20, Unlimited ₹249 se ₹199.20."
+                        sub="Checkout par code daalne se sale price par aur 20% kat jaata hai. Premium ₹139 se ₹111.20, Unlimited ₹199 se ₹159.20."
                         buttonLabel="AI Builder plans dekhein"
                     />
 

@@ -162,7 +162,7 @@ export default function NodejsHostingIndia() {
                         the page, which is no use to a reader who already knows what they want. */}
                     <div className="mb-10 rounded-2xl border border-emerald-500/25 bg-emerald-500/[0.06] p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
                         <div className="mb-4 sm:mb-0">
-                            <p className="font-semibold text-white leading-6">Need Node.js without renting a VPS? That is the ₹199.20/mo tier</p>
+                            <p className="font-semibold text-white leading-6">Need Node.js without renting a VPS? That is the ₹159.20/mo tier</p>
                             <p className="mt-1 text-sm text-gray-400 leading-6">Hostinger Unlimited is the cheapest shared plan that actually runs Node</p>
                         </div>
                         <a

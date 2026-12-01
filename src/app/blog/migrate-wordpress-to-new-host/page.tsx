@@ -8,7 +8,7 @@ const REFERRAL_URL = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
 const CANONICAL = "https://mohitkoli.in/blog/migrate-wordpress-to-new-host";
 const IMAGE = "https://mohitkoli.in/assets/blog/migrate-wordpress-to-new-host.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
-const MODIFIED = "2026-09-13T00:00:00.000Z";
+const MODIFIED = "2026-11-30T00:00:00.000Z";
 
 export const metadata: Metadata = {
     title: "How to Migrate WordPress to a New Host Without Downtime",
@@ -217,7 +217,7 @@ export default function MigrateWordPressToNewHost() {
                             <span>•</span>
                             <span>August 24, 2026</span>
                             <span>•</span>
-                            <span>Updated September 13, 2026</span>
+                            <span>Updated November 30, 2026</span>
                             <span>•</span>
                             <span>11 min read</span>
                         </div>
@@ -245,7 +245,7 @@ export default function MigrateWordPressToNewHost() {
                     <div className="mb-10 rounded-2xl border border-emerald-500/25 bg-emerald-500/[0.06] p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
                         <div className="mb-4 sm:mb-0">
                             <p className="font-semibold text-white leading-6">Moving hosts? Hostinger does the migration for you, free</p>
-                            <p className="mt-1 text-sm text-gray-400 leading-6">Premium from ₹149/mo · free domain for a year · 30 days to change your mind</p>
+                            <p className="mt-1 text-sm text-gray-400 leading-6">Premium from ₹139/mo · free domain for a year · 30 days to change your mind</p>
                         </div>
                         <a
                             href={REFERRAL_URL}
@@ -382,7 +382,7 @@ export default function MigrateWordPressToNewHost() {
                                 WordPress site. The refund covers the hosting plan; a free .com, .net or .org domain is only
                                 refundable within 96 hours of registration, and its standard price may be deducted from a
                                 hosting refund. Single (₹69/mo) is the cheapest tier but hosts one website with no free
-                                domain, so Premium at <strong className="text-white">₹149/mo</strong> (3 websites, 20 GB,
+                                domain, so Premium at <strong className="text-white">₹139/mo</strong> (3 websites, 20 GB,
                                 free domain for the first year) on the 48-month term is the realistic starting point; if you are moving a store or a busy site, the{" "}
                                 <Link href="/blog/hostinger-cloud-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
                                     Cloud tier from ₹599/mo
@@ -546,7 +546,7 @@ export default function MigrateWordPressToNewHost() {
                                     </tr>
                                     <tr className="border-t border-white/5">
                                         <td className="p-4 font-semibold text-white">New hosting plan</td>
-                                        <td className="p-4">From ₹149/mo</td>
+                                        <td className="p-4">From ₹139/mo</td>
                                         <td className="p-4">The actual cost of the move. Verify the current rate at checkout.</td>
                                     </tr>
                                     <tr className="border-t border-white/5">
@@ -621,7 +621,7 @@ export default function MigrateWordPressToNewHost() {
                             <h3 className="text-2xl font-bold text-white mb-3">Ready to move?</h3>
                             <p className="text-gray-300 leading-8 mb-6">
                                 Free managed migration, a Mumbai data-centre option, free SSL, a free domain for year one
-                                and 30 days to change your mind. Premium from ₹149/mo, Cloud from ₹599/mo.
+                                and 30 days to change your mind. Premium from ₹139/mo, Cloud from ₹599/mo.
                             </p>
                             <a
                                 href={REFERRAL_URL}
