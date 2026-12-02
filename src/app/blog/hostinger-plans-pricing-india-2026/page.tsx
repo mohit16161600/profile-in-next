@@ -104,7 +104,7 @@ const FAQ = [
     },
     {
         q: "Is the Hostinger BD (Bangladesh) price the same as the India price?",
-        a: "No — Hostinger localizes pricing by region, so the Bangladesh (BD) storefront shows the same Premium, Unlimited, and Cloud lineup at slightly different local rates than the Indian ₹149/₹249/₹599 sale prices. Plan features are identical everywhere; the referral link opens your region's storefront with its live localized prices.",
+        a: "No — Hostinger localizes pricing by region, so the Bangladesh (BD) storefront shows the same Premium, Unlimited, and Cloud lineup at slightly different local rates than the Indian ₹139/₹199/₹599 sale prices. Plan features are identical everywhere; the referral link opens your region's storefront with its live localized prices.",
     },
 ];
 

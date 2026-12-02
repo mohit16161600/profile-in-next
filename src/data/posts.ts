@@ -643,8 +643,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 42,
-        title: "Hostinger Renewal Price India 2026: ₹149 → ₹449/mo",
-        description: "Premium renews at ₹449/mo once the ₹149 intro term ends. Every hosting and domain renewal rate in India, the 4-year cost math, and 5 legit ways to avoid the jump.",
+        title: "Hostinger Renewal Price India 2026: ₹139 → ₹449/mo",
+        description: "Premium renews at ₹449/mo once the ₹139 intro term ends. Every hosting and domain renewal rate in India, the 4-year cost math, and 5 legit ways to avoid the jump.",
         date: "August 9, 2026",
         updated: "September 1, 2026",
         readTime: "11 min read",
@@ -729,7 +729,7 @@ export const BLOG_POSTS: BlogPost[] = [
     {
         id: 38,
         title: "Cheap Web Hosting Under ₹200 in India (2026): 5 Real Picks",
-        description: "₹99 vs ₹149 vs ₹199 compared with real year-one math — who gives a free domain, which renewals bite, and the smartest budget pick. Price-checked August 2026.",
+        description: "₹99 vs ₹139 vs ₹199 compared with real year-one math — who gives a free domain, which renewals bite, and the smartest budget pick. Price-checked November 2026.",
         date: "August 9, 2026",
         updated: "September 7, 2026",
         readTime: "10 min read",
@@ -845,7 +845,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 33,
-        title: "Hostinger vs GoDaddy 2026: India Pricing From ₹149 (+Bluehost)",
+        title: "Hostinger vs GoDaddy 2026: India Pricing From ₹139 (+Bluehost)",
         description: "Hostinger vs GoDaddy head-to-head for India: real INR pricing from ₹139/mo, renewal traps, Mumbai data center speed and support — plus Bluehost compared. One clear 2026 winner.",
         date: "June 27, 2026",
         updated: "September 7, 2026",
@@ -869,8 +869,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 32,
-        title: "Hostinger Plans India 2026: ₹149–₹599 Full Price List",
-        description: "Every Hostinger plan priced for India — Premium ₹149, Unlimited ₹249, Cloud ₹599/mo, KVM VPS, real renewal rates, GST fine print, and which plan to buy.",
+        title: "Hostinger Plans India 2026: ₹139–₹599 Full Price List",
+        description: "Every Hostinger plan priced for India — Premium ₹139, Unlimited ₹199, Cloud ₹599/mo, KVM VPS, real renewal rates, GST fine print, and which plan to buy.",
         date: "June 24, 2026",
         updated: "September 7, 2026",
         readTime: "13 min read",
