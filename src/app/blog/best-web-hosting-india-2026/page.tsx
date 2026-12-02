@@ -5,6 +5,23 @@ import ShareButtons from "@/components/ShareButtons";
 import RelatedPosts from "@/components/RelatedPosts";
 
 const REFERRAL_URL = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
+const BLUEHOST_URL = "https://bluehost.sjv.io/YVvVaj";
+
+// Keyed by the host's name in HOSTS so a card only gets a button when there is a
+// real affiliate relationship behind it. Cloudways and DigitalOcean stay unlinked
+// until those programs are approved, rather than shipping a bare link that earns nothing.
+const AFFILIATE: Record<string, { url: string; label: string; note: string }> = {
+    Hostinger: {
+        url: REFERRAL_URL,
+        label: "Get Hostinger with Extra Discount →",
+        note: "Referral link auto-applies ~20% extra off the sale price · 30-day money-back",
+    },
+    Bluehost: {
+        url: BLUEHOST_URL,
+        label: "Check Bluehost Plans →",
+        note: "Affiliate link · best suited to US-audience sites · 30-day money-back",
+    },
+};
 const CANONICAL = "https://mohitkoli.in/blog/best-web-hosting-india-2026";
 
 export const metadata: Metadata = {
@@ -265,8 +282,9 @@ export default function BestWebHostingIndia() {
                         (including renewals), bundled features, and support</strong> — with honest cons for every single one.
                     </p>
                     <p className="text-xs text-gray-500 mb-8 border-l-2 border-white/10 pl-3">
-                        Disclosure: the Hostinger links use my referral code — it applies an extra discount for you and pays me a commission
-                        at no extra cost. No host paid for placement; the cons lists should make that obvious. Prices checked August 20, 2026.
+                        Disclosure: the Hostinger and Bluehost links are affiliate links — the Hostinger one also applies an extra discount
+                        for you, and both pay me a commission at no extra cost. No host paid for placement; the cons lists should make that
+                        obvious. Hostinger prices checked November 30, 2026.
                     </p>
 
                     {/* Early CTA — the first affiliate link used to sit most of the way down
@@ -419,17 +437,21 @@ export default function BestWebHostingIndia() {
                                         </ul>
                                     </div>
                                 </div>
-                                {h.rank === 1 && (
+                                {AFFILIATE[h.name] && (
                                     <div className="mt-5">
                                         <a
-                                            href={REFERRAL_URL}
+                                            href={AFFILIATE[h.name].url}
                                             target="_blank"
                                             rel="nofollow sponsored noopener"
-                                            className="inline-block bg-gradient-to-r from-purple-600 to-indigo-500 hover:from-purple-500 hover:to-indigo-400 text-white font-bold px-8 py-4 rounded-xl transition-all shadow-lg shadow-purple-900/40 hover:scale-[1.02]"
+                                            className={
+                                                h.rank === 1
+                                                    ? "inline-block bg-gradient-to-r from-purple-600 to-indigo-500 hover:from-purple-500 hover:to-indigo-400 text-white font-bold px-8 py-4 rounded-xl transition-all shadow-lg shadow-purple-900/40 hover:scale-[1.02]"
+                                                    : "inline-block bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold px-6 py-3 rounded-xl transition-all"
+                                            }
                                         >
-                                            Get Hostinger with Extra Discount →
+                                            {AFFILIATE[h.name].label}
                                         </a>
-                                        <p className="mt-2 text-xs text-gray-500">Referral link auto-applies ~20% extra off the sale price · 30-day money-back</p>
+                                        <p className="mt-2 text-xs text-gray-500">{AFFILIATE[h.name].note}</p>
                                     </div>
                                 )}
                             </div>
