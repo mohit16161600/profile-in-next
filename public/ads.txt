@@ -1,6 +1,10 @@
 #Ads.txt mohitkoli.in
 #Ads.txt managed by AdsTxtManager.com - the free ads.txt management tool for publishers
 ownerdomain=mohitkoli.in
+
+# Own Google AdSense account, added 3 December 2026.
+google.com, pub-8995489593934219, DIRECT, f08c47fec0942fa0
+
 # 35
 themediagrid.com, Q19AKF, DIRECT, 35d5010d7789b49d
 sonobi.com, 192ecdea01, RESELLER, d1a215d9eb5aee9e
