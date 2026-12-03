@@ -8,7 +8,9 @@ const REFERRAL_URL = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
 const CANONICAL = "https://mohitkoli.in/blog/hostinger-domain-price-india-2026";
 
 export const metadata: Metadata = {
-    title: "Hostinger Domain Price India: Year 1 vs Renewal, by TLD",
+    // Title rewritten 3 Dec 2026 from GSC data: 1,516 impressions, 0.5% CTR at position 8.4.
+    // "by TLD" is jargon and carried no number; the queries ask for actual prices.
+    title: "Hostinger Domain Price India: .in ₹99, .com ₹149 + Renewal",
     description:
         "That ₹99 .in renews near ₹1,000. Hostinger's real domain renewal list, when the free domain is not actually free, and where to register instead.",
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has

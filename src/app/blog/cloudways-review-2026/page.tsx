@@ -792,7 +792,6 @@ export default function CloudwaysReview() {
                                 table. Note that a referral credit and a promo code are separate things, and Cloudways only
                                 applies one discount code per checkout.
                             </p>
-                            <p className="mt-3 text-sm text-gray-500">[AFFILIATE_LINK: CLOUDWAYS]</p>
                         </div>
                     </section>
 

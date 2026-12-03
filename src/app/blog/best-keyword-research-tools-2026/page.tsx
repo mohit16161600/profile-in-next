@@ -213,7 +213,6 @@ export default function BestKeywordResearchTools() {
                         </p>
                         <p className="text-sm text-gray-500">
                             All prices in USD; rupee figures use ~₹95.6/USD (September 2026) and exclude bank forex markup and 18% GST where charged.
-                            <span className="ml-1">[AFFILIATE_LINK: MANGOOLS] · [AFFILIATE_LINK: SEMRUSH] · [AFFILIATE_LINK: SE_RANKING]</span>
                         </p>
                     </section>
 

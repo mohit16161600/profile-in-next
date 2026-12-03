@@ -294,7 +294,6 @@ export default function ShopifyVsWooCommerce() {
                             is no Starter tier on the India pricing page as of September 2026, whatever third-party
                             listicles claim.
                         </p>
-                        <p className="mt-3 text-sm text-gray-500">[AFFILIATE_LINK: SHOPIFY]</p>
                     </section>
 
                     <section className="mb-12">

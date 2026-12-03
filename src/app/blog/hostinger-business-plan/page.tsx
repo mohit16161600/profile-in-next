@@ -14,7 +14,7 @@ const PUBLISHED = "2026-08-24T00:00:00.000Z";
 const MODIFIED = "2026-11-30T00:00:00.000Z";
 
 export const metadata: Metadata = {
-    title: "Hostinger Business Plan 2026: It’s Now Called Unlimited",
+    title: "Hostinger Business Plan Price 2026: Now Unlimited, ₹199/mo",
     description:
         "Business is now Unlimited at ₹199/mo — and it renews at ₹649. What actually changed, who should skip it, and when Premium is genuinely enough.",
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     ],
     alternates: { canonical: CANONICAL },
     openGraph: {
-        title: "Hostinger Business Plan 2026: It’s Now Called Unlimited",
+        title: "Hostinger Business Plan Price 2026: Now Unlimited, ₹199/mo",
         description:
             "Business was renamed Unlimited in July 2026. What changed, the real ₹159.20/mo price, and whether it's still the plan to buy.",
         url: CANONICAL,
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "Hostinger Business Plan 2026: It’s Now Called Unlimited",
+        title: "Hostinger Business Plan Price 2026: Now Unlimited, ₹199/mo",
         description: "The rename explained, the real price, and who should still buy it.",
         images: [IMAGE],
     },

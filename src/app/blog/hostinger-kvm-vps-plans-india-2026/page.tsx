@@ -23,7 +23,7 @@ const PUBLISHED = "2026-09-07T00:00:00.000Z";
 const VERIFIED = VPS_VERIFIED;
 
 export const metadata: Metadata = {
-    title: "Hostinger KVM VPS India 2026: Which Plan, and the Catch",
+    title: "Hostinger KVM VPS India 2026: KVM 1, 2, 4, 8 Price List",
     description:
         "KVM 4 more than doubles at renewal — ₹1,099 to ₹2,399. Every Hostinger VPS plan's specs, real renewal rate, and which one is worth buying.",
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     ],
     alternates: { canonical: CANONICAL },
     openGraph: {
-        title: "Hostinger KVM VPS India 2026: Which Plan, and the Catch",
+        title: "Hostinger KVM VPS India 2026: KVM 1, 2, 4, 8 Price List",
         description:
             "Every Hostinger KVM VPS plan priced for India — KVM 1 to KVM 8, sale price, renewal rate, specs and which one is actually worth buying.",
         url: CANONICAL,

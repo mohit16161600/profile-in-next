@@ -695,7 +695,6 @@ export default function DoVsVultrVsCloudways() {
                                     removed and cannot be transferred or refunded, and anything still running when the
                                     window closes starts billing your card, so destroy test resources before day 60.
                                 </p>
-                                <p className="mt-3 text-xs text-gray-500">[AFFILIATE_LINK: DIGITALOCEAN]</p>
                             </div>
                             <div className="rounded-2xl border border-emerald-500/30 bg-emerald-500/[0.07] p-6">
                                 <h3 className="text-lg font-bold text-white mb-2">Cloudways — $25 credit</h3>
@@ -705,7 +704,6 @@ export default function DoVsVultrVsCloudways() {
                                     discount that vanishes at renewal. There is also a 3-day free trial with no card
                                     required if you would rather test before committing anything at all.
                                 </p>
-                                <p className="mt-3 text-xs text-gray-500">[AFFILIATE_LINK: CLOUDWAYS]</p>
                             </div>
                         </div>
                         <p className="text-gray-300 leading-8">

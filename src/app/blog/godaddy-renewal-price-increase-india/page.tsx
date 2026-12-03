@@ -9,9 +9,12 @@ const REFERRAL_URL_GENERAL = "https://www.hostinger.com/in?REFERRALCODE=HOSTFIFT
 const CANONICAL = "https://mohitkoli.in/blog/godaddy-renewal-price-increase-india";
 
 export const metadata: Metadata = {
-    title: "GoDaddy Domain Renewal Price India 2026: Why Cost Jumps 2–4×",
+    // Title rewritten 3 Dec 2026 from GSC data: 990 impressions, 1.2% CTR at position 6.8.
+    // Almost every query is "godaddy domain price / pricing / charges / price list" — people
+    // want the list, not an explanation of why it rises. Lead with the list, keep the hook.
+    title: "GoDaddy Domain Price India 2026: Full List + ₹1,599 Renewal",
     description:
-        "GoDaddy renewal price in India 2026: .com renews at ₹1,599/yr and hosting jumps 2–4× (Economy ₹219 → ₹599). Check your real cost before you pay.",
+        "Every GoDaddy domain price for India in one list — first year and the renewal it jumps to. .com renews at ₹1,599/yr and hosting climbs 2–4×.",
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
     // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [

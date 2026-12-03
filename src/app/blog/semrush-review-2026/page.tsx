@@ -354,7 +354,6 @@ export default function SemrushReview() {
                                 research on your own site and decide honestly whether the subscription earns its place.
                                 It costs nothing extra either way.
                             </p>
-                            <p className="text-sm text-gray-500">[AFFILIATE_LINK: SEMRUSH]</p>
                         </div>
                     </section>
 

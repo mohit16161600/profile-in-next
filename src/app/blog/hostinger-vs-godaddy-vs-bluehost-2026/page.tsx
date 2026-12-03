@@ -10,9 +10,12 @@ const BLUEHOST_URL = "https://bluehost.sjv.io/c/7673063/1376228/11352";
 const CANONICAL = "https://mohitkoli.in/blog/hostinger-vs-godaddy-vs-bluehost-2026";
 
 export const metadata: Metadata = {
-    title: "Hostinger vs GoDaddy vs Bluehost India: 4-Year Cost",
+    // Title rewritten 3 Dec 2026 from GSC data: the top query is "hostinger vs godaddy which
+    // is better in india" — 55 impressions at position 5.1 and zero clicks. The old title
+    // offered an analysis; the searcher is asking a question and wants it answered.
+    title: "Hostinger vs GoDaddy India 2026: Which Is Better, Really",
     description:
-        "₹69 vs ₹89 is the wrong comparison — GoDaddy's entry plan has no SSL, email or domain. Renewals, India latency and 4-year totals for all three.",
+        "Hostinger wins on India price and speed; GoDaddy's entry plan has no SSL, email or domain. The verdict, the renewals, and 4-year totals for both (plus Bluehost).",
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
     // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [

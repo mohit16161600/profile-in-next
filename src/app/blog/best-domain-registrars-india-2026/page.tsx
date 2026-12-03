@@ -409,7 +409,6 @@ export default function BestDomainRegistrars() {
                                     and says USA Today named it the number one registrar for 2023 through 2025. The
                                     catch for an Indian buyer is not safety, it is billing: dollars only, no GST invoice,
                                     no UPI, no Indian phone line.
-                                    <span className="text-gray-500"> [AFFILIATE_LINK: PORKBUN]</span>
                                 </p>
                             </div>
                             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6">

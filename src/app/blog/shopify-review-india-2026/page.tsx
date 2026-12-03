@@ -7,7 +7,12 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/shopify-review-india-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/shopify-review-india-2026.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
-const MODIFIED = "2026-09-14T00:00:00.000Z";
+const MODIFIED = "2026-12-02T00:00:00.000Z";
+
+// Shopify's own affiliate program declined this site (2 Dec 2026), so the only
+// honest money link here is the WooCommerce path the review already recommends
+// to low-margin sellers.
+const REFERRAL_URL = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
 
 export const metadata: Metadata = {
     title: "Shopify Review India 2026: The 2% Every Order Costs You",
@@ -309,8 +314,25 @@ export default function ShopifyReviewIndia() {
                             <Link href="/blog/shopify-vs-woocommerce" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
                                 Shopify vs WooCommerce for Indian sellers
                             </Link>.
-                            <span className="text-gray-500"> [AFFILIATE_LINK: SHOPIFY]</span>
                         </p>
+                        <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.03] p-6">
+                            <p className="text-sm text-gray-300 leading-7">
+                                Going the WooCommerce route instead? It needs hosting of its own. Hostinger&rsquo;s
+                                Premium plan is ₹139/mo on a 48-month term and renews at ₹449/mo — enough for a
+                                WooCommerce store at small volumes, and a fraction of Shopify&rsquo;s fixed cost.
+                            </p>
+                            <a
+                                href={REFERRAL_URL}
+                                target="_blank"
+                                rel="nofollow sponsored noopener"
+                                className="mt-4 inline-block bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold px-6 py-3 rounded-xl transition-all"
+                            >
+                                Check Hostinger Plans →
+                            </a>
+                            <p className="mt-2 text-xs text-gray-500">
+                                Referral link · prices exclude GST · checked 30 November 2026
+                            </p>
+                        </div>
                     </section>
 
                     <section className="mb-12">

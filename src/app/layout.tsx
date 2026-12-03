@@ -60,11 +60,9 @@ export const metadata: Metadata = {
     creator: "@mohitko86979490",
     site: "@mohitko86979490",
   },
-  icons: {
-    icon: "/favicon.ico",
-    apple: "/assets/mohit-koli-profile-photo.jpg",
-    shortcut: "/favicon.ico",
-  },
+  // No `icons` block on purpose. src/app/{favicon.ico,icon.png,apple-icon.png}
+  // are picked up by Next's file convention, which serves them on hashed URLs —
+  // so a changed icon actually reaches browsers instead of sitting in cache.
   category: "technology",
   other: {
     "geo.region": "IN",

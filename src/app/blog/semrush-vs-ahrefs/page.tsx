@@ -284,7 +284,6 @@ export default function SemrushVsAhrefs() {
                                 Start from a referral link — partner links often carry an extended trial rather than the
                                 standard 7 days, which is enough time to test it on your own site properly.
                             </p>
-                            <p className="text-sm text-gray-500">[AFFILIATE_LINK: SEMRUSH]</p>
                         </div>
                     </section>
 

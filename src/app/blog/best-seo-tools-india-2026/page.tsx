@@ -195,7 +195,6 @@ export default function BestSeoToolsIndia() {
                                 longer trial costs you nothing and gives you enough time to actually judge whether the
                                 subscription is worth ₹13,000-plus a month.
                             </p>
-                            <p className="mt-3 text-sm text-gray-500">[AFFILIATE_LINK: SEMRUSH]</p>
                         </div>
                     </section>
 
@@ -210,7 +209,6 @@ export default function BestSeoToolsIndia() {
                             Its database is smaller and its competitor intelligence is shallower. For a site publishing a
                             few posts a month and tracking a few dozen keywords, neither of those limits will bite. This
                             is the tool I would tell someone starting a blog to buy — if they buy anything at all.
-                            <span className="text-gray-500"> [AFFILIATE_LINK: MANGOOLS]</span>
                         </p>
                     </section>
 
@@ -253,7 +251,6 @@ export default function BestSeoToolsIndia() {
                                     Correction from August: white-label reporting and client seats are not in Core — they need
                                     the Agency Pack add-on at $69/month, annual billing only. Not enough of a saving over
                                     Semrush to switch unless agency reporting is the reason.
-                                    <span className="text-gray-500"> [AFFILIATE_LINK: SE_RANKING]</span>
                                 </p>
                             </div>
                             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6">
@@ -263,7 +260,6 @@ export default function BestSeoToolsIndia() {
                                     page against what already ranks. As of September 2026: Discovery $49/mo (120 documents),
                                     Standard $99/mo (360 documents), both billed yearly — Surfer prints only annual prices.
                                     Useful as a second subscription alongside Semrush or Mangools; useless as your only one.
-                                    <span className="text-gray-500"> [AFFILIATE_LINK: SURFER]</span>
                                 </p>
                             </div>
                         </div>
