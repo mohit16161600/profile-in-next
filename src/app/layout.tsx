@@ -104,6 +104,18 @@ export default function RootLayout({
             } as React.MetaHTMLAttributes<HTMLMetaElement>)}
           />
         ))}
+        {/*
+          AdSense ownership verification. Written as a raw <script> in <head> on purpose:
+          next/script with afterInteractive only emits a <link rel="preload"> server-side
+          and injects the real tag from JavaScript, which the AdSense crawler never sees —
+          that is exactly why the first verification attempt failed. `async` keeps it off
+          the critical path. Ad units are placed per page, not here.
+        */}
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8995489593934219"
+          crossOrigin="anonymous"
+        />
         {/* Scroll-reveal is progressive enhancement: without JS the content is shown as-is. */}
         <noscript>
           <style>{".reveal{opacity:1!important;transform:none!important}"}</style>
@@ -214,14 +226,6 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', '${GA_ID}');`}
         </Script>
-        {/* AdSense site-ownership verification. afterInteractive keeps it off the
-            critical path, same as GA4. Ad units themselves are placed per page,
-            not here — money pages earn far more from affiliate clicks than ads. */}
-        <Script
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8995489593934219"
-          strategy="afterInteractive"
-          crossOrigin="anonymous"
-        />
       </body>
     </html>
   );
