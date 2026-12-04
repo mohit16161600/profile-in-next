@@ -10,9 +10,13 @@ const CANONICAL = "https://mohitkoli.in/blog/hostinger-domain-price-india-2026";
 export const metadata: Metadata = {
     // Title rewritten 3 Dec 2026 from GSC data: 1,516 impressions, 0.5% CTR at position 8.4.
     // "by TLD" is jargon and carried no number; the queries ask for actual prices.
-    title: "Hostinger Domain Price India: .in ₹99, .com ₹149 + Renewal",
+    //
+    // Corrected 4 Dec 2026: the 3 Dec version said ".in ₹99, .com ₹149". Both numbers were
+    // stale — hostinger.com/in/domains and /in/tld/in-domain now list ₹1 for the first year
+    // on .in and .com. The renewal is the real number and it is what this page is about.
+    title: "Hostinger Domain Price India: .in ₹1 First Year, ₹899 Renewal",
     description:
-        "That ₹99 .in renews near ₹1,000. Hostinger's real domain renewal list, when the free domain is not actually free, and where to register instead.",
+        "That ₹1 .in renews at ₹899/yr and .com at ₹1,499/yr. Hostinger's real renewal list for India, when the free domain is not actually free, and the five-year maths before you pay.",
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
     // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -31,7 +35,7 @@ export const metadata: Metadata = {
     ],
     alternates: { canonical: CANONICAL },
     openGraph: {
-        title: "Hostinger Domain Price in India 2026: .in from ₹99, .com ₹149",
+        title: "Hostinger Domain Price in India 2026: .in ₹1, Renews ₹899",
         description:
             "Real .in and .com prices in India — first-year vs renewal for every popular extension, the free-domain trick, and the renewal maths before you pay.",
         url: CANONICAL,
@@ -40,7 +44,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "Hostinger Domain Price in India 2026 (.in ₹99, .com ₹149)",
+        title: "Hostinger Domain Price in India 2026 (.in ₹1, renews ₹899)",
         description: "Real registration vs renewal costs for .in, .com, .store and more, the free-domain trick, and the cheapest way to register a domain in India.",
         images: ["/assets/blog/hostinger-domain-price-india-2026.png"],
     },
@@ -49,11 +53,11 @@ export const metadata: Metadata = {
 const FAQ = [
     {
         q: "What is the Hostinger .com domain price in India?",
-        a: "A .com typically registers around ₹149–₹749 for the first year on Hostinger's sale and renews around ₹1,199/year. The exact intro price rotates with sales, but .com renewal sits near ₹1,199 almost everywhere — so compare on the renewal price, not the flashy first-year number.",
+        a: "Checked on 4 December 2026: a .com is ₹1 for the first year on a 3-year term and renews at ₹1,499/year. The first-year price rotates with sales, but the renewal is the number you pay every year after — so compare on ₹1,499, not on ₹1.",
     },
     {
         q: "What is the Hostinger .in domain price in India for 2026?",
-        a: "A .in (India's country domain) is one of the cheapest options on Hostinger: roughly ₹99–₹299 for the first year and about ₹699/year on renewal. If your audience is Indian, .in is excellent value and signals a local business to visitors.",
+        a: "Checked on 4 December 2026: a .in is ₹1 for the first year and renews at ₹899/year — the lowest renewal in Hostinger's India price table. If your audience is Indian, .in is the best value here and signals a local business to visitors.",
     },
     {
         q: "Can I get a domain for free with Hostinger?",
@@ -73,7 +77,7 @@ const FAQ = [
     },
     {
         q: "What is the Hostinger domain renewal price in India?",
-        a: "Typical Hostinger India renewal rates: .in and .co.in around ₹699/year, .xyz around ₹899/year, .com around ₹1,199/year — while .online (~₹2,299), .shop (~₹2,799), .store and .tech (~₹3,499) renew far higher. Renewal is what you pay every year after the first, so choose your extension by that number, not the sale price.",
+        a: "Hostinger India renewal rates, read off their own price table on 4 December 2026: .in ₹899/year, .com ₹1,499, .org and .net ₹1,749, .online ₹3,489, .shop ₹3,879, .store ₹5,329, .tech ₹6,199 and .ai ₹10,649. Renewal is what you pay every year after the first, so choose your extension by that number, not the sale price.",
     },
     {
         q: "Which Hostinger hosting plans include a free domain?",
@@ -81,11 +85,11 @@ const FAQ = [
     },
     {
         q: "Is Hostinger cheaper than GoDaddy for domain registration in India?",
-        a: "On total cost, usually yes. First-year offers look similar at both registrars, but Hostinger's renewals stay in the standard band — around ₹699/year for .in and ₹1,199/year for .com — and WHOIS privacy is included free. GoDaddy has repeatedly raised renewal prices in India, so always compare the renewal line, not the first-year banner.",
+        a: "On total cost, usually yes. First-year offers look similar at both registrars, but Hostinger's published renewals are ₹899/year for .in and ₹1,499/year for .com, and WHOIS privacy is included free. GoDaddy has repeatedly raised renewal prices in India, so always compare the renewal line, not the first-year banner.",
     },
     {
         q: "How much does it cost to transfer a domain to Hostinger?",
-        a: "A transfer is usually priced close to the extension's normal renewal rate — near the ~₹1,199 band for a .com, less for a .in — and it adds one full year of registration to your domain, so the money isn't wasted. You'll need the EPP/auth code from your current registrar, and the domain must be at least 60 days past registration.",
+        a: "Hostinger lists transfer separately from renewal. On 4 December 2026 a .com transfer was ₹969 — below its ₹1,499 renewal — and a transfer adds one full year of registration to your domain, so the money isn't wasted. You'll need the EPP/auth code from your current registrar, and the domain must be at least 60 days past registration.",
     },
 ];
 
@@ -93,12 +97,12 @@ const jsonLd = [
     {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        headline: "Hostinger Domain Price in India 2026: .in from ₹99, .com ₹149",
+        headline: "Hostinger Domain Price in India 2026: .in ₹1, Renews ₹899",
         description:
-            "That ₹99 .in renews near ₹1,000. Hostinger's real domain renewal list, when the free domain is not actually free, and where to register instead.",
+            "That ₹1 .in renews at ₹899/yr and .com at ₹1,499/yr. Hostinger's real renewal list for India, when the free domain is not actually free, and the five-year maths before you pay.",
         image: "https://mohitkoli.in/assets/blog/hostinger-domain-price-india-2026.png",
         datePublished: "2026-07-17T00:00:00.000Z",
-        dateModified: "2026-08-20T00:00:00.000Z",
+        dateModified: "2026-12-04T00:00:00.000Z",
         author: {
             "@type": "Person",
             name: "Mohit Koli",
@@ -141,15 +145,23 @@ const jsonLd = [
 ];
 
 // [extension, first-year (sale), renewal/yr, best for]
+//
+// Read off hostinger.com/in/domains and /in/tld/in-domain on 4 December 2026. Exact
+// figures, not bands: Hostinger publishes one first-year price and one renewal price per
+// extension, so a range would be less accurate, not more cautious.
+//
+// .co.in and .xyz were dropped on 4 Dec 2026 — they were not in the price table that was
+// checked, and a number nobody verified does not belong next to nine that were.
 const DOMAINS: [string, string, string, string][] = [
-    [".com", "~₹149–₹749", "~₹1,199", "The default — trusted worldwide, best for brands"],
-    [".in", "~₹99–₹299", "~₹699", "Indian audience, lowest cost, local trust signal"],
-    [".co.in", "~₹99–₹399", "~₹699", "Indian businesses when .in is taken"],
-    [".online", "~₹99–₹299", "~₹2,299", "Cheap year-one, but check the high renewal"],
-    [".store", "~₹199–₹399", "~₹3,499", "Ecommerce vibe — renewal is steep, weigh it"],
-    [".xyz", "~₹99–₹199", "~₹899", "Startups, side-projects, cheap experiments"],
-    [".tech", "~₹399–₹799", "~₹3,499", "Dev / SaaS brands (pricey to renew)"],
-    [".shop", "~₹99–₹399", "~₹2,799", "Stores wanting a keyword-rich domain"],
+    [".in", "₹1", "₹899", "Indian audience, lowest renewal here, local trust signal"],
+    [".com", "₹1 (3-yr term)", "₹1,499", "The default — trusted worldwide, best for brands"],
+    [".org", "₹1 (3-yr term)", "₹1,749", "Nonprofits, clubs, communities"],
+    [".net", "₹999 (2-yr term)", "₹1,749", "The long-standing fallback when .com is gone"],
+    [".online", "₹99", "₹3,489", "Cheap year one, then 35× that — check the renewal"],
+    [".shop", "₹99", "₹3,879", "Stores wanting a keyword-rich domain"],
+    [".store", "₹99", "₹5,329", "Ecommerce vibe — renewal is the steepest here"],
+    [".tech", "₹489", "₹6,199", "Dev / SaaS brands (very pricey to renew)"],
+    [".ai", "₹4,849 (2-yr only)", "₹10,649", "AI products — expensive both years"],
 ];
 
 export default function HostingerDomainPriceIndia() {
@@ -216,10 +228,10 @@ export default function HostingerDomainPriceIndia() {
                     <section className="mb-12 rounded-2xl border border-primary-500/30 bg-primary-500/[0.06] p-6">
                         <h2 className="text-2xl font-bold text-white mb-3">The 30-second answer</h2>
                         <ul className="space-y-2 text-gray-300 leading-7">
-                            <li>🇮🇳 <strong className="text-white">Cheapest good option:</strong> a <strong>.in</strong> domain — about ₹99–₹299 year one, ~₹699 renewal.</li>
-                            <li>🌐 <strong className="text-white">Most trusted:</strong> a <strong>.com</strong> — ~₹149–₹749 year one, ~₹1,199 renewal.</li>
+                            <li>🇮🇳 <strong className="text-white">Cheapest good option:</strong> a <strong>.in</strong> domain — <strong>₹1</strong> year one, <strong>₹899/yr</strong> renewal.</li>
+                            <li>🌐 <strong className="text-white">Most trusted:</strong> a <strong>.com</strong> — <strong>₹1</strong> year one on a 3-year term, <strong>₹1,499/yr</strong> renewal.</li>
                             <li>🎁 <strong className="text-white">Free for year one:</strong> buy any Hostinger <strong>Premium+ plan (12 months or longer)</strong> — the domain is included.</li>
-                            <li>⚠️ <strong className="text-white">Watch out:</strong> .store / .online / .tech look cheap year one but renew at ₹2,300–₹3,500. Judge on the renewal.</li>
+                            <li>⚠️ <strong className="text-white">Watch out:</strong> .store renews at <strong>₹5,329</strong> and .tech at <strong>₹6,199</strong> — both cost ₹99–₹489 in year one. Judge on the renewal.</li>
                         </ul>
                     </section>
 
@@ -227,14 +239,16 @@ export default function HostingerDomainPriceIndia() {
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">Hostinger .in domain price in India (2026)</h2>
                         <p className="text-gray-300 leading-8 mb-4">
-                            <strong className="text-white">Short answer:</strong> a .in domain on Hostinger costs about{" "}
-                            <strong className="text-white">₹99–₹299 for the first year</strong> and roughly{" "}
-                            <strong className="text-white">₹699/year on renewal</strong>.
+                            <strong className="text-white">Short answer:</strong> a .in domain on Hostinger costs{" "}
+                            <strong className="text-white">₹1 for the first year</strong> and renews at{" "}
+                            <strong className="text-white">₹899/year</strong>. Both figures are off Hostinger&apos;s own .in page, read
+                            on 4 December 2026.
                         </p>
                         <p className="text-gray-300 leading-8">
-                            .in is India&apos;s country-code domain, run by NIXI, and it&apos;s the best value on this whole page: the renewal
-                            is close to half of what a .com costs every year, and to Indian visitors it reads as a local business. The same
-                            ~₹699 renewal applies to .co.in, which is the usual fallback when your exact .in name is taken. If the domain is
+                            .in is India&apos;s country-code domain, run by NIXI, and it&apos;s the best value on this whole page: ₹899 is the
+                            lowest renewal in the entire table, roughly ₹600 a year under a .com, and to Indian visitors it reads as a local
+                            business. Do not let the ₹1 fool you into thinking the domain is cheap — ₹1 is year one only, and from year two
+                            you pay ₹899 every single year for as long as you keep the name. If the domain is
                             for a real project, register it for two or more years upfront — you lock today&apos;s rate for the whole term and
                             remove any risk of losing the name to a missed renewal email. And if you need hosting anyway, a Premium+ plan
                             makes the first-year .in registration free entirely (details below).
@@ -245,9 +259,12 @@ export default function HostingerDomainPriceIndia() {
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">Hostinger .com domain price in India (2026)</h2>
                         <p className="text-gray-300 leading-8 mb-4">
-                            A .com on Hostinger registers for about{" "}
-                            <strong className="text-white">₹149–₹749 in year one</strong> — the exact sale price rotates — and renews near{" "}
-                            <strong className="text-white">₹1,199/year</strong>.
+                            A .com on Hostinger registers for{" "}
+                            <strong className="text-white">₹1 in year one on a 3-year term</strong> — the exact sale price rotates — and renews at{" "}
+                            <strong className="text-white">₹1,499/year</strong>. Note the condition attached to that ₹1: Hostinger lists it
+                            &ldquo;with 3-year term&rdquo;, so it is a three-year commitment, not a one-year ₹1 domain. Check the exact
+                            amount on the checkout screen before you pay — the order page is the only place that shows what actually leaves
+                            your account.
                         </p>
                         <p className="text-gray-300 leading-8">
                             .com renewal pricing is anchored by Verisign&apos;s wholesale fee, so every registrar renews it in roughly the same
@@ -257,7 +274,7 @@ export default function HostingerDomainPriceIndia() {
                                 GoDaddy&apos;s renewal price increase in India
                             </Link>
                             . If the brand matters — a business, a product, a personal portfolio you&apos;ll keep for years — take the .com,
-                            budget ~₹1,199/year, and register 2+ years so the flashy first-year number stops mattering at all.
+                            budget ₹1,499/year, and register 2+ years so the flashy first-year number stops mattering at all.
                         </p>
                     </section>
 
@@ -265,8 +282,9 @@ export default function HostingerDomainPriceIndia() {
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">Full price sheet: every extension, first year vs renewal</h2>
                         <p className="text-gray-300 leading-8 mb-6">
-                            The gap between the two number columns is the whole point — a domain that costs ₹199 today can cost ₹3,499 next
-                            year. Pick by the <strong className="text-white">renewal</strong> column and the first-year price stops mattering.
+                            The gap between the two number columns is the whole point — a .store costs ₹99 today and ₹5,329 next
+                            year. That is 53× the price for the same name. Pick by the <strong className="text-white">renewal</strong> column
+                            and the first-year price stops mattering.
                         </p>
                         <div className="overflow-x-auto rounded-2xl border border-white/10">
                             <table className="w-full text-left text-sm">
@@ -290,7 +308,7 @@ export default function HostingerDomainPriceIndia() {
                                 </tbody>
                             </table>
                         </div>
-                        <p className="text-sm text-gray-500 mt-3">Figures are typical 2026 India prices in INR and move with Hostinger&apos;s sales. Always confirm on the live checkout.</p>
+                        <p className="text-sm text-gray-500 mt-3">Every figure above was read off hostinger.com/in/domains and their .in extension page on <strong className="text-gray-300">4 December 2026</strong>, in INR, during their year-end sale. First-year prices move with Hostinger&apos;s sales; renewals move far less. Always confirm on the live checkout.</p>
                     </section>
 
                     {/* Renewal prices */}
@@ -298,9 +316,10 @@ export default function HostingerDomainPriceIndia() {
                         <h2 className="text-3xl font-bold text-white mb-4">Hostinger domain renewal price in India</h2>
                         <p className="text-gray-300 leading-8 mb-6">
                             This is the price you pay <em>every</em> year after the first, so it deserves its own table. Run the 5-year maths
-                            before you fall for a cheap extension: a ₹199 .store costs about{" "}
-                            <strong className="text-white">₹14,195 over five years</strong> (₹199 + 4 × ₹3,499), while a ₹99 .in costs about{" "}
-                            <strong className="text-white">₹2,895</strong> (₹99 + 4 × ₹699) — nearly five times cheaper for the same job.
+                            before you fall for a cheap extension: a ₹99 .store costs{" "}
+                            <strong className="text-white">₹21,415 over five years</strong> (₹99 + 4 × ₹5,329), while a ₹1 .in costs{" "}
+                            <strong className="text-white">₹3,597</strong> (₹1 + 4 × ₹899) — nearly six times cheaper for the same job.
+                            Both start under ₹100. That is the entire trap in one line.
                         </p>
                         <div className="overflow-x-auto rounded-2xl border border-white/10">
                             <table className="w-full text-left text-sm">
@@ -401,14 +420,14 @@ export default function HostingerDomainPriceIndia() {
                                     <li>• You want the most recognised, most-trusted extension</li>
                                     <li>• You may sell or grow beyond India someday</li>
                                     <li>• It&apos;s a personal brand or product name</li>
-                                    <li>• You&apos;re fine paying ~₹1,199/yr to renew</li>
+                                    <li>• You&apos;re fine paying ₹1,499/yr to renew</li>
                                 </ul>
                             </div>
                             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6">
                                 <h3 className="text-xl font-semibold text-white mb-2">Choose .in / .co.in if…</h3>
                                 <ul className="space-y-2 text-sm text-gray-300 leading-6">
                                     <li>• Your customers are in India</li>
-                                    <li>• You want the lowest price (~₹699/yr renewal)</li>
+                                    <li>• You want the lowest price (₹899/yr renewal)</li>
                                     <li>• The .com you wanted is already taken</li>
                                     <li>• You want an instant &quot;local business&quot; signal</li>
                                 </ul>
@@ -422,8 +441,8 @@ export default function HostingerDomainPriceIndia() {
                         <h2 className="text-3xl font-bold text-white mb-4">Hostinger vs GoDaddy: domain price in India</h2>
                         <p className="text-gray-300 leading-8">
                             This is the comparison most Indian buyers actually make before checkout. On the first-year price the two look
-                            almost identical — both run ₹99-style sale offers on .in and .com. The separation happens at renewal:
-                            Hostinger&apos;s renewals sit in the standard registry-anchored band (~₹699/year for .in, ~₹1,199/year for
+                            almost identical — both run near-free sale offers on .in and .com. The separation happens at renewal:
+                            Hostinger&apos;s renewals sit in the standard registry-anchored band (₹899/year for .in, ₹1,499/year for
                             .com), and WHOIS privacy is included free, so the price you see in the table above is genuinely the whole bill.
                             GoDaddy, by contrast, has raised renewal rates in India repeatedly — which is why I keep a separate post
                             tracking those increases. If you&apos;re weighing the two companies end to end — domains, hosting, renewals and
@@ -441,7 +460,7 @@ export default function HostingerDomainPriceIndia() {
                         <ol className="space-y-4">
                             {[
                                 ["Search your name", "Use the domain checker to see which extensions are free. If your exact .com is taken, try a .in or add a short prefix/suffix rather than a random hyphenated name."],
-                                ["Compare the renewal, not the sale", "Open the price table above. A ₹199 .store that renews at ₹3,499 is not cheap. Decide on the long-term number."],
+                                ["Compare the renewal, not the sale", "Open the price table above. A ₹99 .store that renews at ₹5,329 is not cheap. Decide on the long-term number."],
                                 ["Register for 2+ years if it matters", "For a real business, register multiple years upfront — you lock the price and never risk losing the name to an expiry slip."],
                                 ["Turn on free WHOIS privacy", "Hostinger includes it free — keep your name, email and phone off the public WHOIS record."],
                                 ["Bundle hosting to get year one free", "If you need a site, buy a Premium+ plan and claim the domain free instead of paying for it separately."],
@@ -516,7 +535,7 @@ export default function HostingerDomainPriceIndia() {
 
                     <div className="glass rounded-xl p-6 border border-white/5">
                         <h3 className="text-lg font-bold text-white mb-4">Share This Guide</h3>
-                        <ShareButtons url={CANONICAL} title="Hostinger Domain Price in India 2026: .in from ₹99, .com ₹149" />
+                        <ShareButtons url={CANONICAL} title="Hostinger Domain Price in India 2026: .in ₹1, renews ₹899" />
                     </div>
                     <RelatedPosts slug="hostinger-domain-price-india-2026" />
                 </article>

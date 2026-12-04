@@ -8,7 +8,11 @@ const CANONICAL = "https://mohitkoli.in/blog/best-domain-registrars-india-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/best-domain-registrars-india-2026.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
 const UPDATED = "2026-11-30T00:00:00.000Z";
-const TITLE = "Best Domain Registrars India 2026: Ranked by Renewal Cost";
+// Title rewritten 4 Dec 2026. GSC: 1,583 impressions, 0.8% CTR at position 7.5 — rank was
+// fine, the title just carried no number. "Ranked by Renewal Cost" states the method; the
+// queries want the figure. ₹1 and ₹1,499 are Hostinger's own published .com prices, read on
+// 4 December 2026, and they are exactly the gap this page is about.
+const TITLE = "Best Domain Registrar India 2026: ₹1 Now, ₹1,499 Later";
 
 const HOSTINGER = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
 const HOSTINGER_TRANSFER = "https://www.hostinger.com/in/domain-transfer?REFERRALCODE=mohitkoli";
@@ -18,7 +22,7 @@ const NAMECHEAP = "https://namecheap.pxf.io/c/7673063/1632743/5618";
 export const metadata: Metadata = {
     title: TITLE,
     description:
-        "Year one is cheap everywhere. Only a few registrars keep the price flat at renewal — 8 compared on five-year cost, GST, UPI billing and .in e-KYC.",
+        "A .com is ₹1 in year one and ₹1,499 every year after. Only a few registrars keep the price flat at renewal — 8 compared on five-year cost, GST, UPI billing and .in e-KYC.",
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
     // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -754,8 +758,8 @@ export default function BestDomainRegistrars() {
                         </p>
                         <p className="text-gray-300 leading-8 mb-4">
                             Concretely, on Hostinger&apos;s 48-month shared terms:{" "}
-                            <strong className="text-white">Premium at ₹139/mo</strong> (77% off ₹599, renewing at
-                            ₹449/mo) and <strong className="text-white">Unlimited at ₹199/mo</strong> (72% off ₹699,
+                            <strong className="text-white">Premium at ₹139/mo</strong> (80% off ₹679, renewing at
+                            ₹449/mo) and <strong className="text-white">Unlimited at ₹199/mo</strong> (75% off ₹799,
                             renewing at ₹649/mo), with 18% GST added at checkout and the domain free for year one on
                             both. Premium covers three websites on 20 GB SSD; Unlimited covers unlimited sites on 50 GB
                             NVMe. A referral takes a further 20% off the sale price on new purchases only — ₹111.20 and
