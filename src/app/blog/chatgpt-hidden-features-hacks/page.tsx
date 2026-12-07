@@ -120,7 +120,7 @@ export default function ChatGPTGodModeHacks() {
               }
             },
             "datePublished": "2026-05-10",
-            "dateModified": "2026-11-14T00:00:00.000Z",
+            "dateModified": "2026-12-07T00:00:00.000Z",
             "mainEntityOfPage": {
               "@type": "WebPage",
               "@id": "https://mohitkoli.in/blog/chatgpt-hidden-features-hacks"
@@ -196,7 +196,7 @@ export default function ChatGPTGodModeHacks() {
             <span>|</span>
             <time dateTime="2026-05-10">MAY 10, 2026</time>
             <span>|</span>
-            <time dateTime="2026-11-14" className="text-green-500">UPDATED: NOVEMBER 14, 2026</time>
+            <time dateTime="2026-12-07" className="text-green-500">UPDATED: DECEMBER 7, 2026</time>
             <span>|</span>
             <span className="flex items-center gap-1">
               READ_TIME: 11 MIN
@@ -290,7 +290,7 @@ export default function ChatGPTGodModeHacks() {
             Why it works: each rule kills a default behavior that wastes your time—filler intros, over-explained basics, and the "happy to help" padding. Be clear about what it does <em>not</em> do, though. It won't make the model smarter, and it won't unlock anything OpenAI has deliberately locked. It changes the shape and tone of what comes back, not the underlying capability. That's still a real win when you're reading fifty replies a day. Treat it as your base layer, then stack task-specific prompts from my library of the <Link href="/blog/best-chatgpt-prompts-2026" className="text-green-400 underline hover:text-green-300">best ChatGPT prompts for 2026</Link> on top of it.
           </p>
           <div className="p-8 bg-white/5 rounded-2xl border border-white/10 mb-12">
-            <h3 className="text-green-400 font-bold mb-4">Which model is answering you in September 2026</h3>
+            <h3 className="text-green-400 font-bold mb-4">Which model is answering you</h3>
             <p className="text-gray-400 leading-relaxed">
               GPT-5.6 Sol first reached paid ChatGPT plans on 9 July 2026. On 6 August 2026 OpenAI said GPT-5.6 Luna would replace GPT-5.5 Instant as the default for Free and Go users that week, with unlimited text chats and a Think button from the following week (limits still apply to file uploads, images and other tools). Plus and Pro got an updated GPT-5.6 Sol that powers both quick answers and deeper reasoning, with a slider for effort. GPT-6 Astra was introduced on 3 September 2026, first for a limited set of organizations, and is rolling out to Plus, Pro, Business and Enterprise. The god mode prompt works the same on Luna and Sol—the Think option or effort slider is the real &quot;more brain&quot; control.
             </p>
@@ -465,9 +465,19 @@ export default function ChatGPTGodModeHacks() {
           <p className="text-gray-400 mb-6 leading-relaxed">
             GPT-Live (launched 8 July 2026) is full-duplex: it listens while speaking, signals attention with phrases like &quot;mhmm&quot;, stays quiet when you need a moment, and lets you interrupt it—much closer to a real interview. It hands search or reasoning to a text model in the background while it keeps talking; since 9 September 2026 that model is GPT-5.6 or GPT-6 Astra (where your plan allows), set with the same controls as text chat. Replies appear as text in the same chat, Voice can use web search and memory, and since 7 August 2026 it accepts file uploads and works inside Projects—so upload the job description first, then start the roleplay.
           </p>
+          <div className="bg-green-500/5 border border-green-500/20 rounded-2xl p-6 mb-8">
+            <p className="text-gray-300 leading-relaxed">
+              <strong className="text-green-400">Changing on 11 December 2026:</strong> OpenAI is shutting down both
+              Advanced Voice and Standard Voice on that date, leaving GPT-Live as the only voice mode. Your existing
+              voice chats stay in your history and you can carry them on by text or in GPT-Live — you just will not
+              get the model they started in. Screen sharing and live video keep running on the Advanced path, because
+              GPT-Live does not support them yet. Full breakdown:{" "}
+              <Link href="/blog/chatgpt-advanced-voice-band-gpt-live-2026" className="text-green-400 underline hover:text-green-300">what changes when Advanced Voice shuts down</Link>.
+            </p>
+          </div>
           <ul className="list-disc pl-8 space-y-2 text-gray-400 mb-12">
             <li><strong className="text-white">Daily limits (as of 9 September 2026):</strong> Free gets limited GPT-Live-1 mini, Go 3 hours of mini, Plus 3 hours of GPT-Live-1, Pro $100 15 hours, and Pro $200 unlimited.</li>
-            <li><strong className="text-white">Video and screen sharing:</strong> still only in the older &quot;Advanced&quot; option (Settings {">"} Voice) on iOS and Android.</li>
+            <li><strong className="text-white">Video and screen sharing:</strong> still only in the older &quot;Advanced&quot; option (Settings {">"} Voice) on iOS and Android — and this is the one part of Advanced that survives 11 December.</li>
             <li><strong className="text-white">Voices:</strong> there are nine to choose from.</li>
           </ul>
 
@@ -484,6 +494,7 @@ export default function ChatGPTGodModeHacks() {
             <li><strong>The Pulse replacement hack:</strong> OpenAI suggests asking ChatGPT to schedule a daily briefing based on your interests and past chats.</li>
             <li><strong>Webhook triggers:</strong> Plus and Pro can create webhook-triggered tasks in ChatGPT Work for new Gmail messages, Slack channel messages or GitHub pull-request activity.</li>
             <li><strong>ChatGPT Work (9 July 2026):</strong> an agent that researches, works across connected apps and files, and produces documents, spreadsheets, presentations and Sites. On web and mobile it is for paid plans only; Free and Go get limited access in the desktop app.</li>
+            <li><strong>Dots (on Plus since 2 December 2026):</strong> OpenAI&apos;s always-on agent, and the newest thing on this list. Unlike a scheduled task it keeps working after you close the app and comes back when it has something for you. It started as Pro-only. <Link href="/blog/chatgpt-dots-agent-kya-hai-2026" className="text-green-400 underline hover:text-green-300">What Dots can and cannot do yet</Link>.</li>
           </ul>
           <p className="text-lg text-gray-400 mb-8 leading-relaxed">
             Whether OpenAI keeps this lead is a separate battle. If you're deciding where to invest your workflow, my head-to-head of <Link href="/blog/chatgpt-vs-gemini-vs-claude-best-ai-2026" className="text-green-400 underline hover:text-green-300">ChatGPT vs Gemini vs Claude in 2026</Link> compares them on coding, memory, and reasoning—because god mode techniques transfer, but each model has different hidden strengths.

@@ -17,7 +17,9 @@ const REFERRAL_URL = VPS_REFERRAL_URL;
 const CANONICAL = "https://mohitkoli.in/blog/hostinger-vps-review-hindi-2026";
 const ENGLISH = "/blog/hostinger-kvm-vps-plans-india-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/best-vps-hosting-india-2026.png";
-const PUBLISHED = VPS_VERIFIED_ISO;
+// Real publish date. It must not track VPS_VERIFIED_ISO — re-checking VPS prices is not
+// republishing, and bumping it told Google this was a 30 November post.
+const PUBLISHED = "2026-09-17T00:00:00.000Z";
 const VERIFIED = VPS_VERIFIED;
 const TITLE = "Hostinger VPS ₹479/mo: Renewal ₹999 Ka Poora Hisaab";
 const DESCRIPTION =
@@ -191,7 +193,7 @@ const jsonLd = {
             description: DESCRIPTION,
             image: IMAGE,
             datePublished: PUBLISHED,
-            dateModified: PUBLISHED,
+            dateModified: VPS_VERIFIED_ISO,
             inLanguage: "hi-Latn",
             author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
             publisher: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
