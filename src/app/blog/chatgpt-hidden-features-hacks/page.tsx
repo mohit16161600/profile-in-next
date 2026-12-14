@@ -467,7 +467,9 @@ export default function ChatGPTGodModeHacks() {
           </p>
           <div className="bg-green-500/5 border border-green-500/20 rounded-2xl p-6 mb-8">
             <p className="text-gray-300 leading-relaxed">
-              <strong className="text-green-400">Changing on 11 December 2026:</strong> OpenAI is shutting down both
+              {/* Phrased "From ..." rather than "Changing on ...", so the sentence stays
+                  correct once 11 December has passed. */}
+              <strong className="text-green-400">From 11 December 2026:</strong> OpenAI shuts down both
               Advanced Voice and Standard Voice on that date, leaving GPT-Live as the only voice mode. Your existing
               voice chats stay in your history and you can carry them on by text or in GPT-Live — you just will not
               get the model they started in. Screen sharing and live video keep running on the Advanced path, because

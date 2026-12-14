@@ -18,8 +18,10 @@ export const metadata: Metadata = {
         "service areas",
         "developer-in",
     ],
+    // noindex since 14 Dec 2026: this hub only lists the /developer-in/* city pages, which
+    // are now noindexed as a doorway set, so the hub has nothing of its own to rank for.
     robots: {
-        index: true,
+        index: false,
         follow: true,
     },
     alternates: {

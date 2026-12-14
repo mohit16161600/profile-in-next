@@ -6,6 +6,9 @@ const ORIGIN = "https://mohitkoli.in";
 const CANONICAL = `${ORIGIN}/lander`;
 
 export const metadata: Metadata = {
+    // noindex since 14 Dec 2026: this hub only lists the /lander/* pages, which are now
+    // noindexed themselves, so there is nothing here for a search visitor to land on.
+    robots: { index: false, follow: true },
     title: "Layout Gallery: Landing Page & Website Design Examples",
     description:
         "Landing page, e-commerce, mobile and business website layouts, grouped by what the page has to do — with the structure that works and the mistakes that cost the most.",

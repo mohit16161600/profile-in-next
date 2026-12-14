@@ -58,6 +58,7 @@ export default function Footer() {
                         <ul className="space-y-3 text-sm">
                             <li><Link href="/privacy-policy" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Privacy Policy</Link></li>
                             <li><Link href="/terms" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Terms of Service</Link></li>
+                            <li><Link href="/affiliate-disclosure" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Affiliate Disclosure</Link></li>
                             <li><Link href="/sitemap.xml" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Sitemap</Link></li>
                         </ul>
                     </div>
@@ -81,6 +82,20 @@ export default function Footer() {
                             </li>
                         </ul>
                     </div>
+                </div>
+
+                {/* Site-wide affiliate disclosure. The footer renders on every page, so this
+                    covers all 32 posts carrying an affiliate link without editing each one. */}
+                <div className="border-t border-white/10 pt-8 pb-6 text-sm text-gray-500">
+                    <p className="leading-7">
+                        Some links on this site are affiliate links. If you buy through one, I may earn a
+                        commission at no extra cost to you. It never changes the price you pay, and it does not
+                        decide what I recommend — prices here are checked on the vendor&apos;s own page and the
+                        date of that check is printed on the article.{" "}
+                        <Link href="/affiliate-disclosure" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target">
+                            Full disclosure
+                        </Link>
+                    </p>
                 </div>
 
                 <div

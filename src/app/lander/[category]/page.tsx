@@ -25,6 +25,10 @@ export async function generateMetadata({
         title: category.title,
         description: category.description,
         keywords: category.keywords,
+        // noindex since 14 Dec 2026, alongside /developer-in/*. Eleven templated service
+        // pages selling work that is not currently taken on; they add nothing a search
+        // visitor wants and dilute the site's quality ratio for AdSense review.
+        robots: { index: false, follow: true },
         alternates: { canonical },
         openGraph: {
             title: category.title,

@@ -6,11 +6,14 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/chatgpt-advanced-voice-band-gpt-live-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/chatgpt-advanced-voice-band-gpt-live-2026.svg";
 const PUBLISHED = "2026-12-04T00:00:00.000Z";
+// Separate from PUBLISHED on purpose: the shutdown-day box was added 10 December. Keep
+// these two apart so a later edit never rewrites the publish date.
+const MODIFIED = "2026-12-10T00:00:00.000Z";
 const VERIFIED = "4 December 2026";
 
 const TITLE = "ChatGPT Advanced Voice 11 December Ko Band — GPT-Live Me Kya Badlega";
 const DESCRIPTION =
-    "OpenAI 11 December 2026 ko Advanced aur Standard Voice dono band kar raha hai. Kya khatam hoga, kya bacha rahega, purani voice chats ka kya hoga — aur us din se pehle kya kar lena chahiye.";
+    "OpenAI 11 December 2026 ko Advanced aur Standard Voice dono band kar raha hai. Kya khatam hota hai, kya bacha rehta hai, purani voice chats ka kya hota hai — aur voice achanak band dikhe to kya karein.";
 
 export const metadata: Metadata = {
     title: "ChatGPT Advanced Voice 11 Dec Ko Band: GPT-Live Aa Raha",
@@ -164,7 +167,7 @@ const jsonLd = [
         description: DESCRIPTION,
         image: IMAGE,
         datePublished: PUBLISHED,
-        dateModified: PUBLISHED,
+        dateModified: MODIFIED,
         author: { "@id": "https://mohitkoli.in/#person" },
         publisher: { "@id": "https://mohitkoli.in/#person" },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
@@ -212,6 +215,25 @@ export default function ChatGPTVoiceRetiring() {
                             lagegi ki &ldquo;voice kaam nahi kar rahi&rdquo;. Kaam kar rahi hogi, bas doosre model par.
                         </p>
                     </header>
+
+                    {/* Written as a condition, not a tense, so it reads correctly both before
+                        11 December and on any day after it. No second edit needed on the day. */}
+                    <section className="mb-12 rounded-2xl border border-primary-500/30 bg-primary-500/5 p-6">
+                        <h2 className="text-2xl font-bold text-white mb-4">
+                            Aaj aapki voice kaam karna band kar gayi?
+                        </h2>
+                        <p className="text-gray-300 leading-8 mb-4">
+                            Agar aap <strong className="text-white">11 December 2026 ya uske baad</strong> ye padh
+                            rahe hain, to Advanced Voice aur Standard Voice ab ChatGPT me hain hi nahi. Ye kharabi
+                            nahi hai, na aapka account block hua hai. Model hata diya gaya hai — voice ab GPT-Live
+                            par hai.
+                        </p>
+                        <ul className="space-y-3 text-gray-300 list-disc list-inside leading-8">
+                            <li>Aapki purani voice chats history me hi hain. Unhe text likh kar ya GPT-Live se aage badha sakte hain.</li>
+                            <li>Jo nahi milega: wo purana voice model jisme chat shuru hui thi.</li>
+                            <li>Screen share aur live video ka raasta alag hai — neeche wale section me likha hai.</li>
+                        </ul>
+                    </section>
 
                     <section className="mb-12 rounded-2xl border border-white/10 bg-white/5 p-6">
                         <h2 className="text-2xl font-bold text-white mb-4">Jaldi me hain? Teen line me</h2>

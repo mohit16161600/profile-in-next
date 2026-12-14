@@ -34,6 +34,11 @@ export async function generateMetadata({ params }: { params: Promise<{ location:
     return {
         title,
         description,
+        // noindex since 14 Dec 2026. These ten city pages differ only by the city name —
+        // 47% of their sentences are identical — which is what Google calls a doorway set,
+        // and AdSense cited "low value content" for the site. They also advertise freelance
+        // availability that is no longer offered. The URLs still work for anyone holding one.
+        robots: { index: false, follow: true },
         keywords: [
             `best web developer in ${locationData.name}`,
             `best freelance web developer ${locationData.name}`,
