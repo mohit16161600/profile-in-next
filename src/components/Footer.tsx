@@ -1,8 +1,10 @@
 import Link from "next/link";
 
 export default function Footer() {
+    // pb-0: the disclosure line is the last child and sits flush with the footer's bottom
+    // edge. Top padding is unchanged.
     return (
-        <footer className="bg-[#050505] border-t border-white/10 text-gray-300 py-16 font-light relative overflow-hidden">
+        <footer className="bg-[#050505] border-t border-white/10 text-gray-300 pt-16 pb-0 font-light relative overflow-hidden">
             {/* Background glow */}
             <div className="absolute top-0 right-0 w-96 h-96 bg-primary-900/10 rounded-full blur-3xl pointer-events-none -translate-y-1/2 translate-x-1/2 hidden md:block"></div>
             <div className="absolute bottom-0 left-0 w-96 h-96 bg-emerald-900/10 rounded-full blur-3xl pointer-events-none translate-y-1/2 -translate-x-1/2 hidden md:block"></div>
@@ -95,7 +97,7 @@ export default function Footer() {
                     Deliberately still legible — a hidden or shrunk-away disclosure is what the FTC
                     and AdSense treat as deceptive, and this exists to pass that review.
                     The long version lives on /affiliate-disclosure. */}
-                <p className="mt-6 text-xs text-gray-600 text-center">
+                <p className="mt-6 mb-0 pb-0 text-[11px] text-gray-600 text-right">
                     Some links earn me a commission, at no extra cost to you.{" "}
                     <Link href="/affiliate-disclosure" className="underline hover:text-gray-400 transition-colors hover-target">
                         Full disclosure
