@@ -84,25 +84,23 @@ export default function Footer() {
                     </div>
                 </div>
 
-                {/* Site-wide affiliate disclosure. The footer renders on every page, so this
-                    covers all 32 posts carrying an affiliate link without editing each one. */}
-                <div className="border-t border-white/10 pt-8 pb-6 text-sm text-gray-500">
-                    <p className="leading-7">
-                        Some links on this site are affiliate links. If you buy through one, I may earn a
-                        commission at no extra cost to you. It never changes the price you pay, and it does not
-                        decide what I recommend — prices here are checked on the vendor&apos;s own page and the
-                        date of that check is printed on the article.{" "}
-                        <Link href="/affiliate-disclosure" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target">
-                            Full disclosure
-                        </Link>
-                    </p>
-                </div>
-
                 <div
                     className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
                     <p>&copy; 2026 Mohit Koli. All rights reserved.</p>
                     <p className="mt-4 md:mt-0 items-center flex">Designed & Built with <span className="text-red-500 animate-pulse mx-1">♥</span> by Mohit Koli</p>
                 </div>
+
+                {/* Site-wide affiliate disclosure: one short line, last thing in the footer, so
+                    all 32 posts carrying an affiliate link are covered without editing each one.
+                    Deliberately still legible — a hidden or shrunk-away disclosure is what the FTC
+                    and AdSense treat as deceptive, and this exists to pass that review.
+                    The long version lives on /affiliate-disclosure. */}
+                <p className="mt-6 text-xs text-gray-600 text-center">
+                    Some links earn me a commission, at no extra cost to you.{" "}
+                    <Link href="/affiliate-disclosure" className="underline hover:text-gray-400 transition-colors hover-target">
+                        Full disclosure
+                    </Link>
+                </p>
             </div>
         </footer>
     );
