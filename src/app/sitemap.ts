@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next';
-import { BLOG_POSTS } from '@/data/posts';
+import { BLOG_POSTS, postDateUtc } from '@/data/posts';
 
 export const revalidate = 86400;
 
@@ -20,13 +20,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Home + /blog genuinely change when a new post ships, so anchor their
     // lastmod to the newest post's date instead of "today".
     const newestPostTime = BLOG_POSTS.reduce(
-        (max, post) => Math.max(max, new Date(post.date).getTime()),
+        (max, post) => Math.max(max, postDateUtc(post.date).getTime()),
         0,
     );
     const feedLastMod = toDay(newestPostTime);
 
     const blogPosts: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => {
-        const published = new Date(post.date);
+        const published = postDateUtc(post.date);
         const ageInDays = Math.max(0, (Date.now() - published.getTime()) / DAY_MS);
         const changeFrequency = ageInDays < 30 ? 'weekly' : ageInDays < 180 ? 'monthly' : 'yearly';
         const priority = ageInDays < 30 ? 0.9 : ageInDays < 180 ? 0.7 : 0.5;
@@ -34,7 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         return {
             url: `${baseUrl}/blog/${post.slug}`,
             // Freshened posts advertise their update date; others their publish date.
-            lastModified: toDay(new Date(post.updated ?? post.date)),
+            lastModified: toDay(postDateUtc(post.updated ?? post.date)),
             changeFrequency,
             priority,
         };

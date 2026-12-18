@@ -2,14 +2,14 @@
  * Hostinger KVM VPS facts shared by the English and Hinglish VPS guides, so a price change is
  * made once and both pages stay in sync.
  *
- * Every figure below was checked on hostinger.com/in/vps-hosting on 17 September 2026.
+ * 24-month prices checked on hostinger.com/in/vps-hosting on 18 December 2026.
  * Referral discount: an extra 20% on the sale price for a new purchase, never on a renewal.
  * Not stated on Hostinger's VPS page on that date, so deliberately absent: any uptime SLA
  * percentage, and any India-specific data centre for VPS.
  */
 
-export const VPS_VERIFIED = "30 November 2026";
-export const VPS_VERIFIED_ISO = "2026-11-30T00:00:00.000Z";
+export const VPS_VERIFIED = "18 December 2026";
+export const VPS_VERIFIED_ISO = "2026-12-18T00:00:00.000Z";
 
 export const VPS_REFERRAL_URL = "https://www.hostinger.com/in/vps-hosting?REFERRALCODE=mohitkoli";
 export const HOSTINGER_CODE = "MOHITKOLI";
@@ -28,7 +28,7 @@ export type VpsPlan = {
 
 export const VPS_PLANS: readonly VpsPlan[] = [
     { name: "KVM 1", sale: 599, regular: 1649, off: 64, renewal: 999, vcpu: 1, ramGb: 4, diskGb: 50, bandwidthTb: 4 },
-    { name: "KVM 2", sale: 779, regular: 2099, off: 63, renewal: 1199, vcpu: 2, ramGb: 8, diskGb: 100, bandwidthTb: 8 },
+    { name: "KVM 2", sale: 799, regular: 2099, off: 62, renewal: 1199, vcpu: 2, ramGb: 8, diskGb: 100, bandwidthTb: 8 },
     { name: "KVM 4", sale: 1099, regular: 3499, off: 69, renewal: 2399, vcpu: 4, ramGb: 16, diskGb: 200, bandwidthTb: 16 },
     { name: "KVM 8", sale: 2199, regular: 6199, off: 65, renewal: 4399, vcpu: 8, ramGb: 32, diskGb: 400, bandwidthTb: 32 },
 ];

@@ -3,14 +3,14 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import HostingerCta from "@/components/HostingerCta";
 import { VPS_PLANS } from "@/data/hostinger-vps";
-import { OFFERS_VERIFIED, OFFERS_VERIFIED_ISO, REF, inr, offWithCode, priceWithCode } from "@/data/hostinger-offers";
+import { REF, inr, offWithCode, priceWithCode } from "@/data/hostinger-offers";
 import RelatedPosts from "@/components/RelatedPosts";
 
 const CANONICAL = "https://mohitkoli.in/blog/hostinger-n8n-hosting-india-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/best-vps-hosting-india-2026.png";
-const TITLE = "n8n Hosting India ₹479/mo: Unlimited Workflows, Fix Bill";
+const TITLE = "Hostinger n8n Hosting India: VPS Price aur Setup Guide";
 const DESCRIPTION =
-    "Har VPS plan me n8n free included. KVM 1 ₹479.20/mo par, execution ke hisaab se paisa nahi. Kaunsa plan lena hai aur kya galat ho sakta hai — Nov 2026 verified.";
+    "Hostinger VPS par n8n kaise host karein? KVM 1 aur KVM 2 ka kharcha, template selection, webhook test aur backup ki checklist Hinglish mein.";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -38,26 +38,26 @@ export const metadata: Metadata = {
         description: DESCRIPTION,
         url: CANONICAL,
         type: "article",
-        publishedTime: OFFERS_VERIFIED_ISO,
-        modifiedTime: OFFERS_VERIFIED_ISO,
+        publishedTime: "2026-09-20T00:00:00.000Z",
+        modifiedTime: "2026-12-18T00:00:00.000Z",
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Hostinger VPS par self-hosted n8n ka price India me" }],
     },
     twitter: {
         card: "summary_large_image",
-        title: "n8n Self-Host Sirf ₹479/mo: Fix Bill, Unlimited Workflows",
-        description: "Hostinger ke har VPS plan me n8n included. Kaunsa plan lena hai aur kyun.",
+        title: TITLE,
+        description: DESCRIPTION,
         images: [IMAGE],
     },
 };
 
 const PLAN_COPY: Record<string, { best: string; take: string; highlight: boolean }> = {
     "KVM 1": {
-        best: "Seekhne ke liye, 5-10 simple workflows",
+        best: "Seekhne ke liye, halke workflows",
         take: "n8n chalane ke liye kaafi hai. Par 4 GB me n8n ke saath database aur Docker sab ek jagah — heavy nodes par jhatka lagega.",
         highlight: false,
     },
     "KVM 2": {
-        best: "Client automation, 20-40 workflows, chhota business",
+        best: "Client automation, parallel jobs, chhota business",
         take: "Hostinger khud isko small-to-medium business ke liye ideal batata hai. Pehla serious plan yahi hai.",
         highlight: true,
     },
@@ -78,7 +78,7 @@ const PLANS = VPS_PLANS.map((p) => ({ ...PLAN_COPY[p.name], ...p, code: priceWit
 const FAQ = [
     {
         q: "Hostinger par n8n host karne ka kitna kharcha aata hai?",
-        a: "n8n ke liye alag se koi paisa nahi lagta — Hostinger ke har KVM VPS plan me self-hosted n8n included hai. Aap sirf VPS ka paisa dete hain: KVM 1 ₹599/mo, KVM 2 ₹779/mo, KVM 4 ₹1,099/mo aur KVM 8 ₹2,199/mo. Referral code lagane par KVM 1 ₹479.20/mo par aa jaata hai. Prices 30 November 2026 ko verify kiye gaye, GST alag hai.",
+        a: "n8n ke liye alag se koi paisa nahi lagta — Hostinger ke har KVM VPS plan me self-hosted n8n included hai. Aap sirf VPS ka paisa dete hain: KVM 1 ₹599/mo, KVM 2 ₹799/mo, KVM 4 ₹1,099/mo aur KVM 8 ₹2,199/mo. Referral code lagane par KVM 1 ₹479.20/mo par aa jaata hai. VPS prices 18 December 2026 ko verify kiye gaye, GST alag hai.",
     },
     {
         q: "Self-hosted n8n me execution ke hisaab se paisa lagta hai?",
@@ -98,7 +98,7 @@ const FAQ = [
     },
     {
         q: "n8n self-host karna cloud tools se sasta padta hai?",
-        a: "Volume par depend karta hai. Cloud automation tools aam taur par per-execution ya per-task charge karte hain, yaani jitna zyada automate karein utna zyada bill. Self-hosted n8n me bill fix hai — KVM 1 par ₹479.20/mo, chahe 100 executions chalein ya 100,000. Isliye jitna zyada aap automate karenge, self-hosting utna zyada faayde ka sauda hoga. Kam volume par cloud aasan padta hai kyunki server maintain nahi karna padta.",
+        a: "VPS ka rent fixed hai, par total bill workload par depend karta hai. AI tokens, email, SMS aur external APIs ke charges alag ho sakte hain. Cloud se compare karte waqt renewal, backups aur maintenance bhi jodein.",
     },
     {
         q: "Server maintain kaun karega?",
@@ -110,7 +110,7 @@ const FAQ = [
     },
     {
         q: "Data India me rahega?",
-        a: "Hostinger ke VPS regions North America, Europe, Asia aur South America hain. Asia chun sakte hain, par 30 November 2026 tak Hostinger apne page par India-specific data centre nahi batata. Agar aapka data India me hi rehna zaroori hai (compliance ki wajah se), to kharidne se pehle support se likhit me confirm kar lein.",
+        a: "Hostinger India VPS location offer karta hai. Payment se pehle apne plan ke liye India ki availability confirm karein. Agar data location zaroori hai to database aur backups ki location bhi check karein.",
     },
     {
         q: "Windows par n8n chal jaayega?",
@@ -128,7 +128,7 @@ const jsonLd = [
         // Real publish date. It must not track the offers constant — re-checking a price
         // is not republishing, and bumping it told Google this was a 30 November post.
         datePublished: "2026-09-20T00:00:00.000Z",
-        dateModified: OFFERS_VERIFIED_ISO,
+        dateModified: "2026-12-18T00:00:00.000Z",
         author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
         publisher: { "@type": "Person", name: "Mohit Koli", logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" } },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
@@ -154,7 +154,7 @@ export default function HostingerN8n() {
         <>
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
             <main className="pt-28 pb-20">
-                <article className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <article lang="hi-Latn" className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                     <nav aria-label="Breadcrumb" className="mb-6 text-sm text-gray-500">
                         <ol className="flex flex-wrap items-center gap-2">
                             <li><Link href="/" className="hover:text-primary-400">Home</Link></li><li>/</li>
@@ -165,21 +165,22 @@ export default function HostingerN8n() {
 
                     <header className="mb-10">
                         <p className="text-sm font-semibold uppercase tracking-wider text-primary-400 mb-3">
-                            AI Automation · India · {OFFERS_VERIFIED} ko verified
+                            AI Automation · India · Updated 18 December 2026
                         </p>
-                        <h1 className="text-4xl sm:text-5xl font-bold text-white leading-tight mb-4">
-                            n8n Self-Host Sirf ₹479/mo: Unlimited Workflows, Bill Fix
-                        </h1>
+                        <h1 className="text-4xl sm:text-5xl font-bold text-white leading-tight mb-4">{TITLE}</h1>
                         <p className="text-lg text-gray-300 leading-8">
-                            Automation tools ka sabse bada dard ye hai ki jitna zyada kaam automate karein, bill utna hi
-                            badhta jaata hai — kyunki charge har execution par lagta hai. Self-hosted n8n me ulta hota
-                            hai: server ka kiraya fix, workflows jitne marzi. Aur Hostinger ke har VPS plan me n8n
-                            pehle se included hai, alag paisa nahi.
+                            Ek workflow har 5 minute chale to 30 din mein 8,640 baar chalega. Agar har run mein do AI calls
+                            hain to 17,280 calls ka alag kharcha ho sakta hai. Self-hosted n8n Community Edition ke liye
+                            server ka rent aur external services ka bill alag jodein.
                         </p>
                     </header>
 
                     <section className="mb-12 rounded-2xl border border-white/10 bg-white/5 p-6">
                         <h2 className="text-2xl font-bold text-white mb-4">30 second ka jawab</h2>
+                        <p className="mb-4 text-gray-300 leading-8">
+                            <a className="underline" href="https://www.hostinger.com/in/vps-hosting">KVM 1 ka 24 mahine ka bill</a> ₹14,376 hai,
+                            renewal ₹23,976. KVM 2 ke liye pehla bill ₹19,176 hai. Ye GST aur optional discount se pehle ke totals hain.
+                        </p>
                         <ul className="space-y-3 text-gray-300 list-disc list-inside leading-8">
                             <li><strong className="text-white">n8n ka alag paisa nahi lagta</strong> — Hostinger ke har KVM VPS plan me included hai.</li>
                             <li><strong className="text-white">Sabse sasta shuruaat:</strong> {entry.name} — {inr(entry.sale)}/mo, code ke saath <strong className="text-white">{entry.code}/mo</strong> ({entry.codeOff}% off regular {inr(entry.regular)} se).</li>
@@ -249,6 +250,22 @@ export default function HostingerN8n() {
                                 <p className="text-sm text-gray-300 leading-7">Pehle se bane workflows ke saath aata hai. Seekhne ke liye sabse tez rasta — chala kar dekhein, phir tod-mod karein.</p>
                             </div>
                         </div>
+                    </section>
+
+                    <section className="mb-12">
+                        <h2 className="text-3xl font-bold text-white mb-4">Hostinger VPS par n8n kaise setup aur test karein?</h2>
+                        <ol className="list-decimal pl-5 space-y-3 text-gray-300 leading-8">
+                            <li>Naye VPS par simple n8n template chunein. Existing server par OS reinstall karne se pehle data ka backup lein.</li>
+                            <li>HTTPS par n8n kholein aur owner account banayein. Ek naya workflow banakar Webhook node lagayein. Test ke liye asli customer data ki jagah dummy order ID use karein.</li>
+                            <li>Test URL chunein, Listen for test event dabayein aur matching HTTP method se ek request bhejein. Node ke output mein order ID check karein.</li>
+                            <li>Workflow publish karein. Sending app mein Test URL ki jagah Production URL daalein. Ek aur request bhejkar Executions tab mein result dekhein.</li>
+                            <li>Agar 404 aaye to publish status, URL ka path aur HTTP method check karein. Galat domain dikhe to <a className="underline" href="https://docs.n8n.io/hosting/configuration/configuration-examples/webhook-url/">reverse proxy settings</a> dekhein.</li>
+                        </ol>
+                        <p className="mt-4 text-gray-300 leading-8">
+                            Live traffic se pehle webhook authentication lagayein aur database aur encryption key ka backup restore karke dekhein.
+                            Phir 10 dummy requests ek saath bhejkar execution time aur RAM compare karein.{" "}
+                            <a className="underline" href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/">n8n webhook documentation</a>
+                        </p>
                     </section>
 
                     <section className="mb-12">

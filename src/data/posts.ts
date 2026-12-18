@@ -1,3 +1,9 @@
+// The catalogue uses calendar dates like "December 18, 2026". Interpret them
+// at UTC midnight so a build in India keeps the same day in XML and JSON-LD.
+export function postDateUtc(value: string): Date {
+    return new Date(value + " UTC");
+}
+
 export interface BlogPost {
     id: number;
     title: string;
@@ -198,10 +204,10 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 61,
-        title: "Hostinger VPS Ki Poori Kundali: ₹479 Se Shuru, 69% Tak Off",
-        description: "KVM 1 sirf ₹479.20/mo, KVM 4 par 69% off + extra 20%. Renewal par bill kitna badhega, kaunsa plan lein aur kaunsa nahi — sab ek jagah. Sept 2026 verified.",
+        title: "Hostinger VPS Review in Hindi 2026: KVM 1 ya KVM 2?",
+        description: "KVM 1 aur KVM 2 ka 24 mahine ka bill, renewal aur RAM compare karein. Kab VPS lena chahiye aur kab managed hosting se kaam chal jayega?",
         date: "September 17, 2026",
-        updated: "November 30, 2026",
+        updated: "December 18, 2026",
         readTime: "13 min read",
         category: "Hosting",
         views: 0,
@@ -262,10 +268,10 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 64,
-        title: "n8n Hosting India ₹479/mo: Unlimited Workflows, Fix Bill",
-        description: "Har Hostinger VPS plan me n8n free included. KVM 1 ₹479.20/mo, execution ke hisaab se paisa nahi. Kaunsa plan lena hai aur kya galat ho sakta hai.",
+        title: "Hostinger n8n Hosting India: VPS Price aur Setup Guide",
+        description: "Hostinger VPS par n8n kaise host karein? KVM 1 aur KVM 2 ka kharcha, template selection, webhook test aur backup ki checklist Hinglish mein.",
         date: "September 20, 2026",
-        updated: "November 30, 2026",
+        updated: "December 18, 2026",
         readTime: "11 min read",
         category: "Hosting",
         views: 0,
@@ -370,7 +376,7 @@ export const BLOG_POSTS: BlogPost[] = [
         title: "Hostinger KVM VPS Plans India 2026: KVM 1, 2, 4 & 8",
         description: "Every Hostinger KVM VPS plan priced for India — KVM 1 ₹599 to KVM 8 ₹2,199/mo, the real renewal rates, full specs, and which plan is worth buying.",
         date: "September 7, 2026",
-        updated: "November 30, 2026",
+        updated: "December 18, 2026",
         readTime: "11 min read",
         category: "Hosting",
         views: 0,
@@ -678,10 +684,10 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 46,
-        title: "Best VPS Hosting in India 2026: Real Prices Compared",
-        description: "Hostinger KVM, DigitalOcean, Vultr and Cloudways compared on actual INR and USD pricing, specs and renewal rates — managed vs unmanaged.",
+        title: "Best VPS Hosting in India 2026: Prices, GST and Renewals",
+        description: "Compare Hostinger, DigitalOcean, Vultr and Cloudways by RAM, billing term and support. See the four-year cost of KVM 1 and when an hourly VPS costs less.",
         date: "August 24, 2026",
-        updated: "November 30, 2026",
+        updated: "December 18, 2026",
         readTime: "12 min read",
         category: "Hosting",
         views: 0,
@@ -826,10 +832,10 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 40,
-        title: "Node.js Hosting in India (2026): Why Shared Hosting Fails & What Works",
-        description: "A full-stack developer's guide to hosting Node.js apps in India — why shared hosting can't run Node, VPS vs serverless vs PaaS with real INR costs, and the exact production setup I use for clients.",
+        title: "Node.js Hosting in India: Managed Hosting vs VPS vs Vercel",
+        description: "Compare managed Node.js hosting from ₹249/month with a ₹599/month VPS, Vercel and PaaS for Express, Next.js, WebSockets and background jobs in India.",
         date: "August 9, 2026",
-        updated: "September 7, 2026",
+        updated: "December 18, 2026",
         readTime: "13 min read",
         category: "Web Development",
         views: 0,
@@ -1009,10 +1015,10 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 32,
-        title: "Hostinger Plans India 2026: ₹139–₹599 Full Price List",
-        description: "Every Hostinger plan priced for India — Premium ₹139, Unlimited ₹199, Cloud ₹599/mo, KVM VPS, real renewal rates, GST fine print, and which plan to buy.",
+        title: "Hostinger Plans India 2026: Prices, Upfront Cost and Renewal",
+        description: "Compare Hostinger India prices from ₹69/month. See what you pay upfront for 48 months of web hosting or 24 months of VPS, plus the renewal bill.",
         date: "June 24, 2026",
-        updated: "November 30, 2026",
+        updated: "December 18, 2026",
         readTime: "13 min read",
         category: "Hosting",
         views: 0,

@@ -7,8 +7,6 @@ import {
     HOSTINGER_CODE,
     VPS_PLANS,
     VPS_REFERRAL_URL,
-    VPS_VERIFIED,
-    VPS_VERIFIED_ISO,
     inr,
     withCode,
 } from "@/data/hostinger-vps";
@@ -20,10 +18,10 @@ const IMAGE = "https://mohitkoli.in/assets/blog/best-vps-hosting-india-2026.png"
 // Real publish date. It must not track VPS_VERIFIED_ISO — re-checking VPS prices is not
 // republishing, and bumping it told Google this was a 30 November post.
 const PUBLISHED = "2026-09-17T00:00:00.000Z";
-const VERIFIED = VPS_VERIFIED;
-const TITLE = "Hostinger VPS ₹479/mo: Renewal ₹999 Ka Poora Hisaab";
+const VERIFIED = "18 December 2026";
+const TITLE = "Hostinger VPS Review in Hindi 2026: KVM 1 ya KVM 2?";
 const DESCRIPTION =
-    "KVM 1 sirf ₹479.20/mo, KVM 4 par 69% off + extra 20%. Renewal par bill kitna badhega, kaunsa plan lein aur kaunsa nahi — sab ek jagah. Sept 2026 verified.";
+    "KVM 1 aur KVM 2 ka 24 mahine ka bill, renewal aur RAM compare karein. Kab VPS lena chahiye aur kab managed hosting se kaam chal jayega?";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -51,14 +49,14 @@ export const metadata: Metadata = {
         description: DESCRIPTION,
         url: CANONICAL,
         type: "article",
-        publishedTime: PUBLISHED,
-        modifiedTime: PUBLISHED,
+        publishedTime: "2026-09-17T00:00:00.000Z",
+        modifiedTime: "2026-12-18T00:00:00.000Z",
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Hostinger VPS ki poori kundali — KVM 1, 2, 4, 8 price aur renewal" }],
     },
     twitter: {
         card: "summary_large_image",
-        title: "Hostinger VPS Ki Poori Kundali: ₹479 Se Shuru",
-        description: "KVM 1, 2, 4 aur 8 — sale price, renewal rate, specs aur kaunsa plan lena chahiye — sab ek jagah.",
+        title: TITLE,
+        description: DESCRIPTION,
         images: [IMAGE],
     },
 };
@@ -101,11 +99,11 @@ const PLANS = VPS_PLANS.map((p) => ({
 const FAQ = [
     {
         q: "India mein Hostinger VPS ka price kitna hai?",
-        a: "Abhi sale par KVM 1 ₹599/mo, KVM 2 ₹779/mo, KVM 4 ₹1,099/mo aur KVM 8 ₹2,199/mo hai. Ye rates tab milte hain jab poora term ek saath pay karein, aur sirf pehli kharid par lagte hain. Renewal par ye ₹999, ₹1,199, ₹2,399 aur ₹4,399 per month ho jaate hain. Prices 30 November 2026 ko Hostinger India ke VPS page se check kiye gaye.",
+        a: "Abhi sale par KVM 1 ₹599/mo, KVM 2 ₹799/mo, KVM 4 ₹1,099/mo aur KVM 8 ₹2,199/mo hai. Ye rates tab milte hain jab poora term ek saath pay karein, aur sirf pehli kharid par lagte hain. Renewal par ye ₹999, ₹1,199, ₹2,399 aur ₹4,399 per month ho jaate hain. Prices 18 December 2026 ko Hostinger India ke VPS page se check kiye gaye.",
     },
     {
         q: "Hostinger VPS ek saal ka kitna padta hai?",
-        a: "Sale rate par 12 mahine: KVM 1 ₹7,188, KVM 2 ₹9,588, KVM 4 ₹13,188 aur KVM 8 ₹26,388 — 18% GST alag. Wahi saal renewal rate par ₹11,988, ₹14,388, ₹28,788 aur ₹52,788 padta hai. Exact term aur total payment se pehle cart mein dikh jaata hai.",
+        a: "24 mahine ke offer ka aadha, yaani 12 mahine ka hisaab: KVM 1 ₹7,188, KVM 2 ₹9,588, KVM 4 ₹13,188 aur KVM 8 ₹26,388 — 18% GST alag. Wahi saal renewal rate par ₹11,988, ₹14,388, ₹28,788 aur ₹52,788 padta hai. Exact term aur total payment se pehle cart mein dikh jaata hai.",
     },
     {
         q: "Hostinger VPS ka renewal price kitna hai?",
@@ -173,7 +171,7 @@ const TOC = [
     ["vps-kya-hai", "VPS hosting kya hai aur kab chahiye"],
     ["plans", "Hostinger VPS price list"],
     ["features", "Har KVM plan mein kya milta hai"],
-    ["renewal", "Renewal price — doosre saal ka bill"],
+    ["renewal", "Renewal price — term ke baad ka bill"],
     ["which-plan", "Kaunsa KVM plan lein"],
     ["kvm", "KVM kya hota hai"],
     ["vs-budget-vps", "Hostinger vs normal sasta VPS"],
@@ -189,11 +187,11 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "BlogPosting",
-            headline: "Hostinger VPS Ki Poori Kundali (2026): Price, Renewal, Specs Aur Kaunsa Plan Lein",
+            headline: TITLE,
             description: DESCRIPTION,
             image: IMAGE,
             datePublished: PUBLISHED,
-            dateModified: VPS_VERIFIED_ISO,
+            dateModified: "2026-12-18T00:00:00.000Z",
             inLanguage: "hi-Latn",
             author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
             publisher: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
@@ -271,7 +269,7 @@ export default function HostingerVpsReviewHindi() {
         <>
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
             <main className="pt-28 pb-20">
-                <article className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <article lang="hi-Latn" className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                     <nav className="mb-6 text-sm text-gray-500">
                         <ol className="flex flex-wrap items-center gap-2">
                             <li><Link href="/" className="hover:text-primary-400">Home</Link></li>
@@ -285,9 +283,7 @@ export default function HostingerVpsReviewHindi() {
                     <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">
                         Hostinger VPS · Price · Renewal · Sahi Plan · Verified {VERIFIED}
                     </p>
-                    <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-5">
-                        Hostinger VPS Ki Poori Kundali (2026): Price, Renewal, Specs Aur Kaunsa Plan Lein
-                    </h1>
+                    <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-5">{TITLE}</h1>
                     <p className="text-lg text-gray-300 leading-8 mb-4">
                         Hostinger VPS lene se pehle sabse bada confusion hota hai — KVM 1, KVM 2, KVM 4 ya KVM 8?
                         Price mein lagbhag 4 guna ka farak hai, aur renewal par bill aur bhi badh jaata hai. Is guide
@@ -327,10 +323,15 @@ export default function HostingerVpsReviewHindi() {
                     {/* ---------- 30-second answer ---------- */}
                     <section className="mb-10 rounded-2xl border border-primary-500/30 bg-primary-500/[0.06] p-6">
                         <h2 className="text-2xl font-bold text-white mb-4">30 second mein jawab</h2>
+                        <p className="mb-4 text-gray-300 leading-8">
+                            Ek chhoti API aur alag database ke liye KVM 1 se shuru karein. Agar usi server par database
+                            aur background jobs saath chalenge, KVM 2 ka extra ₹4,800 pehle 24 mahine ka hai.
+                            Sirf automation chalani hai? <Link className="underline" href="/blog/hostinger-n8n-hosting-india-2026">n8n ka setup aur load test dekhein</Link>.
+                        </p>
                         <ul className="space-y-3 text-gray-300 leading-7">
                             <li>
                                 <strong className="text-white">Pehla production VPS le rahe ho?</strong> KVM 2 —
-                                ₹779/mo. 2 core aur 8 GB RAM, real app ke liye sabse chhota sensible plan.
+                                ₹799/mo. 2 core aur 8 GB RAM, real app ke liye sabse chhota sensible plan.
                             </li>
                             <li>
                                 <strong className="text-white">Best value chahiye?</strong> KVM 4 — ₹1,099/mo. Sabse
@@ -353,7 +354,7 @@ export default function HostingerVpsReviewHindi() {
                     <section className="mb-14">
                         <div className="grid gap-4 md:grid-cols-3 mb-6">
                             {[
-                                ["Best budget pick", "KVM 2", "₹779/mo · 2 vCPU · 8 GB RAM — production app ke liye sahi shuruaat."],
+                                ["Best budget pick", "KVM 2", "₹799/mo · 2 vCPU · 8 GB RAM — production app ke liye sahi shuruaat."],
                                 ["Best overall value", "KVM 4", "₹1,099/mo · 4 vCPU · 16 GB RAM — range ka sabse bada discount."],
                                 ["Best for scale", "KVM 8", "₹2,199/mo · 8 vCPU · 32 GB RAM — bade database aur heavy traffic ke liye."],
                             ].map(([label, plan, why]) => (
@@ -496,10 +497,12 @@ export default function HostingerVpsReviewHindi() {
 
                     {/* ---------- Renewal math ---------- */}
                     <section id="renewal" className="mb-14 scroll-mt-28">
-                        <h2 className="text-3xl font-bold text-white mb-4">Hostinger VPS renewal price — doosre saal ka asli bill</h2>
+                        <h2 className="text-3xl font-bold text-white mb-4">Hostinger VPS renewal price — term ke baad ka asli bill</h2>
                         <p className="text-gray-300 leading-8 mb-6">
-                            Zyadatar comparisons sale price par ruk jaati hain. Yahan wahi plan poore saal ke hisaab se
-                            dono rates par diya gaya hai, kyunki asli kharcha yahi farak hai.
+                            <a className="underline" href="https://www.hostinger.com/in/vps-hosting">Hostinger India</a> par KVM 1 ka ₹599/mo
+                            tab milta hai jab aap 24 mahine ke ₹14,376 ek saath dete hain. Agle 24 mahine ₹999/mo par
+                            ₹23,976 padenge. KVM 2 mein pehla bill ₹19,176 aur renewal ₹28,776 hai. Ye sab GST se pehle ke
+                            amounts hain. Neeche 12 mahine ka hisaab sirf comparison ke liye hai.
                         </p>
                         <div className="overflow-x-auto rounded-2xl border border-white/10">
                             <table className="w-full text-left text-sm">

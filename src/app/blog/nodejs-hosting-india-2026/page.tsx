@@ -4,13 +4,15 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import RelatedPosts from "@/components/RelatedPosts";
 
-const REFERRAL_URL = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
+const REFERRAL_URL = "https://www.hostinger.com/in/vps-hosting?REFERRALCODE=mohitkoli";
 const CANONICAL = "https://mohitkoli.in/blog/nodejs-hosting-india-2026";
 
+const TITLE = "Node.js Hosting in India: Managed Hosting vs VPS vs Vercel";
+const DESCRIPTION = "Compare managed Node.js hosting from ₹249/month with a ₹599/month VPS, Vercel and PaaS for Express, Next.js, WebSockets and background jobs in India.";
+
 export const metadata: Metadata = {
-    title: "Node.js Hosting India 2026: VPS From ₹599/mo Compared",
-    description:
-        "A developer's guide to Node.js hosting in India — why shared hosting can't run Node, VPS vs serverless vs PaaS with real INR costs, and my setup.",
+    title: TITLE,
+    description: DESCRIPTION,
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
     // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -26,17 +28,18 @@ export const metadata: Metadata = {
     ],
     alternates: { canonical: CANONICAL },
     openGraph: {
-        title: "Node.js Hosting in India (2026): Why Shared Hosting Fails & What Works",
-        description:
-            "VPS vs serverless vs PaaS for Node.js in India — real INR costs, when each fits, and a developer's production setup.",
+        title: TITLE,
+        description: DESCRIPTION,
         url: CANONICAL,
         type: "article",
+        publishedTime: "2026-08-09T00:00:00.000Z",
+        modifiedTime: "2026-12-18T00:00:00.000Z",
         images: [{ url: "/assets/blog/nodejs-hosting-india-2026.png", width: 1200, height: 630, alt: "Node.js hosting in India 2026 — VPS vs serverless comparison" }],
     },
     twitter: {
         card: "summary_large_image",
-        title: "Node.js Hosting in India 2026: What Actually Works",
-        description: "Why shared hosting can't run Node, VPS vs serverless with INR pricing, and a production-tested setup.",
+        title: TITLE,
+        description: DESCRIPTION,
         images: ["/assets/blog/nodejs-hosting-india-2026.png"],
     },
 };
@@ -44,7 +47,7 @@ export const metadata: Metadata = {
 const FAQ = [
     {
         q: "Can I host a Node.js app on normal shared hosting?",
-        a: "Generally no. Shared hosting is built for PHP: the server starts your script per-request and kills it. Node.js needs a long-running process listening on a port, which shared plans don't allow (no root access, no process managers, no custom ports). You need a VPS, a PaaS like Render/Railway, or serverless (Vercel) for Next.js-style apps.",
+        a: "Only if the plan provides a managed Node.js runtime. A static export can run on basic web hosting, but Express and server-rendered Next.js need a runtime. Check the Node version, framework, build command and process limits before paying.",
     },
     {
         q: "What is the cheapest way to host Node.js in India?",
@@ -64,7 +67,7 @@ const FAQ = [
     },
     {
         q: "Do I need a Mumbai/India server location for Node.js hosting?",
-        a: "If your users are in India, yes it helps — Mumbai or Singapore regions typically cut 100-200ms of latency versus US East for Indian visitors. Hostinger offers Indian data centre options, and on Vercel you can set the serverless region to Mumbai (bom1).",
+        a: "Measure the app and database together. A Mumbai app calling a US database on every request can be slower than an app next to its database. Compare the same API route from Indian networks before committing to a region.",
     },
 ];
 
@@ -72,12 +75,11 @@ const jsonLd = [
     {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        headline: "Node.js Hosting in India (2026): Why Shared Hosting Fails & What Works",
-        description:
-            "A developer's guide to Node.js hosting in India — why shared hosting can't run Node, VPS vs serverless vs PaaS with INR costs, and a production deployment recipe.",
+        headline: TITLE,
+        description: DESCRIPTION,
         image: "https://mohitkoli.in/assets/blog/nodejs-hosting-india-2026.png",
         datePublished: "2026-08-09T00:00:00.000Z",
-        dateModified: "2026-08-09T00:00:00.000Z",
+        dateModified: "2026-12-18T00:00:00.000Z",
         author: {
             "@type": "Person",
             name: "Mohit Koli",
@@ -120,7 +122,7 @@ const jsonLd = [
 ];
 
 const OPTIONS = [
-    ["Shared hosting", "₹99–₹199/mo", "❌ Can't run Node", "PHP/WordPress sites only — no long-running processes, no custom ports"],
+    ["Managed Node.js (Hostinger Unlimited)", "₹249/mo for 48 months", "Managed runtime", "Express or Next.js within the plan limits. Renews at ₹649/mo."],
     ["VPS (Hostinger KVM)", "₹599–₹1,099/mo", "✅ Best control", "Production apps, APIs, websockets, Docker, databases on one box"],
     ["Vercel / Netlify", "Free–$20/mo+", "✅ Best DX", "Next.js, serverless APIs, hobby → startup; watch costs at scale"],
     ["Render / Railway", "Free–$7/mo+", "✅ Easiest classic Node", "Express/Nest apps without server admin; cold starts on free tier"],
@@ -143,37 +145,24 @@ export default function NodejsHostingIndia() {
                         </ol>
                     </nav>
 
-                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Developer Guide · Updated August 9, 2026</p>
-                    <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
-                        Node.js Hosting in India (2026): Why Your Shared Hosting Can&apos;t Run It — and What Actually Works
-                    </h1>
+                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Developer Guide · Updated December 18, 2026</p>
+                    <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-4">{TITLE}</h1>
                     <p className="text-lg text-gray-300 leading-8 mb-3">
-                        Every week someone asks me why their Express app won&apos;t start on the hosting they already pay for.
-                        Short answer: <strong className="text-white">shared hosting was built for PHP, and Node.js is a fundamentally different
-                        animal</strong>. As a full-stack developer who ships Node, Next.js and Laravel apps for clients, here is the
-                        complete 2026 map — what runs Node in India, what it costs in rupees, and the exact production setup I use.
+                        An Express API, a static React site and a Next.js store can share a Git repository and still need
+                        different hosting. Start with what has to keep running after the build finishes. If all you publish
+                        is HTML, CSS and JavaScript, you can skip the cost of a Node.js server.
                     </p>
                     <p className="text-xs text-gray-500 mb-8 border-l-2 border-white/10 pl-3">
                         Disclosure: VPS links use my referral code — you get an extra discount, I earn a small commission at no extra cost to you.
-                        Prices checked August 9, 2026.
+                        Hostinger India prices checked on 18 December 2026, before tax. Other providers are estimates.
                     </p>
 
-                    {/* Early CTA — the first affiliate link used to sit most of the way down
-                        the page, which is no use to a reader who already knows what they want. */}
-                    <div className="mb-10 rounded-2xl border border-emerald-500/25 bg-emerald-500/[0.06] p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
-                        <div className="mb-4 sm:mb-0">
-                            <p className="font-semibold text-white leading-6">Need Node.js without renting a VPS? That is the ₹159.20/mo tier</p>
-                            <p className="mt-1 text-sm text-gray-400 leading-6">Hostinger Unlimited is the cheapest shared plan that actually runs Node</p>
-                        </div>
-                        <a
-                            href={REFERRAL_URL}
-                            target="_blank"
-                            rel="nofollow sponsored noopener"
-                            className="inline-block shrink-0 bg-gradient-to-r from-purple-600 to-indigo-500 hover:from-purple-500 hover:to-indigo-400 text-white font-bold px-6 py-3 rounded-xl transition-all shadow-lg shadow-purple-900/30 hover:scale-[1.02] whitespace-nowrap"
-                        >
-                            Check Node.js Hosting →
-                        </a>
-                    </div>
+                    <p className="mb-8 text-gray-300 leading-8">
+                        <a className="underline text-primary-400" href="https://www.hostinger.com/in/nodejs-hosting">Hostinger’s managed Node.js plan</a>{" "}
+                        costs ₹11,952 upfront for 48 months. KVM 1 costs ₹14,376 for 24 months. That extra ₹2,424 buys
+                        root access but covers half as much time. Compare the renewal terms in the{" "}
+                        <Link href="/blog/hostinger-plans-pricing-india-2026" className="underline text-primary-400">India price list</Link>.
+                    </p>
 
                     <div className="relative w-full aspect-[1200/630] mb-10 rounded-2xl overflow-hidden border border-white/10">
                         <Image
@@ -189,33 +178,20 @@ export default function NodejsHostingIndia() {
                     <section className="mb-12 rounded-2xl border border-primary-500/30 bg-primary-500/[0.06] p-6">
                         <h2 className="text-2xl font-bold text-white mb-3">The 30-second answer</h2>
                         <ul className="space-y-2 text-gray-300 leading-7">
-                            <li>🧱 <strong className="text-white">Shared hosting can&apos;t run Node.js</strong> — no long-running processes, no custom ports, no root.</li>
+                            <li>🧱 <strong className="text-white">Managed Node.js</strong> works for supported web apps without server maintenance. PHP-only hosting cannot run an Express server.</li>
                             <li>⚙️ <strong className="text-white">Production apps &amp; APIs:</strong> a VPS (2 vCPU / 8 GB sweet spot) with PM2 + Nginx — flat, predictable INR pricing.</li>
-                            <li>▲ <strong className="text-white">Next.js projects:</strong> Vercel free tier first; move to VPS when bills or websockets demand it.</li>
+                            <li>▲ <strong className="text-white">Next.js projects:</strong> Vercel Hobby for eligible personal projects; move to VPS when bills or websockets demand it.</li>
                             <li>🚂 <strong className="text-white">Classic Express without server admin:</strong> Render/Railway — easiest start, cold starts on free tiers.</li>
                         </ul>
                     </section>
 
-                    {/* Why shared fails */}
                     <section className="mb-12">
-                        <h2 className="text-3xl font-bold text-white mb-4">Why shared hosting fails for Node.js (the actual technical reason)</h2>
-                        <p className="text-gray-300 leading-8 mb-4">
-                            PHP on shared hosting works like a vending machine: a request arrives, Apache/LiteSpeed spins up your
-                            script, the script returns HTML and dies. Thousands of accounts share one server safely because nothing
-                            keeps running between requests.
-                        </p>
-                        <p className="text-gray-300 leading-8 mb-4">
-                            Node.js inverts that: <strong className="text-white">your app IS the server</strong> — a single persistent process
-                            (e.g. <code className="text-primary-300 bg-white/5 px-1.5 py-0.5 rounded">node server.js</code>) that binds a port and
-                            keeps state in memory. Shared hosts kill long-running processes, block port binding, and give you no
-                            systemd/PM2 to keep the app alive. Some hosts advertise a &quot;Node.js selector&quot; on shared plans —
-                            in practice these are hobbled (Passenger-based, restricted versions, no websockets) and I don&apos;t
-                            recommend them for anything real.
-                        </p>
-                        <p className="text-gray-300 leading-8">
-                            So the real question isn&apos;t &quot;which shared plan supports Node&quot; — it&apos;s{" "}
-                            <strong className="text-white">&quot;VPS, PaaS or serverless?&quot;</strong>
-                        </p>
+                        <h2 className="text-3xl font-bold text-white mb-4">Can shared hosting run Node.js? Check your deployment</h2>
+                        <ul className="list-disc pl-5 space-y-3 text-gray-300 leading-8">
+                            <li><strong>Static site:</strong> If the build produces an export folder and no server routes, publish those files on basic hosting.</li>
+                            <li><strong>Express or server-rendered Next.js:</strong> Check for a Node.js app dashboard. Verify the supported version, environment variables, build logs and start command. SSH access alone tells you little about process support.</li>
+                            <li><strong>Worker or WebSocket server:</strong> Check background process and connection time limits. If a job must survive a browser disconnect, test it after closing the tab and after redeploying. Use a worker service or VPS when the platform limits interrupt it.</li>
+                        </ul>
                     </section>
 
                     {/* Options table */}
@@ -269,7 +245,7 @@ export default function NodejsHostingIndia() {
                         <p className="text-gray-300 leading-8">
                             NVMe disks matter more than CPU for most Node apps (database + npm installs are disk-bound). Full specs
                             and pricing for the KVM line are in my{" "}
-                            <Link href="/blog/hostinger-vps-hosting-review-discount" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
+                            <Link href="/blog/hostinger-kvm-vps-plans-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
                                 hands-on Hostinger KVM VPS review
                             </Link>{" "}
                             and the{" "}
@@ -304,6 +280,7 @@ export default function NodejsHostingIndia() {
                         <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 overflow-x-auto">
                             <pre className="text-sm text-gray-300 leading-7"><code>{`# 1. Node via nvm (never apt's ancient node)
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
+. "$HOME/.nvm/nvm.sh"
 nvm install --lts
 
 # 2. Get the app
@@ -313,7 +290,8 @@ npm ci && npm run build
 # 3. Keep it alive with PM2
 npm i -g pm2
 pm2 start dist/server.js --name app -i max   # cluster mode
-pm2 save && pm2 startup                      # survive reboots
+pm2 startup  # run the command PM2 prints for your app user
+pm2 save
 
 # 4. Nginx reverse proxy (port 80/443 → app port)
 sudo apt install nginx
@@ -341,7 +319,7 @@ sudo certbot --nginx -d yourdomain.in`}</code></pre>
                             Move to a VPS when any of these hit: serverless bills climbing past VPS cost, websockets/long-running
                             jobs, heavy SSR traffic, or a client who wants everything on one predictable invoice. With{" "}
                             <code className="text-primary-300 bg-white/5 px-1.5 py-0.5 rounded">next start</code> behind Nginx + PM2, Next.js runs
-                            beautifully on a ₹500–₹800/mo box — often 5–10× cheaper than the equivalent serverless bill at scale.
+                            on a VPS. Compare your actual compute, storage and bandwidth bill with the VPS renewal rate and maintenance time.
                         </p>
                     </section>
 
@@ -384,7 +362,7 @@ sudo certbot --nginx -d yourdomain.in`}</code></pre>
                     <section className="mb-10">
                         <h2 className="text-2xl font-bold text-white mb-4">Keep reading (developer series)</h2>
                         <ul className="space-y-3 text-primary-400">
-                            <li><Link href="/blog/hostinger-vps-hosting-review-discount" className="hover:text-primary-300 underline underline-offset-4">Hostinger KVM VPS Review — hands-on with the developer plans</Link></li>
+                            <li><Link href="/blog/hostinger-kvm-vps-plans-india-2026" className="hover:text-primary-300 underline underline-offset-4">Hostinger KVM VPS Review — hands-on with the developer plans</Link></li>
                             <li><Link href="/blog/hostinger-plans-pricing-india-2026" className="hover:text-primary-300 underline underline-offset-4">Hostinger Plans &amp; Pricing in India 2026 — shared vs cloud vs KVM</Link></li>
                             <li><Link href="/blog/frontend-vs-backend-development-guide" className="hover:text-primary-300 underline underline-offset-4">Frontend vs Backend Development — the complete guide</Link></li>
                             <li><Link href="/blog/is-react-worth-learning-2026" className="hover:text-primary-300 underline underline-offset-4">Is React Worth Learning in 2026?</Link></li>
@@ -404,7 +382,7 @@ sudo certbot --nginx -d yourdomain.in`}</code></pre>
 
                     <div className="glass rounded-xl p-6 border border-white/5">
                         <h3 className="text-lg font-bold text-white mb-4">Share This Guide</h3>
-                        <ShareButtons url={CANONICAL} title="Node.js Hosting in India (2026): Why Shared Hosting Fails & What Works" />
+                        <ShareButtons url={CANONICAL} title={TITLE} />
                     </div>
                     <RelatedPosts slug="nodejs-hosting-india-2026" />
                 </article>

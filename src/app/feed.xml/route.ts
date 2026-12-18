@@ -1,4 +1,4 @@
-import { BLOG_POSTS } from '@/data/posts';
+import { BLOG_POSTS, postDateUtc } from '@/data/posts';
 
 export const dynamic = 'force-static';
 export const revalidate = 86400;
@@ -17,7 +17,7 @@ function escapeXml(value: string): string {
 export async function GET() {
     const items = BLOG_POSTS.map((post) => {
         const url = `${SITE}/blog/${post.slug}`;
-        const pubDate = new Date(post.updated ?? post.date).toUTCString();
+        const pubDate = postDateUtc(post.updated ?? post.date).toUTCString();
 
         return `        <item>
             <title>${escapeXml(post.title)}</title>
@@ -30,7 +30,7 @@ export async function GET() {
     }).join('\n');
 
     const lastBuildDate = new Date(
-        Math.max(...BLOG_POSTS.map((post) => new Date(post.updated ?? post.date).getTime())),
+        Math.max(...BLOG_POSTS.map((post) => postDateUtc(post.updated ?? post.date).getTime())),
     ).toUTCString();
 
     const rss = `<?xml version="1.0" encoding="UTF-8"?>
