@@ -9,8 +9,8 @@ const REFERRAL_VPS = "https://www.hostinger.com/in/vps-hosting?REFERRALCODE=mohi
 const CANONICAL = "https://mohitkoli.in/blog/digitalocean-vs-vultr-vs-cloudways";
 const IMAGE = "https://mohitkoli.in/assets/blog/digitalocean-vs-vultr-vs-cloudways.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
-const MODIFIED = "2026-09-07T00:00:00.000Z";
-const FX = "94.5";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
+const FX = "92";
 
 export const metadata: Metadata = {
     title: "$6 vs $5 vs $11: DigitalOcean vs Vultr vs Cloudways",
@@ -104,7 +104,7 @@ const jsonLd = [
                     "@type": "Product", name: "DigitalOcean Basic Droplets", category: "Cloud VPS hosting",
                     description: "Unmanaged shared-CPU cloud servers. Verified tiers run from $4 (1 vCPU, 512 MiB, 10 GB SSD) to $96 (8 vCPU, 16 GiB, 320 GB SSD).",
                     brand: { "@type": "Brand", name: "DigitalOcean" },
-                    offers: { "@type": "AggregateOffer", priceCurrency: "USD", lowPrice: "4.00", highPrice: "96.00", offerCount: 7, priceValidUntil: "2026-12-31", availability: "https://schema.org/InStock" },
+                    offers: { "@type": "AggregateOffer", priceCurrency: "USD", lowPrice: "4.00", highPrice: "96.00", offerCount: 7, priceValidUntil: "2027-03-31", availability: "https://schema.org/InStock" },
                 },
             },
             {
@@ -113,7 +113,7 @@ const jsonLd = [
                     "@type": "Product", name: "Vultr Cloud Compute", category: "Cloud VPS hosting",
                     description: "Unmanaged shared-CPU cloud servers with three Indian regions. Entry tier is IPv6-only; $5 buys 1 GB of RAM.",
                     brand: { "@type": "Brand", name: "Vultr" },
-                    offers: { "@type": "AggregateOffer", priceCurrency: "USD", lowPrice: "2.50", highPrice: "5.00", offerCount: 3, priceValidUntil: "2026-12-31", availability: "https://schema.org/InStock" },
+                    offers: { "@type": "AggregateOffer", priceCurrency: "USD", lowPrice: "2.50", highPrice: "5.00", offerCount: 3, priceValidUntil: "2027-03-31", availability: "https://schema.org/InStock" },
                 },
             },
             {
@@ -122,7 +122,7 @@ const jsonLd = [
                     "@type": "Product", name: "Cloudways Managed Cloud Hosting", category: "Managed cloud hosting",
                     description: "Managed layer on DigitalOcean, Vultr, Linode, AWS and Google Cloud. Verified DigitalOcean Standard tiers run $11 (1 GB) to $88 (8 GB); annual billing cuts the 1 GB plan to $8.25/month.",
                     brand: { "@type": "Brand", name: "Cloudways" },
-                    offers: { "@type": "AggregateOffer", priceCurrency: "USD", lowPrice: "8.25", highPrice: "88.00", offerCount: 4, priceValidUntil: "2026-12-31", availability: "https://schema.org/InStock" },
+                    offers: { "@type": "AggregateOffer", priceCurrency: "USD", lowPrice: "8.25", highPrice: "88.00", offerCount: 4, priceValidUntil: "2027-03-31", availability: "https://schema.org/InStock" },
                 },
             },
             {
@@ -131,7 +131,7 @@ const jsonLd = [
                     "@type": "Product", name: "Hostinger KVM VPS (India)", category: "Cloud VPS hosting",
                     description: "Rupee-billed KVM VPS on AMD EPYC with NVMe storage, hosted in two Mumbai locations. KVM 1 is 1 vCPU / 4 GB / 50 GB NVMe at Rs.599/month, renewing at Rs.999.",
                     brand: { "@type": "Brand", name: "Hostinger" },
-                    offers: { "@type": "AggregateOffer", priceCurrency: "INR", lowPrice: "599", highPrice: "2199", offerCount: 4, priceValidUntil: "2026-12-31", availability: "https://schema.org/InStock", url: "https://www.hostinger.com/in/vps-hosting" },
+                    offers: { "@type": "AggregateOffer", priceCurrency: "INR", lowPrice: "599", highPrice: "2199", offerCount: 4, priceValidUntil: "2027-03-31", availability: "https://schema.org/InStock", url: "https://www.hostinger.com/in/vps-hosting" },
                     review: {
                         "@type": "Review",
                         reviewRating: { "@type": "Rating", ratingValue: "4.5", bestRating: "5", worstRating: "1" },
@@ -173,7 +173,7 @@ export default function DoVsVultrVsCloudways() {
                             is having.
                         </p>
                         <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-gray-400">
-                            <span>By Mohit Koli</span><span>•</span><span>Updated September 7, 2026</span><span>•</span><span>14 min read</span>
+                            <span>By Mohit Koli</span><span>•</span><span>Updated 23 December 2026</span><span>•</span><span>14 min read</span>
                         </div>
                     </header>
 
@@ -182,9 +182,10 @@ export default function DoVsVultrVsCloudways() {
                     </div>
 
                     <p className="mb-10 text-sm text-gray-500 border-l-2 border-primary-500/40 pl-4">
-                        Contains affiliate links; I may earn a commission at no extra cost to you. Pricing checked
-                        against each provider&apos;s official pages on 7 September 2026 — confirm current rates before
-                        buying. Dollar figures are converted at ₹{FX} to $1, the rate on that date; the rupee moves, so
+                        Contains affiliate links; I may earn a commission at no extra cost to you. Pricing first checked
+                        against each provider&apos;s official pages on 7 September 2026 and re-checked on 23 December
+                        2026, when the dollar prices were unchanged — confirm current rates before buying. Dollar
+                        figures are converted at about ₹{FX} to $1, the mid-December 2026 rate; the rupee moves, so
                         treat converted numbers as indicative and the dollar figures as the real prices.
                     </p>
 
@@ -356,13 +357,13 @@ export default function DoVsVultrVsCloudways() {
                                 </thead>
                                 <tbody className="text-gray-300">
                                     {[
-                                        ["DigitalOcean Basic $6", "1 GB", "$6 (~₹567)", "~₹567"],
-                                        ["DigitalOcean Basic $24", "4 GB", "$24 (~₹2,268)", "~₹567"],
-                                        ["DigitalOcean Basic $48", "8 GB", "$48 (~₹4,536)", "~₹567"],
-                                        ["Vultr $5", "1 GB", "$5 (~₹473)", "~₹473"],
-                                        ["Cloudways DigitalOcean Standard", "1 GB", "$11 (~₹1,040)", "~₹1,040"],
-                                        ["Cloudways DigitalOcean Premium", "4 GB", "$50 (~₹4,725)", "~₹1,181"],
-                                        ["Cloudways Vultr High Frequency", "1 GB", "$16 (~₹1,512)", "~₹1,512"],
+                                        ["DigitalOcean Basic $6", "1 GB", "$6 (~₹552)", "~₹552"],
+                                        ["DigitalOcean Basic $24", "4 GB", "$24 (~₹2,208)", "~₹552"],
+                                        ["DigitalOcean Basic $48", "8 GB", "$48 (~₹4,416)", "~₹552"],
+                                        ["Vultr $5", "1 GB", "$5 (~₹460)", "~₹460"],
+                                        ["Cloudways DigitalOcean Standard", "1 GB", "$11 (~₹1,012)", "~₹1,012"],
+                                        ["Cloudways DigitalOcean Premium", "4 GB", "$50 (~₹4,600)", "~₹1,150"],
+                                        ["Cloudways Vultr High Frequency", "1 GB", "$16 (~₹1,472)", "~₹1,472"],
                                         ["Hostinger KVM 1", "4 GB", "₹599 (renews ₹999)", "₹150 (renewal ₹250)"],
                                         ["Hostinger KVM 2", "8 GB", "₹799 (renews ₹1,199)", "₹100 (renewal ₹150)"],
                                         ["Hostinger KVM 4", "16 GB", "₹1,099 (renews ₹2,399)", "₹69 (renewal ₹150)"],
@@ -387,7 +388,7 @@ export default function DoVsVultrVsCloudways() {
                         </p>
                         <p className="text-gray-300 leading-8 mb-5">
                             The other honest deduction: Cloudways is the most expensive memory on the page by a wide
-                            margin, and the Vultr High Frequency tier is the most expensive of all at roughly ₹1,512 per
+                            margin, and the Vultr High Frequency tier is the most expensive of all at roughly ₹1,472 per
                             GB. That is not automatically wrong — you are buying labour, not RAM — but if you are choosing
                             Cloudways to save money you have misread what it sells. For a fuller picture of where
                             Hostinger&apos;s VPS range sits against Indian competitors, see the{" "}
@@ -414,8 +415,8 @@ export default function DoVsVultrVsCloudways() {
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">What these actually cost an Indian buyer: GST, forex and RBI mandates</h2>
                         <p className="text-gray-300 leading-8 mb-4">
-                            A $6 Droplet does not cost ₹567 in India. By the time it reaches your bank statement it is
-                            closer to ₹690, and almost no comparison article mentions why. There are three layers stacked
+                            A $6 Droplet does not cost ₹552 in India. By the time it reaches your bank statement it is
+                            closer to ₹670, and almost no comparison article mentions why. There are three layers stacked
                             on top of the sticker price, and only one of them is optional.
                         </p>
                         <ol className="space-y-4 text-gray-300 leading-8 mb-5 list-decimal list-inside">
@@ -444,18 +445,18 @@ export default function DoVsVultrVsCloudways() {
                             </li>
                         </ol>
                         <p className="text-gray-300 leading-8 mb-4">
-                            Run the arithmetic and the comparison shifts. That $6 Droplet at ₹{FX} is ₹567, plus 18% GST
-                            is ₹669, plus a mid-range forex markup lands somewhere near ₹690 a month — call it ₹8,300 a
+                            Run the arithmetic and the comparison shifts. That $6 Droplet at ₹{FX} is ₹552, plus 18% GST
+                            is ₹651, plus a mid-range forex markup lands somewhere near ₹670 a month — call it ₹8,000 a
                             year for 1GB of RAM. Hostinger KVM 1 is ₹599 a month with GST added at checkout, roughly ₹707
                             all-in, for 4GB of RAM. At renewal it is ₹999, roughly ₹1,179 all-in.
                         </p>
                         <p className="text-gray-300 leading-8 mb-4">
                             So the honest version, which is more interesting than the marketing version: at the entry
                             level these cost about the same per month — the Hostinger intro price and the all-in cost of a
-                            $6 Droplet are within a few rupees of each other. You are not saving money at that tier. You
+                            $6 Droplet are within about ₹40 of each other. You are not saving money at that tier. You
                             are getting four times the RAM for the same outlay, in rupees, with no forex leg and no
                             declined-mandate failure mode. Even at Hostinger&apos;s renewal price of ₹999 you are paying
-                            around ₹1,179 all-in for 4GB against roughly ₹2,750 all-in for DigitalOcean&apos;s 4GB tier.
+                            around ₹1,179 all-in for 4GB against roughly ₹2,700 all-in for DigitalOcean&apos;s 4GB tier.
                         </p>
                         <p className="text-gray-300 leading-8">
                             If the renewal cliff is the part that worries you — and it should, because it is the single

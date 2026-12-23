@@ -7,7 +7,7 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/namecheap-vs-godaddy";
 const IMAGE = "https://mohitkoli.in/assets/blog/namecheap-vs-godaddy.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
-const MODIFIED = "2026-11-30T00:00:00.000Z";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
 
 const HOSTINGER = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
 const NAMECHEAP = "https://namecheap.pxf.io/c/7673063/1632743/5618";
@@ -138,13 +138,13 @@ const jsonLd = [
     {
         "@context": "https://schema.org", "@type": "Product",
         name: "Hostinger India shared hosting",
-        description: "Shared hosting plans on a 48-month term billed upfront, GST added at checkout. Premium and above include a free domain for the first year on 12-month and longer terms.",
+        description: "Shared hosting plans on a 48-month term billed upfront, GST added at checkout. Premium and above include a free domain for the first year on 12-month and longer terms; Single's plan card also shows a free domain (23 Dec 2026).",
         brand: { "@type": "Brand", name: "Hostinger" },
         offers: {
             "@type": "AggregateOffer", priceCurrency: "INR",
             lowPrice: "69", highPrice: "599", offerCount: 4,
             url: HOSTINGER,
-            description: "Per month on a 48-month term billed upfront, before 18% GST. Single Rs.69, Premium Rs.149, Unlimited Rs.249, Cloud Startup Rs.599.",
+            description: "Per month on a 48-month term billed upfront, before 18% GST. Single Rs.69, Premium Rs.149, Unlimited Rs.249, Cloud Pro Rs.599.",
         },
         review: {
             "@type": "Review", author: AUTHOR, datePublished: "2026-09-07",
@@ -201,7 +201,7 @@ export default function NamecheapVsGoDaddy() {
                             written for an American reader will tell you that.
                         </p>
                         <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-gray-400">
-                            <span>By Mohit Koli</span><span>•</span><span>Updated November 30, 2026</span><span>•</span><span>14 min read</span>
+                            <span>By Mohit Koli</span><span>•</span><span>Updated December 23, 2026</span><span>•</span><span>14 min read</span>
                         </div>
                     </header>
 
@@ -664,17 +664,17 @@ export default function NamecheapVsGoDaddy() {
                                     <tr><th className="p-4 font-semibold">Hostinger plan</th><th className="p-4">Promo /mo</th><th className="p-4">Renews /mo</th><th className="p-4">What you get</th></tr>
                                 </thead>
                                 <tbody className="text-gray-300">
-                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Single</td><td className="p-4">₹69</td><td className="p-4 text-amber-300">₹289</td><td className="p-4">1 website, 10 GB SSD — no free domain</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Premium</td><td className="p-4">₹139</td><td className="p-4 text-amber-300">₹449</td><td className="p-4">3 websites, 20 GB SSD, free domain year 1</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Unlimited</td><td className="p-4">₹199</td><td className="p-4 text-amber-300">₹649</td><td className="p-4">Unlimited sites, 50 GB NVMe, free domain year 1</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Cloud Startup</td><td className="p-4">₹599</td><td className="p-4 text-amber-300">₹1,599</td><td className="p-4">Unlimited sites, 100 GB NVMe</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Single</td><td className="p-4">₹69</td><td className="p-4 text-amber-300">₹289</td><td className="p-4">1 website, 10 GB SSD, free domain (per plan card), no free mailbox</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Premium</td><td className="p-4">₹149</td><td className="p-4 text-amber-300">₹449</td><td className="p-4">3 websites, 20 GB SSD, free domain year 1</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Unlimited</td><td className="p-4">₹249</td><td className="p-4 text-amber-300">₹649</td><td className="p-4">Unlimited sites, 50 GB NVMe, free domain year 1</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Cloud Pro (formerly Cloud Startup)</td><td className="p-4">₹599</td><td className="p-4 text-amber-300">₹1,599</td><td className="p-4">Unlimited sites, 100 GB NVMe</td></tr>
                                 </tbody>
                             </table>
                         </div>
                         <p className="text-gray-300 leading-8 mb-4">
                             The referral link on this page takes a further 20% off the sale price on a
-                            <strong className="text-white"> new</strong> purchase — Premium at ₹111.20, Unlimited at
-                            ₹159.20, Cloud Startup at ₹479.20 — and never applies to a renewal. There is a 30-day
+                            <strong className="text-white"> new</strong> purchase — Premium at ₹119.20, Unlimited at
+                            ₹199.20, Cloud Pro at ₹479.20 — and never applies to a renewal. There is a 30-day
                             money-back guarantee if it does not suit you.
                         </p>
                         <p className="text-gray-300 leading-8 mb-4">
@@ -833,7 +833,7 @@ export default function NamecheapVsGoDaddy() {
                                 <h3 className="text-lg font-bold text-white mb-1">Hostinger (if you need hosting)</h3>
                                 <p className="text-3xl font-bold text-violet-300 mb-3">4.5<span className="text-base text-gray-400"> / 5</span></p>
                                 <p className="text-sm text-gray-300 leading-7">
-                                    Cheapest combined bill for hosting plus a first-year domain, from ₹139/mo on
+                                    Cheapest combined bill for hosting plus a first-year domain, from ₹149/mo on
                                     Premium. Same renewal caution as everyone else: it renews at ₹449.
                                 </p>
                             </div>
@@ -852,7 +852,7 @@ export default function NamecheapVsGoDaddy() {
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">A GST-registered business</td><td className="p-4 text-amber-300 font-semibold">GoDaddy India</td><td className="p-4">Reclaimable input tax credit on the 18% narrows or erases the gap.</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Someone who needs a phone line in India</td><td className="p-4 text-amber-300 font-semibold">GoDaddy India</td><td className="p-4">Namecheap has no phone support anywhere, at any tier.</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Paying by UPI or net banking</td><td className="p-4 text-amber-300 font-semibold">GoDaddy India</td><td className="p-4">Namecheap is USD cards, PayPal, account funds or crypto only.</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Buying hosting anyway</td><td className="p-4 text-violet-300 font-semibold">A host, not a registrar</td><td className="p-4">The bundled first-year domain undercuts both — from Premium up.</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Buying hosting anyway</td><td className="p-4 text-violet-300 font-semibold">A host, not a registrar</td><td className="p-4">The bundled free domain undercuts both — first year free from Premium up, and shown on Single&apos;s card too.</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">An agency holding 20+ domains</td><td className="p-4 text-amber-300 font-semibold">GoDaddy, with Discount Domain Club</td><td className="p-4">Above the break-even portfolio size the membership changes the maths.</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Buying a premium or aftermarket name</td><td className="p-4 text-amber-300 font-semibold">GoDaddy</td><td className="p-4">The largest aftermarket by a distance; nowhere else is close.</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Only buying a .in</td><td className="p-4 text-gray-200 font-semibold">Compare NIXI-accredited registrars first</td><td className="p-4">Neither gives free privacy on .in, and local registrars often price it lower.</td></tr>

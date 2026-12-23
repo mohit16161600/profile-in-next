@@ -9,7 +9,7 @@ const faqSchema = {
       name: "React eCommerce website kaise banaye beginners ke liye?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Beginners ke liye best approach hai React se frontend banana, Node.js and Express se backend banana, aur MongoDB me products store karna. Start product listing aur cart se karo, phir checkout aur auth add karo.",
+        text: "Beginners ke liye best approach hai React se frontend banana, Node.js and Express se backend banana, aur MongoDB me products store karna. Start product listing aur cart se karein, phir checkout aur auth add karein.",
       },
     },
     {
@@ -33,7 +33,7 @@ const faqSchema = {
       name: "Razorpay ya payment gateway integration kab karni chahiye?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Razorpay ya kisi bhi payment gateway ko tab add karo jab product listing, cart, and checkout summary ka base flow stable ho jaye. Stripe India me invite-only hai, isliye Indian store ke liye Razorpay practical first gateway hai.",
+        text: "Razorpay ya kisi bhi payment gateway ko tab add karein jab product listing, cart, and checkout summary ka base flow stable ho jaye. Stripe India me invite-only hai, isliye Indian store ke liye Razorpay practical first gateway hai.",
       },
     },
   ],
@@ -52,7 +52,7 @@ export default function Blog15() {
           React se eCommerce website kaise banaye (step by step)
         </h2>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          Aaj kal sab online store bana rahe hain. Koi fashion products bech raha hai, koi electronics, koi handmade gifts. Lekin jab aap khud start karte ho, sabse pehla sawal hota hai: <strong>React eCommerce website kaise banaye</strong> without getting confused by too many files, tools, and tutorials.
+          Aaj kal sab online store bana rahe hain. Koi fashion products bech raha hai, koi electronics, koi handmade gifts. Lekin jab aap khud start karte hain, sabse pehla sawal hota hai: <strong>React eCommerce website kaise banaye</strong> without getting confused by too many files, tools, and tutorials.
         </p>
         <p className="text-gray-300 leading-relaxed">
           Is guide me hum practical tareeke se ek basic eCommerce website banayenge jisme product listing, cart system, backend API, MongoDB connection, aur frontend-backend integration hoga. Language simple Hinglish rahegi aur focus implementation par hoga, theory overload par nahi.
@@ -82,7 +82,7 @@ export default function Blog15() {
 
         <h3 className="text-2xl font-semibold text-white mb-3">React</h3>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          React frontend ke liye use hoga. Ek baar `ProductCard` component ban gaya to aap usko 10 products ke liye bhi use kar sakte ho aur 100 ke liye bhi.
+          React frontend ke liye use hoga. Ek baar `ProductCard` component ban gaya to aap usko 10 products ke liye bhi use kar sakte hain aur 100 ke liye bhi.
         </p>
 
         <h3 className="text-2xl font-semibold text-white mb-3">Node.js + Express</h3>
@@ -97,17 +97,17 @@ export default function Blog15() {
 
         <h3 className="text-2xl font-semibold text-white mb-3">Payment Gateway (Optional)</h3>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          Payment ke liye Indian store me Razorpay practical first choice hai, aur use baad me add kiya ja sakta hai. Pehle foundation build karo. Payment tabhi smooth lagegi jab listing aur cart pehle se sahi kaam kar rahe hon.
+          Payment ke liye Indian store me Razorpay practical first choice hai, aur use baad me add kiya ja sakta hai. Pehle foundation build karein. Payment tabhi smooth lagegi jab listing aur cart pehle se sahi kaam kar rahe hon.
         </p>
 
-        <h3 className="text-2xl font-semibold text-white mb-3">Versions used in this guide (September 2026)</h3>
+        <h3 className="text-2xl font-semibold text-white mb-3">Versions used in this guide (December 2026)</h3>
         <ul className="list-disc list-inside text-gray-300 space-y-3 mb-4">
           <li>React 19.3 (released 9 September 2026)</li>
           <li>Vite 8 (released 12 March 2026, Rolldown bundler, Node.js 20.19+ ya 22.12+ chahiye)</li>
-          <li>Node.js 24 &apos;Krypton&apos; LTS install karo. Node.js 26 5 May 2026 se Current hai aur October 2026 me LTS banega.</li>
-          <li>Express 5.2.1 (Node.js 18+)</li>
-          <li>Mongoose 9.10.0 (Node.js 20.19+)</li>
-          <li>react-router 8.3.1 (v8 me react-router-dom package remove ho gaya)</li>
+          <li>Node.js 26 LTS install karein. Node.js 26 October 2026 me LTS ban chuka hai; Node.js 24 &apos;Krypton&apos; bhi abhi supported LTS line hai.</li>
+          <li>Express 5 (Node.js 18+)</li>
+          <li>Mongoose 9 (Node.js 20.19+)</li>
+          <li>react-router 8 (v8 me react-router-dom package remove ho gaya, aur Node.js 22.22.0+ chahiye)</li>
         </ul>
         <p className="text-gray-300 leading-relaxed">
           React team ne Create React App ko 14 February 2025 ko sunset kar diya tha, isliye ye guide Vite use karti hai.
@@ -123,7 +123,7 @@ cd client
 npm install
 npm install axios react-router`}</code></pre>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          `axios` API calls ke liye aur `react-router` future pages jaise cart, product details, login ke liye helpful rahega. React Router v8 (17 June 2026) me `react-router-dom` package remove ho gaya, isliye import bhi `react-router` se karo, jaise `import {"{ BrowserRouter, Routes, Route }"} from &quot;react-router&quot;`.
+          `axios` API calls ke liye aur `react-router` future pages jaise cart, product details, login ke liye helpful rahega. React Router v8 (17 June 2026) me `react-router-dom` package remove ho gaya, isliye import bhi `react-router` se karein, jaise `import {"{ BrowserRouter, Routes, Route }"} from &quot;react-router&quot;`.
         </p>
 
         <h3 className="text-2xl font-semibold text-white mb-3">2. Backend Setup</h3>
@@ -132,7 +132,7 @@ cd server
 npm init -y
 npm install express mongoose cors`}</code></pre>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          September 2026 me ye command Express 5 (5.2.1) aur Mongoose 9 (9.10.0) install karti hai. Mongoose 9 ke liye Node.js 20.19 ya newer chahiye, isliye pehle `node -v` check karo. `nodemon` aur `dotenv` ab optional hain.
+          Ye command Express 5 aur Mongoose 9 ka latest release install karti hai (exact version `npm view express version` aur `npm view mongoose version` se check kar sakte hain). Mongoose 9 ke liye Node.js 20.19 ya newer chahiye, isliye pehle `node -v` check karein. `nodemon` aur `dotenv` ab optional hain.
         </p>
 
         <h3 className="text-2xl font-semibold text-white mb-3">Run the server without nodemon (Node 22+)</h3>
@@ -173,7 +173,7 @@ npm install express mongoose cors`}</code></pre>
 
         <h3 className="text-2xl font-semibold text-white mb-3">Product Listing Page</h3>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          Shuruat me static data se kaam karo. Jab UI ready ho jaye tab API connect karna easy hota hai.
+          Shuruat me static data se kaam karein. Jab UI ready ho jaye tab API connect karna easy hota hai.
         </p>
         <pre className="bg-slate-950/80 text-slate-100 p-4 rounded-xl overflow-x-auto mb-6"><code className="language-jsx">{`import ProductCard from "../components/ProductCard";
 
@@ -306,7 +306,7 @@ router.get("/", async (req, res) => {
 
 module.exports = router;`}</code></pre>
         <p className="text-gray-300 leading-relaxed">
-          Is route ko `server.js` me import karke use karo:
+          Is route ko `server.js` me import karke use karein:
           <code className="ml-2">app.use("/api/products", productRoutes);</code>
         </p>
         <p className="text-gray-300 mt-4 leading-relaxed">
@@ -383,7 +383,7 @@ function App() {
   localStorage.setItem("cart", JSON.stringify(updatedCart));
 };`}</code></pre>
         <p className="text-gray-300 leading-relaxed">
-          Beginner level ke liye ye enough hai. Agar aap quantity, subtotal, coupon, ya per-user cart chahte ho, to later Context API ya Redux add kar sakte ho.
+          Beginner level ke liye ye enough hai. Agar aap quantity, subtotal, coupon, ya per-user cart chahte hain, to later Context API ya Redux add kar sakte hain.
         </p>
       </section>
 
@@ -392,15 +392,15 @@ function App() {
 
         <h3 className="text-2xl font-semibold text-white mb-3">Authentication Basic Idea</h3>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          Login and signup add karne ke liye aap JWT-based authentication use kar sakte ho. Isse user account, order history, aur saved address manage kar payega.
+          Login and signup add karne ke liye aap JWT-based authentication use kar sakte hain. Isse user account, order history, aur saved address manage kar payega.
         </p>
 
         <h3 className="text-2xl font-semibold text-white mb-3">Payment Integration Overview (Razorpay first)</h3>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          Payment gateway integrate karte waqt general flow hota hai: cart items lo, backend me total calculate karo, payment session create karo, success callback ke baad order save karo. India audience ke liye Razorpay, ya UPI wala koi aur Indian gateway, practical default hai. Stripe tabhi option hai jab Stripe ne aapke business ko invite kiya ho (focus international expansion par hai), isliye ye beginner path nahi hai.
+          Payment gateway integrate karte waqt general flow hota hai: cart items lein, backend me total calculate karein, payment session create karein, success callback ke baad order save karein. India audience ke liye Razorpay, ya UPI wala koi aur Indian gateway, practical default hai. Stripe tabhi option hai jab Stripe ne aapke business ko invite kiya ho (focus international expansion par hai), isliye ye beginner path nahi hai.
         </p>
         <p className="text-gray-300 leading-relaxed">
-          Razorpay ki standard pricing: har successful domestic transaction par 2% plus 18% GST, koi setup, annual maintenance ya refund fee nahi, aur international cards par up to 3%. Razorpay ke blog ke according, jo merchants 1 July 2026 ya uske baad KYC complete karke activate hote hain, unhe ₹199 plus tax ki one-time KYC fee ke baad domestic payments par ₹5 lakh cumulative volume ya 90 days (jo pehle ho) tak koi platform fee nahi lagti, one redemption per PAN ya bank account, uske baad standard 2% plus GST. Ye offer pricing page par nahi dikhta, isliye dashboard me confirm karo.
+          Razorpay ki standard pricing: har successful domestic transaction par 2% plus 18% GST, koi setup, annual maintenance ya refund fee nahi, aur international cards par up to 3%. Razorpay ke blog ke according, jo merchants 1 July 2026 ya uske baad KYC complete karke activate hote hain, unhe ₹199 plus tax ki one-time KYC fee ke baad domestic payments par ₹5 lakh cumulative volume ya 90 days (jo pehle ho) tak koi platform fee nahi lagti, one redemption per PAN ya bank account, uske baad standard 2% plus GST. Ye offer pricing page par nahi dikhta, isliye dashboard me confirm karein.
         </p>
       </section>
 
@@ -409,7 +409,7 @@ function App() {
 
         <h3 className="text-2xl font-semibold text-white mb-3">CORS Error Fix</h3>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          Agar browser me error aaye ki frontend backend se baat nahi kar paa raha, to backend me `cors()` middleware enable karo. Vite dev server `localhost:5173` par chalta hai aur Express API `localhost:5000` par, dono different origins hain, isliye development me bhi `cors()` chahiye (ya Vite ka `server.proxy` `/api` requests ko port 5000 par forward kar sakta hai).
+          Agar browser me error aaye ki frontend backend se baat nahi kar paa raha, to backend me `cors()` middleware enable karein. Vite dev server `localhost:5173` par chalta hai aur Express API `localhost:5000` par, dono different origins hain, isliye development me bhi `cors()` chahiye (ya Vite ka `server.proxy` `/api` requests ko port 5000 par forward kar sakta hai).
         </p>
 
         <h3 className="text-2xl font-semibold text-white mb-3">Module Not Found Fix</h3>
@@ -417,22 +417,22 @@ function App() {
           Ye error tab aata hai jab package install nahi hota ya import path galat hota hai. Quick checklist:
         </p>
         <ul className="list-disc list-inside text-gray-300 space-y-3 mb-4">
-          <li>`npm install` dobara run karo</li>
-          <li>Import spelling aur file extension check karo</li>
+          <li>`npm install` dobara run karein</li>
+          <li>Import spelling aur file extension check karein</li>
           <li>Folder structure match karwao</li>
-          <li>Server ya React app restart karo</li>
+          <li>Server ya React app restart karein</li>
         </ul>
 
         <h3 className="text-2xl font-semibold text-white mb-3">MongoDB Connection Error</h3>
         <p className="text-gray-300 leading-relaxed">
-          `.env` file me `MONGO_URI` sahi hai ya nahi check karo. Atlas use kar rahe ho to network access aur username-password bhi verify karo.
+          `.env` file me `MONGO_URI` sahi hai ya nahi check karein. Atlas use kar rahe hain to network access aur username-password bhi verify karein.
         </p>
 
         <h3 className="text-2xl font-semibold text-white mb-3 mt-4">Express 5 / Mongoose 9 upgrade gotchas</h3>
         <ul className="list-disc list-inside text-gray-300 space-y-3">
           <li>Express 5 me route syntax badla hai: wildcards ka naam dena padta hai (`/*` ki jagah `/*splat`), optional `?` ab braces me likhte hain jaise `/:file{"{"}.:ext{"}"}`, aur paths me regex characters support nahi hote. Async errors automatically error handler tak jaate hain, isliye `.catch(next)` optional hai.</li>
-          <li>Mongoose 9 me pre middleware ko `next()` nahi milta (async functions use karo), `findOneAndUpdate` me `new: true` deprecated hai isliye `returnDocument: &apos;after&apos;` use karo, aur update pipelines default me blocked hain jab tak `{"{ updatePipeline: true }"}` pass na karo.</li>
-          <li>Purana snippet unexplained errors de, to tutorial wale versions pin karo.</li>
+          <li>Mongoose 9 me pre middleware ko `next()` nahi milta (async functions use karein), `findOneAndUpdate` me `new: true` deprecated hai isliye `returnDocument: &apos;after&apos;` use karein, aur update pipelines default me blocked hain jab tak `{"{ updatePipeline: true }"}` pass na karein.</li>
+          <li>Purana snippet unexplained errors de, to tutorial wale versions pin karein.</li>
         </ul>
       </section>
 
@@ -442,10 +442,10 @@ function App() {
           Ab aapke paas ek clear roadmap hai ki <strong>React eCommerce website kaise banaye</strong> step by step. Humne frontend setup, reusable components, backend server, MongoDB model, API routes, aur cart storage tak ka full flow cover kiya.
         </p>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          Sabse important lesson ye hai ki project ko small milestones me build karo: pehle listing, phir API, phir cart, phir auth, phir payment.
+          Sabse important lesson ye hai ki project ko small milestones me build karein: pehle listing, phir API, phir cart, phir auth, phir payment.
         </p>
         <p className="text-gray-300 leading-relaxed">
-          Next step ke liye aap single product page, search bar, category filter, order summary, and checkout page add kar sakte ho. Agar React roadmap aur full stack direction aur strong karni hai, to{" "}
+          Next step ke liye aap single product page, search bar, category filter, order summary, and checkout page add kar sakte hain. Agar React roadmap aur full stack direction aur strong karni hai, to{" "}
           <Link href="/blog/is-react-worth-learning-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">
             React learning article
           </Link>{" "}
@@ -453,7 +453,7 @@ function App() {
           <Link href="/blog/frontend-vs-backend-development-guide" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">
             frontend vs backend guide
           </Link>{" "}
-          bhi padho. Chhota start karo, but complete build karo. Wahi real progress hoti hai.
+          bhi padhein. Chhota start karein, but complete build karein. Wahi real progress hoti hai.
         </p>
       </section>
 
@@ -471,7 +471,7 @@ function App() {
           Kya React eCommerce project me Redux zaroori hai?
         </h3>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          Nahi. Small projects me `useState` ya Context API enough hota hai. Redux tab use karo jab app ka state bohot complex ho jaye.
+          Nahi. Small projects me `useState` ya Context API enough hota hai. Redux tab use karein jab app ka state bohot complex ho jaye.
         </p>
 
         <h3 className="text-2xl font-semibold text-white mb-3">
@@ -492,7 +492,7 @@ function App() {
           Is project ko deploy kaha kar sakte hain?
         </h3>
         <p className="text-gray-300 leading-relaxed">
-          Frontend ko Vercel ya Netlify par, backend ko Render, Railway, ya VPS par, aur database ko MongoDB Atlas par deploy kar sakte ho. Kuch caveats: Render free web service 15 minutes bina traffic ke spin down ho jati hai aur wake hone me about a minute lagta hai; Railway ka free plan one-time $5, 30-day trial ke baad $1 credit per month deta hai (Hobby $5/month); Vercel ka $0 Hobby plan personal, non-commercial use ke liye hai, isliye real store ke liye Pro ($20/month) ya apni hosting chahiye; aur Atlas free cluster me 0.5 GB storage milta hai.
+          Frontend ko Vercel ya Netlify par, backend ko Render, Railway, ya VPS par, aur database ko MongoDB Atlas par deploy kar sakte hain. Kuch caveats: Render free web service 15 minutes bina traffic ke spin down ho jati hai aur wake hone me about a minute lagta hai; Railway par one-time $5 credit wala 30-day trial milta hai, uske baad Hobby plan $5/month hai jisme $5 ka usage included hai (free plan ki current limits railway.com/pricing par check karein); Vercel ka $0 Hobby plan personal, non-commercial use ke liye hai, isliye real store ke liye Pro ($20/month) ya apni hosting chahiye; aur Atlas free cluster me 0.5 GB storage milta hai.
         </p>
       </section>
 

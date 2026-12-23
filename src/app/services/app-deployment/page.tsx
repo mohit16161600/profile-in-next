@@ -24,6 +24,8 @@ export const metadata: Metadata = {
         "aab signing keystore",
     ],
     alternates: { canonical: CANONICAL },
+    // ~170-word service page: too thin to index; still linked and followed.
+    robots: { index: false, follow: true },
     openGraph: {
         title: "App Deployment Service: Play Store & App Store, Fast",
         description:

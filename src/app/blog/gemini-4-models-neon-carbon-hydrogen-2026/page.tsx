@@ -10,7 +10,7 @@ const VERIFIED = "4 December 2026";
 
 const TITLE = "Gemini 4 Neon, Carbon, Hydrogen, Argon — Chaar Naam, Kaunsa Kiske Liye";
 const DESCRIPTION =
-    "Google ne Gemini 4 ke chaar model nikaal diye aur naam se kuch samajh nahi aata. Har ek ka asli kaam, kiske liye hai, kahan milta hai, aur kaunsa aapko lena hi nahi chahiye.";
+    "Gemini 4 ke chaar model aa gaye aur naam se kuch samajh nahi aata. Har ek ka asli kaam, kiske liye hai, kahan milta hai, kaunsa aapko lena hi nahi chahiye.";
 
 export const metadata: Metadata = {
     title: "Gemini 4 Neon vs Carbon vs Hydrogen: Kaunsa Kiske Liye",

@@ -8,7 +8,7 @@ const CANONICAL = "https://mohitkoli.in/blog/how-to-make-money-blogging-for-begi
 // crops badly into a 1.91:1 card — social scrapers get a dedicated crop instead.
 const IMAGE = "https://mohitkoli.in/assets/make-money-blogging-2026-og.jpg";
 const PUBLISHED = "2026-04-13T00:00:00.000Z";
-const MODIFIED = "2026-09-13T00:00:00.000Z";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
 
 export const metadata: Metadata = {
   title: "How to Make Money Blogging for Beginners (2026 Guide)",
@@ -53,11 +53,11 @@ export default function BloggingGuide2026() {
   const faqData = [
     {
       question: "Can beginners really make money blogging in 2026?",
-      answer: "Yes, definitely! While the competition has increased, the number of digital users has also exploded. By focusing on a specific niche and using AI tools for efficiency, beginners can start earning within 6-12 months.",
+      answer: "Yes, but it is slower than it used to be. Google's AI Overviews and AI Mode now answer many simple questions directly, so beginners who pick a specific niche, write from real experience and compare options (instead of generic 'what is X' posts) typically need 6-12 months before income becomes steady.",
     },
     {
       question: "How much can a beginner blogger earn in India?",
-      answer: "In India, a beginner can realistically earn anywhere from ₹10,000 to ₹50,000 per month within the first year, depending on their niche and traffic quality. Pro bloggers earn upwards of ₹5 Lakhs monthly.",
+      answer: "There is no official figure. As a rough guide, many beginners earn little or nothing in the first six months, and ₹10,000 to ₹30,000 a month between months 6 and 12 is a realistic target for a focused niche blog with affiliate links. Ad income from mostly Indian traffic is usually lower than affiliate or digital-product income.",
     },
     {
       question: "Do I need to be a technical expert to start a blog?",
@@ -65,7 +65,7 @@ export default function BloggingGuide2026() {
     },
     {
       question: "How many blog posts do I need to start earning?",
-      answer: "Most bloggers start seeing consistent traffic and revenue once they have 30-50 high-quality, SEO-optimized articles published.",
+      answer: "There is no fixed number, but a common rule of thumb is 30-50 genuinely useful, search-focused articles in one niche before traffic and revenue become consistent. Quality and topic focus matter more than the count.",
     },
     {
       question: "Is blogging better than YouTube for making money?",
@@ -147,7 +147,7 @@ export default function BloggingGuide2026() {
           <div className="flex items-center justify-center gap-4 text-gray-400 text-sm mb-8">
             <span>By Mohit Koli</span>
             <span>•</span>
-            <span>April 13, 2026 (Updated September 13, 2026)</span>
+            <span>April 13, 2026 (Updated 23 December 2026)</span>
             <span>•</span>
             <span>20 min read</span>
           </div>
@@ -200,8 +200,9 @@ export default function BloggingGuide2026() {
             <p className="text-gray-200 italic">
               Don't just write for Google; write for Humans. AI can generate text, but it can't share personal experiences.
               Google's 2026 algorithm prioritizes <strong>E-E-A-T</strong> (Experience, Expertise, Authoritativeness, and Trustworthiness).
-              Google&apos;s Search Status Dashboard lists two core updates in 2026 (starting 27 March and 21 May, each lasting about 12 days),
+              Google&apos;s Search Status Dashboard listed two core updates in the first eight months of 2026 (starting 27 March and 21 May, each lasting about 12 days),
               three spam updates (24 March, 24 June and 18 August) and a Discover update that started 5 February 2026 and ran about 22 days.
+              Check status.search.google.com for anything Google has rolled out since.
             </p>
           </div>
 
@@ -233,6 +234,12 @@ export default function BloggingGuide2026() {
               AI Mode is available in India and supports Hindi. It opened to everyone in English without a Labs sign-up on 8 July 2025, and on
               8 October 2025 expanded to Bengali, Kannada, Malayalam, Marathi, Tamil, Telugu and Urdu, while Search Live launched in India in English and Hindi.
             </p>
+            <p className="text-gray-300 mb-4">
+              In November 2026 Google called Gemini 4 Hydrogen its biggest model upgrade to Search yet and made it available globally: it handles typos and
+              multi-step questions better, fans out queries more widely, and returns richer answers with charts, tables and a broader range of direct links.
+              What that means for a small blog is covered in{" "}
+              <Link href="/blog/gemini-4-hydrogen-google-search-bloggers-2026" className="text-blue-400 underline">Gemini 4 Hydrogen and Google Search for bloggers</Link>.
+            </p>
             <p className="text-gray-300">
               <strong>What this means for you:</strong> skip pure &quot;what is X&quot; posts that an AI answer can absorb. Write from real experience,
               compare options, cover local and Hindi-language topics, and build an email list so your traffic isn&apos;t 100% Google.
@@ -258,7 +265,7 @@ export default function BloggingGuide2026() {
               <h3 className="text-xl font-bold mb-2">3. Platform (CMS)</h3>
               <p className="text-gray-400">Use <strong>WordPress.org</strong>. It’s free, customizable, and powers about 40% of all websites and nearly 59% of sites whose CMS is known (W3Techs, September 2026).</p>
               <p className="text-gray-400 mt-3">
-                The current version is WordPress 7.1 &quot;Mary Lou&quot;, released 19 August 2026 (7.0 &quot;Armstrong&quot; came out on 20 May 2026). 7.1 adds
+                The current version is WordPress 7.2 &quot;Vince&quot;, released 8 December 2026. The release before it, 7.1 &quot;Mary Lou&quot; (19 August 2026; 7.0 &quot;Armstrong&quot; came out on 20 May 2026), added
                 responsive styling controls without custom CSS, an admin bar that stays visible across editors, a media-editing modal for cropping, flipping and
                 rotating, native AVIF, HEIC and HDR image support, rich-text Notes with @mentions, and new Playlist and Tabs blocks. Install the latest version
                 your host offers and keep automatic updates switched on.
@@ -371,7 +378,7 @@ export default function BloggingGuide2026() {
             <li><strong>Giving up too soon:</strong> Most people quit in month 3. Consistency is key.</li>
             <li><strong>Bad Site Design:</strong> Keep it clean and mobile-friendly.</li>
             <li><strong>Ignoring SEO:</strong> If you don't research keywords, nobody will find you.</li>
-            <li><strong>Plagiarism:</strong> Never copy content. Google will penalize you immediately.</li>
+            <li><strong>Plagiarism and mass-produced AI text:</strong> Never copy content, and do not publish unedited AI output at scale. Google&apos;s spam policies target scaled, low-value content, and copied pages rarely rank.</li>
           </ul>
 
           <h2 id="faq" className="text-3xl font-bold mt-12 mb-10 border-t border-white/10 pt-10">Frequently Asked Questions</h2>

@@ -8,7 +8,7 @@ const REFERRAL_URL = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
 const CANONICAL = "https://mohitkoli.in/blog/cloudways-review-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/cloudways-review-2026.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
-const MODIFIED = "2026-11-30T00:00:00.000Z";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
 
 const TITLE = "Cloudways Review India 2026: When $11/mo Becomes $25";
 
@@ -176,7 +176,7 @@ export default function CloudwaysReview() {
                             less comfortable question about what a dollar invoice does to an Indian budget.
                         </p>
                         <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-gray-400">
-                            <span>By Mohit Koli</span><span>•</span><span>Updated November 30, 2026</span><span>•</span><span>14 min read</span>
+                            <span>By Mohit Koli</span><span>•</span><span>Updated 23 December 2026</span><span>•</span><span>14 min read</span>
                         </div>
                     </header>
 
@@ -534,14 +534,14 @@ export default function CloudwaysReview() {
                                 <tbody className="text-gray-300">
                                     <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Cloudways DigitalOcean entry</td><td className="p-4">$11/mo</td><td className="p-4 text-emerald-400">$11/mo — no renewal hike</td><td className="p-4">1 vCPU, 2GB RAM, 50GB, 2TB</td><td className="p-4 text-emerald-400">Yes</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Hostinger KVM 1</td><td className="p-4">₹599/mo</td><td className="p-4 text-amber-300">₹999/mo</td><td className="p-4">1 vCPU, 4GB RAM, 50GB NVMe, 4TB</td><td className="p-4 text-red-300">No</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Hostinger KVM 2</td><td className="p-4">₹779/mo</td><td className="p-4 text-amber-300">₹1,199/mo</td><td className="p-4">2 vCPU, 8GB RAM, 100GB NVMe, 8TB</td><td className="p-4 text-red-300">No</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Hostinger KVM 2</td><td className="p-4">₹799/mo</td><td className="p-4 text-amber-300">₹1,199/mo</td><td className="p-4">2 vCPU, 8GB RAM, 100GB NVMe, 8TB</td><td className="p-4 text-red-300">No</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Hostinger KVM 4</td><td className="p-4">₹1,099/mo</td><td className="p-4 text-amber-300">₹2,399/mo</td><td className="p-4">4 vCPU, 16GB RAM, 200GB NVMe, 16TB</td><td className="p-4 text-red-300">No</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Hostinger Cloud Startup</td><td className="p-4">₹599/mo</td><td className="p-4 text-amber-300">₹1,599/mo</td><td className="p-4">Unlimited sites, 100GB NVMe</td><td className="p-4 text-emerald-400">Yes</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Hostinger Cloud Pro (formerly Cloud Startup)</td><td className="p-4">₹599/mo</td><td className="p-4 text-amber-300">₹1,599/mo</td><td className="p-4">Unlimited sites, 100GB NVMe</td><td className="p-4 text-emerald-400">Yes</td></tr>
                                 </tbody>
                             </table>
                         </div>
                         <p className="text-sm text-gray-500 mb-6">
-                            Hostinger prices verified 7 September 2026 on the longest term, billed upfront, 18% GST added at
+                            Hostinger prices verified in December 2026 (KVM on 18 December, Cloud Pro on 23 December) on the longest term, billed upfront, 18% GST added at
                             checkout. Every row shows its renewal because a comparison that hides Hostinger&apos;s renewal
                             while praising Cloudways for not having one would be dishonest — and Hostinger&apos;s renewal is
                             steep. Hardware is AMD EPYC in HPE and Dell chassis, NVMe on every tier, 1&nbsp;Gbps, with a
@@ -563,12 +563,12 @@ export default function CloudwaysReview() {
                                 renewal and backups are yours, and if you will not do them, the extra RAM is worthless.
                                 Cloudways&apos; premium is literally the price of not doing that work. If you want managed and
                                 rupee-billed, the closest like-for-like is{" "}
-                                <Link href="/blog/hostinger-cloud-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger Cloud Startup</Link>{" "}
+                                <Link href="/blog/hostinger-cloud-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger Cloud Pro</Link>{" "}
                                 at ₹599/mo introductory, renewing at ₹1,599/mo, with unlimited sites and 100GB NVMe.
                             </p>
                             <p className="text-gray-300 leading-8 mb-5">
                                 One disclosure on the discount, stated plainly: my link applies an extra 20% on top of the
-                                sale price, which takes KVM 4 to ₹879.20/mo and Cloud Startup to ₹479.20/mo for the first
+                                sale price, which takes KVM 4 to ₹879.20/mo and Cloud Pro to ₹479.20/mo for the first
                                 term. It applies to new purchases only and never to renewals — the renewal figures in the
                                 table above are what you will actually pay in year two either way.
                             </p>
@@ -749,7 +749,7 @@ export default function CloudwaysReview() {
                         </p>
                         <ul className="space-y-3 text-gray-300 leading-8 list-disc list-inside mb-6">
                             <li><strong className="text-white">Hostinger KVM VPS</strong> (₹599-₹2,199/mo intro, AMD EPYC, NVMe) if you will do your own operations work and want rupee billing.</li>
-                            <li><strong className="text-white">Hostinger Cloud Startup</strong> (₹599/mo intro, ₹1,599 renewal) if you want managed <em>and</em> rupee-billed — the closest structural match to what Cloudways sells.</li>
+                            <li><strong className="text-white">Hostinger Cloud Pro</strong> (₹599/mo intro, ₹1,599 renewal) if you want managed <em>and</em> rupee-billed — the closest structural match to what Cloudways sells.</li>
                             <li><strong className="text-white">DigitalOcean or Vultr direct</strong> if you are technical and want the raw droplet at roughly half the price by the 8GB tier.</li>
                             <li><strong className="text-white">Kinsta or WP Engine</strong> if you want a genuinely premium managed-WordPress SLA with phone support and budget is not the constraint. Both sit well above Cloudways on price.</li>
                             <li><strong className="text-white">A server control-panel layer</strong> such as FlyWP or RunCloud on your own droplet, if what you actually want is Cloudways&apos; convenience without Cloudways&apos; margin.</li>

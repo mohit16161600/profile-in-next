@@ -45,7 +45,7 @@ export default function BestAIVideoGenerators2026() {
     {
       question: "What is the best free AI video generator in 2026?",
       answer:
-        "Kling offers limited free credits (watermark removal and 1080p are for paid members), and Google's no-cost Omni route is YouTube Shorts Remix / YouTube Create rather than the Gemini app. On quality, Kling 3.0 Pro ranks 10th on the Artificial Analysis text-to-video leaderboard (mid-September 2026).",
+        "Kling offers limited free credits (watermark removal and 1080p are for paid members) and now runs Kling 4.0, launched on 15 October 2026, and Google's no-cost Omni route is YouTube Shorts Remix / YouTube Create rather than the Gemini app. Rankings move fast, so check the live Artificial Analysis leaderboard before you commit to one tool.",
     },
     {
       question: "Can I make AI videos for free?",
@@ -65,7 +65,7 @@ export default function BestAIVideoGenerators2026() {
     {
       question: "Which AI video tool has the best quality?",
       answer:
-        "As of mid-September 2026 the Artificial Analysis text-to-video leaderboard (blind user votes, with audio) ranks Wan 3.0 first and Gemini Omni Flash second, followed by MiniMax H3 Max, MiniMax H3 and Seedance 2.0, with Kling 3.0 Pro 10th and Veo 3.1 17th.",
+        "In the mid-September 2026 snapshot of the Artificial Analysis text-to-video leaderboard (blind user votes, with audio), Wan 3.0 was first and Gemini Omni Flash second, followed by MiniMax H3 Max, MiniMax H3 and Seedance 2.0, with Kling 3.0 Pro 10th and Veo 3.1 17th. Newer models such as Kling 4.0 (October 2026) have arrived since, so treat that order as dated and check the live board.",
     },
     {
       question: "How long can AI-generated videos be?",
@@ -75,7 +75,7 @@ export default function BestAIVideoGenerators2026() {
     {
       question: "Can I add sound to AI videos?",
       answer:
-        "Yes. As of September 2026 synced audio is standard among the leading models, including Gemini Omni Flash, Kling 3.0, MiniMax H3 (native stereo) and Wan 3.0, and Artificial Analysis now ranks them on a separate 'with audio' leaderboard.",
+        "Yes. Synced audio is now standard among the leading models, including Gemini Omni Flash, Kling 4.0 (stereo audio and multilingual lip sync), MiniMax H3 (native stereo) and Wan 3.0, and Artificial Analysis now ranks them on a separate 'with audio' leaderboard.",
     },
     {
       question: "Is Veo still available?",
@@ -89,7 +89,11 @@ export default function BestAIVideoGenerators2026() {
     },
     {
       question: "When does the Sora API stop working?",
-      answer: "On 24 September 2026. The Sora app and web experience already closed on 26 April 2026.",
+      answer: "It already has. OpenAI shut down the Videos API and the Sora 2 models on 24 September 2026, after closing the Sora app and web experience on 26 April 2026, and named no one-to-one replacement.",
+    },
+    {
+      question: "What is the newest Kling model?",
+      answer: "Kling 4.0 launched on 15 October 2026 with clips of up to 30 seconds, 4K and 1080p 10-bit HDR output and stereo audio (company-reported specs). On 14 December 2026 Kling also released a Kling 4.5 Preview for subscribers worldwide, with clips of up to 45 seconds and a cheaper 480p draft mode before the final 1080p render.",
     },
     {
       question: "Are AI video generators free for commercial use?",
@@ -99,7 +103,7 @@ export default function BestAIVideoGenerators2026() {
   ];
 
   const keyTakeaways = [
-    "Kling still offers limited free credits and Google's Gemini Omni Flash is free only for remixing inside YouTube Shorts Remix and YouTube Create, while the September 2026 quality leaders on the Artificial Analysis arena are Wan 3.0, Gemini Omni Flash and MiniMax H3.",
+    "Kling still offers limited free credits and moved to Kling 4.0 in October 2026, and Google's Gemini Omni Flash is free only for remixing inside YouTube Shorts Remix and YouTube Create, while the September 2026 quality leaders on the Artificial Analysis arena were Wan 3.0, Gemini Omni Flash and MiniMax H3.",
     "Sora was discontinued in April 2026, so Kling (free credits) and Google Gemini Omni Flash (free remixing in YouTube Shorts Remix and YouTube Create, paid in the Gemini app) are now the realistic picks.",
     "Free tiers usually add watermarks and cap clip length and resolution.",
     "Newer models generate synced audio, a big 2026 leap for text-to-video.",
@@ -117,7 +121,7 @@ export default function BestAIVideoGenerators2026() {
       "The best free AI video generators in 2026 compared: Veo, Kling, Runway and the tools that replaced Sora. See which is best and make your first video free.",
     image: image,
     datePublished: "2026-06-02",
-    dateModified: "2026-09-13",
+    dateModified: "2026-12-23",
     author: {
       "@type": "Person",
       name: "Mohit Koli",
@@ -221,7 +225,7 @@ export default function BestAIVideoGenerators2026() {
             <span>•</span>
             <span>June 2, 2026</span>
             <span>•</span>
-            <span>Updated 13 September 2026</span>
+            <span>Updated 23 December 2026</span>
             <span>•</span>
             <span>16 min read</span>
           </div>
@@ -273,12 +277,12 @@ export default function BestAIVideoGenerators2026() {
 
           <h2 id="quick-picks" className="text-3xl font-bold mt-12 mb-6">Quick Picks: Best for Each Need</h2>
           <p className="text-gray-300 mb-6">
-            Short on time? Here is the fast answer. These are my current picks as of September 2026 — treat leaderboard rankings as today's standings, not a permanent verdict, because new model versions ship constantly.
+            Short on time? Here is the fast answer. These are my current picks as of December 2026 — treat leaderboard rankings as today's standings, not a permanent verdict, because new model versions ship constantly.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
             <div className="p-6 bg-white/5 border border-white/10 rounded-xl">
               <p className="font-bold text-pink-400 mb-2">🏆 Strong Quality on Free Credits</p>
-              <p className="text-sm text-gray-400"><strong>Kling AI</strong> (Kling 3.0) — remains a strong option you can start on free credits, but as of September 2026 it ranks 10th on the Artificial Analysis text-to-video leaderboard, behind Wan 3.0, Gemini Omni Flash and MiniMax H3.</p>
+              <p className="text-sm text-gray-400"><strong>Kling AI</strong> (Kling 4.0) — remains a strong option you can start on free credits. Kling 4.0 (15 October 2026) raised clip length to 30 seconds, and a Kling 4.5 Preview for subscribers followed on 14 December 2026.</p>
             </div>
             <div className="p-6 bg-white/5 border border-white/10 rounded-xl">
               <p className="font-bold text-fuchsia-400 mb-2">🔊 Best for Audio + Video</p>
@@ -295,13 +299,15 @@ export default function BestAIVideoGenerators2026() {
           </div>
 
           <div className="bg-white/5 border border-white/10 rounded-2xl p-6 mb-10">
-            <h3 className="text-xl font-bold mb-3 text-pink-300">What changed since June 2026</h3>
+            <h3 className="text-xl font-bold mb-3 text-pink-300">What changed since June 2026 (updated December 2026)</h3>
             <ul className="list-disc pl-6 text-gray-300 space-y-2">
               <li><strong>19 May 2026:</strong> Google introduced Gemini Omni Flash at I/O, replacing Veo as the Gemini app&apos;s video model for Google AI Plus, Pro and Ultra subscribers, with free remixing in YouTube Shorts Remix and YouTube Create (18+).</li>
               <li><strong>31 July 2026:</strong> MiniMax released MiniMax H3 (Hailuo 3.0) with up to 15-second, 2K clips and native stereo audio.</li>
               <li><strong>2 August 2026:</strong> The EU AI Act&apos;s Article 50 transparency rules apply (with a grace period to December 2026 for marking by generative systems already on the market).</li>
               <li><strong>13 August 2026:</strong> Alibaba announced Wan 3.0, which makes 30-second clips with audio at 480p-1080p via Alibaba Cloud Model Studio ($0.05-$0.20 per second) and reached Runway on 24 August. It is not a free tool.</li>
-              <li><strong>24 September 2026:</strong> The Sora API is removed, five months after the Sora app closed on 26 April.</li>
+              <li><strong>24 September 2026:</strong> The Sora API was shut down, five months after the Sora app closed on 26 April.</li>
+              <li><strong>15 October 2026:</strong> Kuaishou launched Kling 4.0, with clips of up to 30 seconds, 4K and 1080p 10-bit HDR output, up to 15 reference inputs, and stereo audio with multilingual lip sync (company-reported specs).</li>
+              <li><strong>14 December 2026:</strong> Kling 4.5 Preview arrived for subscribers worldwide, with clips of up to 45 seconds and a draft mode that renders cheaper 480p previews before the final 1080p shot. It is not part of the free tier.</li>
             </ul>
           </div>
 
@@ -329,12 +335,12 @@ export default function BestAIVideoGenerators2026() {
                 <tr>
                   <td className="p-4 font-semibold text-pink-300">Kling AI</td>
                   <td className="p-4">Limited free credits</td>
-                  <td className="p-4 text-green-400">Yes (native, Kling 3.0)</td>
+                  <td className="p-4 text-green-400">Yes (native, Kling 4.0)</td>
                   <td className="p-4 text-green-400">Strong visual quality</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-gray-500">Sora 2 <span className="text-xs uppercase tracking-wider">(discontinued)</span></td>
-                  <td className="p-4 text-gray-500">App shut down 26 Apr 2026; API ends 24 Sep 2026</td>
+                  <td className="p-4 text-gray-500">App shut down 26 Apr 2026; API shut down 24 Sep 2026</td>
                   <td className="p-4 text-gray-500">—</td>
                   <td className="p-4 text-gray-500">No longer available</td>
                 </tr>
@@ -362,7 +368,7 @@ export default function BestAIVideoGenerators2026() {
 
           <h3 className="text-xl font-bold mb-3 text-pink-300">Leaderboard snapshot (Artificial Analysis, mid-September 2026)</h3>
           <p className="text-gray-300 mb-4">
-            These rankings come from blind user votes and change weekly. The top-ranked Wan 3.0 and Seedance 2.0 are not free tools.
+            These rankings come from blind user votes and change weekly, and models released since this snapshot (such as Kling 4.0) are not reflected here — check the live leaderboard for today&apos;s order. The top-ranked Wan 3.0 and Seedance 2.0 are not free tools.
           </p>
           <div className="overflow-x-auto mb-10 border border-white/10 rounded-2xl">
             <table className="w-full text-left">
@@ -391,7 +397,7 @@ export default function BestAIVideoGenerators2026() {
 
           <h2 id="veo" className="text-3xl font-bold mt-12 mb-6">Google Gemini Omni Flash (Formerly Veo)</h2>
           <p className="text-gray-300 mb-6">
-            As of September 2026 the Gemini app makes videos with <strong>Gemini Omni</strong> (currently Omni 1.1 Flash), which Google introduced at I/O on 19 May 2026 to replace <strong>Veo</strong> in the app, and video generation there needs a Google AI Plus, Pro or Ultra plan. The no-cost way to use Omni is remixing in YouTube Shorts Remix and the YouTube Create app (18+), while Veo 3.1 remains available in Google Flow and the Gemini API, and Veo 3 is marked deprecated. The headline feature is <strong>synced audio</strong> — the model can generate matching sound effects, ambience, and even short dialogue, which is a genuine leap over the silent clips that defined the previous generation of text-to-video.
+            As of December 2026 the Gemini app still makes videos with <strong>Gemini Omni</strong> (currently Omni 1.1 Flash), which Google introduced at I/O on 19 May 2026 to replace <strong>Veo</strong> in the app, and video generation there needs a Google AI Plus, Pro or Ultra plan. The no-cost way to use Omni is remixing in YouTube Shorts Remix and the YouTube Create app (18+), while Veo 3.1 remains available in Google Flow and the Gemini API, and Veo 3 is marked deprecated. The headline feature is <strong>synced audio</strong> — the model can generate matching sound effects, ambience, and even short dialogue, which is a genuine leap over the silent clips that defined the previous generation of text-to-video.
           </p>
           <div className="bg-gradient-to-r from-fuchsia-600/20 to-rose-600/20 border-l-4 border-pink-500 p-6 my-8 rounded-r-2xl">
             <h3 className="text-xl font-bold mb-2">💡 Why audio matters</h3>
@@ -411,13 +417,13 @@ export default function BestAIVideoGenerators2026() {
 
           <h2 id="kling" className="text-3xl font-bold mt-12 mb-6">Kling AI</h2>
           <p className="text-gray-300 mb-6">
-            <strong>Kling 3.0</strong>, launched by Kuaishou on 5 February 2026, is still a top-10 text-to-video model, but as of September 2026 Wan 3.0, Gemini Omni Flash, MiniMax H3 and Seedance 2.0 rank above it on Artificial Analysis. Its clips are known for fluid motion and handling of complex scenes like crowds, water, and fast camera moves. It offers limited free credits, so you can experiment without paying.
+            <strong>Kling 4.0</strong>, launched by Kuaishou on 15 October 2026, replaced Kling 3.0 (5 February 2026) as the main model. Kuaishou says it makes single clips of up to 30 seconds with 4K and 1080p 10-bit HDR output, more stable motion and stereo audio with multilingual lip sync; a Kling 4.5 Preview with 45-second clips followed for subscribers on 14 December 2026. In the September 2026 leaderboard snapshot Kling 3.0 Pro was 10th, before Kling 4.0 shipped. Its clips are known for fluid motion and handling of complex scenes like crowds, water, and fast camera moves. It offers limited free credits, so you can experiment without paying.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
             <div className="border border-white/10 rounded-2xl overflow-hidden">
               <div className="bg-pink-600/20 p-4 text-center font-bold">Kling Pros</div>
               <div className="p-4 text-green-400 text-sm space-y-2">
-                <p>✔ Top-10 text-to-video model (Sept 2026)</p>
+                <p>✔ Kling 4.0: up to 30-second clips (Oct 2026)</p>
                 <p>✔ Strong, natural motion</p>
                 <p>✔ Native audio, including speech in several languages</p>
                 <p>✔ Limited free credits to test</p>
@@ -439,7 +445,7 @@ export default function BestAIVideoGenerators2026() {
 
           <h2 id="sora-alternatives" className="text-3xl font-bold mt-12 mb-6">Sora Is Gone — What Replaced It</h2>
           <p className="text-gray-300 mb-6">
-            OpenAI&apos;s <strong>Sora 2</strong> made the most talked-about clips of its era, and then it went away: OpenAI announced the shutdown on 24 March 2026, <strong>shut the Sora app and web experience on 26 April 2026</strong>, and removes the Videos API and all sora-2 and sora-2-pro models on 24 September 2026. If you are still seeing guides about invite codes, they are out of date — and anyone selling access is scamming you. The good news is that the alternatives closed the quality gap while everyone was queueing for invites.
+            OpenAI&apos;s <strong>Sora 2</strong> made the most talked-about clips of its era, and then it went away: OpenAI announced the shutdown on 24 March 2026, <strong>shut the Sora app and web experience on 26 April 2026</strong>, and shut down the Videos API and all sora-2 and sora-2-pro models on 24 September 2026. If you are still seeing guides about invite codes, they are out of date — and anyone selling access is scamming you. The good news is that the alternatives closed the quality gap while everyone was queueing for invites.
           </p>
           <div className="bg-white/5 border border-white/10 rounded-2xl p-6 mb-8">
             <h3 className="text-xl font-bold mb-3 text-pink-300">Use these instead</h3>

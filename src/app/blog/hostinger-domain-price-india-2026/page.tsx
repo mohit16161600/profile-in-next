@@ -61,7 +61,7 @@ const FAQ = [
     },
     {
         q: "Can I get a domain for free with Hostinger?",
-        a: "Yes. Every Hostinger hosting plan from Premium and above (on a 12-month term or longer) includes a free domain for the first year — usually a .com, .in, .online, .store or similar. You only pay the standard renewal in year two. For a new site this is the cheapest way to get both hosting and a domain.",
+        a: "Yes. Every Hostinger hosting plan from Premium and above (on a 12-month term or longer) includes a free domain for the first year — usually a .com, .in, .online, .store or similar. The ₹69/mo Single plan's card also shows a free domain included (checked 23 December 2026). You only pay the standard renewal in year two. For a new site this is the cheapest way to get both hosting and a domain.",
     },
     {
         q: "Why is the domain renewal price higher than registration?",
@@ -81,7 +81,7 @@ const FAQ = [
     },
     {
         q: "Which Hostinger hosting plans include a free domain?",
-        a: "Every Hostinger plan from Premium and above, bought on a 12-month term or longer, includes a free domain for the first year. Premium starts around ₹139/mo in India, so the bundle often costs less than buying a good domain and hosting separately. The entry-level Single plan does not include the free domain.",
+        a: "Every Hostinger plan from Premium and above, bought on a 12-month term or longer, includes a free domain for the first year. Premium starts around ₹149/mo in India, so the bundle often costs less than buying a good domain and hosting separately. The entry-level Single plan (₹69/mo) now also shows a free domain on its plan card (checked 23 December 2026), but it has no free mailbox.",
     },
     {
         q: "Is Hostinger cheaper than GoDaddy for domain registration in India?",
@@ -102,7 +102,7 @@ const jsonLd = [
             "That ₹1 .in renews at ₹899/yr and .com at ₹1,499/yr. Hostinger's real renewal list for India, when the free domain is not actually free, and the five-year maths before you pay.",
         image: "https://mohitkoli.in/assets/blog/hostinger-domain-price-india-2026.png",
         datePublished: "2026-07-17T00:00:00.000Z",
-        dateModified: "2026-12-04T00:00:00.000Z",
+        dateModified: "2026-12-23T00:00:00.000Z",
         author: {
             "@type": "Person",
             name: "Mohit Koli",
@@ -181,7 +181,7 @@ export default function HostingerDomainPriceIndia() {
                         </ol>
                     </nav>
 
-                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Domain Pricing · Updated August 20, 2026</p>
+                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Domain Pricing · Updated December 23, 2026</p>
                     <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
                         Hostinger Domain Price in India (2026): .in, .com &amp; .store — Real Costs
                     </h1>
@@ -201,7 +201,7 @@ export default function HostingerDomainPriceIndia() {
                         the page, which is no use to a reader who already knows what they want. */}
                     <div className="mb-10 rounded-2xl border border-emerald-500/25 bg-emerald-500/[0.06] p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
                         <div className="mb-4 sm:mb-0">
-                            <p className="font-semibold text-white leading-6">Every plan from ₹111.20/mo includes a free domain for a year</p>
+                            <p className="font-semibold text-white leading-6">Every plan from ₹119.20/mo includes a free domain for a year</p>
                             <p className="mt-1 text-sm text-gray-400 leading-6">Cheaper than buying the domain separately if you need hosting anyway</p>
                         </div>
                         <a
@@ -361,6 +361,7 @@ export default function HostingerDomainPriceIndia() {
                             If you need a website anyway, do not buy the domain separately. Every Hostinger plan from{" "}
                             <strong className="text-white">Premium and above, on a 12-month term or longer, includes a free domain for the first year</strong>
                             {" "}— along with free SSL and email. You get hosting + domain for less than the price of some domains alone.
+                            The ₹69/mo Single plan&apos;s card also shows a free domain (checked 23 December 2026), but no free mailbox.
                         </p>
                         <div className="rounded-2xl border border-green-500/30 bg-green-500/[0.06] p-6">
                             <h3 className="text-lg font-semibold text-white mb-3">What &quot;free domain&quot; actually covers</h3>
@@ -375,9 +376,9 @@ export default function HostingerDomainPriceIndia() {
                         <p className="text-gray-300 leading-8">
                             Quick map of the shared-hosting tiers: <strong className="text-white">Single</strong> is the entry plan and does{" "}
                             <em>not</em> include a free domain — fine if you already own one.{" "}
-                            <strong className="text-white">Premium</strong> (from ~₹139/mo) is the sweet spot: free first-year domain, free
+                            <strong className="text-white">Premium</strong> (from ~₹149/mo) is the sweet spot: free first-year domain, free
                             SSL and email, and enough capacity for most blogs and business sites.{" "}
-                            <strong className="text-white">Business and above</strong> keep the free domain and add more power for
+                            <strong className="text-white">Unlimited and above</strong> keep the free domain and add more power for
                             WooCommerce or higher-traffic sites. If you&apos;re still deciding whether Hostinger is even the right host for
                             your project, start with my ranked comparison of the{" "}
                             <Link href="/blog/best-web-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
@@ -389,7 +390,7 @@ export default function HostingerDomainPriceIndia() {
                             Not sure which plan? I break down every tier in{" "}
                             <Link href="/blog/hostinger-plans-pricing-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
                                 Hostinger Plans &amp; Pricing in India 2026
-                            </Link>{" "}— Premium (from ~₹139/mo) is where the free domain starts.
+                            </Link>{" "}— Premium (from ~₹149/mo) is where the free domain starts.
                         </p>
                     </section>
 

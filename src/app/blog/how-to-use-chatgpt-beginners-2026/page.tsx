@@ -44,7 +44,7 @@ export default function HowToUseChatGPTBeginners2026() {
     {
       question: "Is ChatGPT free to use in 2026?",
       answer:
-        "Yes. As of September 2026 the free plan gives unlimited everyday text chats on GPT-5.6 Luna, plus limited image creation, uploads and voice, and ads may appear in some countries. Go raises those tool limits; Plus and Pro add the stronger GPT-5.6 Sol and GPT-6 Astra models.",
+        "Yes. As of December 2026 the free plan gives unlimited everyday text chats on GPT-6 Luna (the Free and Go model in Chat since 8 October 2026), plus limited image creation, uploads and GPT-Live voice, and ads may appear in some countries. Go raises those tool limits; Plus and Pro add the stronger GPT-6.2 Sol in Chat and GPT-6.2 Astra in ChatGPT Work and Codex.",
     },
     {
       question: "What is the cheapest paid ChatGPT plan?",
@@ -81,6 +81,11 @@ export default function HowToUseChatGPTBeginners2026() {
       answer:
         "Yes. Web search is available on every ChatGPT plan, including Free, so it can pull up-to-date information into its answers.",
     },
+    {
+      question: "What happened to Advanced Voice in ChatGPT?",
+      answer:
+        "OpenAI retired Advanced Voice and Standard Voice on 11 December 2026. GPT-Live is now the default voice, so you simply tap the voice button. Camera and screen sharing are not in GPT-Live yet, so in the iOS and Android apps they still run on Advanced Voice for eligible subscribers.",
+    },
   ];
 
   const blogPostingSchema = {
@@ -91,7 +96,7 @@ export default function HowToUseChatGPTBeginners2026() {
       "New to ChatGPT? This 2026 beginner guide shows how to sign up, write prompts, use voice, memory and free vs paid plans step by step. Start using ChatGPT today.",
     image: "https://mohitkoli.in/assets/blog/how-to-use-chatgpt-beginners-2026.png",
     datePublished: "2026-06-14",
-    dateModified: "2026-09-13",
+    dateModified: "2026-12-23",
     author: {
       "@type": "Person",
       name: "Mohit Koli",
@@ -160,7 +165,7 @@ export default function HowToUseChatGPTBeginners2026() {
   };
 
   const keyTakeaways = [
-    "ChatGPT's free plan includes unlimited text chats on GPT-5.6 Luna; Go adds higher tool limits and longer memory, while Plus and Pro unlock the stronger GPT-5.6 Sol and GPT-6 Astra models.",
+    "ChatGPT's free plan includes unlimited text chats on GPT-6 Luna; Go adds higher tool limits and longer memory, while Plus and Pro unlock the stronger GPT-6.2 Sol and GPT-6.2 Astra models.",
     "Good prompts state a goal, give context, set a format, and include an example.",
     "Voice, image, and file uploads make ChatGPT useful beyond plain text.",
     "Memory and Projects personalize answers but can be turned off for privacy.",
@@ -209,7 +214,7 @@ export default function HowToUseChatGPTBeginners2026() {
           <div className="flex items-center justify-center gap-4 text-gray-400 text-sm mb-8 flex-wrap">
             <span>By Mohit Koli</span>
             <span>•</span>
-            <span>Updated September 13, 2026</span>
+            <span>Updated 23 December 2026</span>
             <span>•</span>
             <span>16 min read</span>
           </div>
@@ -330,14 +335,59 @@ export default function HowToUseChatGPTBeginners2026() {
           </h3>
           <p className="text-gray-300 mb-6">
             You may notice model names in ChatGPT. Free and Go use{" "}
-            <strong>GPT-5.6 Luna</strong>, which became their default the week of 6
-            August 2026, with a <strong>Think</strong> option for harder questions
-            (in the + menu on mobile, and on the web since 14 August 2026). Plus and
-            Pro use <strong>GPT-5.6 Sol</strong>, with a slider for how much thought
-            it puts into an answer. <strong>GPT-6 Astra</strong> was introduced on 3
-            September 2026 and is rolling out to Plus, Pro, Business and Enterprise
-            users. The good news: you do not need to pick a model on day one.
+            <strong>GPT-6 Luna</strong> in Chat, which reached them on 8 October
+            2026. Plus, Pro, Business and Enterprise users have had a chat-tuned{" "}
+            <strong>GPT-6.2 Sol</strong> in Chat since 23 November 2026, and{" "}
+            <strong>GPT-6.2 Astra</strong> (launched 17 November 2026) is OpenAI&apos;s
+            frontier model for long, hard projects in ChatGPT Work and Codex. The
+            older GPT-5.6 Sol is retired on 23 December 2026. The good news: you do
+            not need to pick a model on day one.
           </p>
+          <h3 className="text-2xl font-bold mt-10 mb-4">
+            What changed in December 2026
+          </h3>
+          <ul className="list-disc pl-6 text-gray-300 space-y-3 mb-8">
+            <li>
+              <strong>Voice:</strong> Advanced Voice and Standard Voice were retired
+              on 11 December 2026, and GPT-Live is now the default voice. Details in{" "}
+              <Link
+                href="/blog/chatgpt-advanced-voice-band-gpt-live-2026"
+                className="text-emerald-400 underline hover:text-emerald-300"
+              >
+                what changed when Advanced Voice shut down
+              </Link>
+              .
+            </li>
+            <li>
+              <strong>Custom GPTs:</strong> custom GPTs were retired on the same day,
+              11 December 2026. If you relied on one, paste its instructions at the
+              start of a normal chat or into a Project.
+            </li>
+            <li>
+              <strong>Dots agent on Plus:</strong> since 2 December 2026, Plus users
+              can use Dots, OpenAI&apos;s always-on agent that keeps working after you
+              close the app (18+ only). See{" "}
+              <Link
+                href="/blog/chatgpt-dots-agent-kya-hai-2026"
+                className="text-emerald-400 underline hover:text-emerald-300"
+              >
+                what the Dots agent can and cannot do
+              </Link>
+              .
+            </li>
+            <li>
+              <strong>Shared limits with Codex:</strong> from December 2026, ChatGPT
+              and Codex draw from one usage allowance on Plus, Pro and Business,
+              counted in tokens. OpenAI has not published the size per plan; more in{" "}
+              <Link
+                href="/blog/chatgpt-codex-shared-limit-2026"
+                className="text-emerald-400 underline hover:text-emerald-300"
+              >
+                how the shared ChatGPT and Codex limit works
+              </Link>
+              .
+            </li>
+          </ul>
 
           {/* Create account */}
           <h2 id="create-account" className="text-3xl font-bold mt-12 mb-6">
@@ -409,7 +459,7 @@ export default function HowToUseChatGPTBeginners2026() {
           </h2>
           <p className="text-gray-300 mb-6">
             One of the most common beginner questions is whether you should pay.
-            Short answer: start free. As of September 2026 OpenAI offers four consumer
+            Short answer: start free. As of December 2026 OpenAI offers four consumer
             tiers (Free, Go, Plus and Pro), and the right one depends on how heavily
             you use it. Pricing and
             exact limits change over time, so always confirm the latest numbers on
@@ -431,8 +481,7 @@ export default function HowToUseChatGPTBeginners2026() {
                   <td className="p-4">Curious beginners</td>
                   <td className="p-4 text-green-400">$0</td>
                   <td className="p-4">
-                    Unlimited text chats with GPT-5.6 Luna, a Think option for harder
-                    questions, web search, limited uploads, limited and slower image
+                    Unlimited text chats with GPT-6 Luna, web search, limited uploads, limited and slower image
                     generation, limited voice (GPT-Live-1 mini), limited memory (27K
                     context, about 12 pages of input), and ads in some countries
                   </td>
@@ -442,10 +491,10 @@ export default function HowToUseChatGPTBeginners2026() {
                   <td className="p-4">Light daily users</td>
                   <td className="p-4">~$8/month</td>
                   <td className="p-4">
-                    The same GPT-5.6 Luna model as Free, plus more image creation, more
-                    uploads and data analysis, up to 3 hours a day of voice, voice with
-                    video, longer memory and context (54K), and projects and scheduled
-                    tasks. May include ads; no GPT-5.6 Sol or GPT-6 Astra
+                    The same GPT-6 Luna model as Free, plus more image creation, more
+                    uploads and data analysis, more voice time, longer memory and
+                    context, and projects and scheduled tasks. May include ads; no
+                    GPT-6.2 Sol or GPT-6.2 Astra
                   </td>
                 </tr>
                 <tr>
@@ -453,11 +502,11 @@ export default function HowToUseChatGPTBeginners2026() {
                   <td className="p-4">Heavy or professional users</td>
                   <td className="p-4">~$20/month</td>
                   <td className="p-4">
-                    GPT-5.6 Sol with a slider for reasoning effort, GPT-6 Astra (rolling
-                    out since 3 September 2026), expanded messages and uploads, more
-                    complex and accurate image creation, expanded deep research,
-                    projects and scheduled tasks, ChatGPT Work, up to 3 hours a day of
-                    GPT-Live-1 voice, and no ads
+                    GPT-6.2 Sol in Chat, GPT-6.2 Astra in ChatGPT Work and Codex,
+                    expanded messages and uploads, more complex and accurate image
+                    creation, expanded deep research, projects and scheduled tasks, the
+                    Dots agent (since 2 December 2026), GPT-Live voice, and no ads. Chat
+                    and Codex share one usage allowance from December 2026
                   </td>
                 </tr>
                 <tr>
@@ -465,17 +514,17 @@ export default function HowToUseChatGPTBeginners2026() {
                   <td className="p-4">Heaviest users</td>
                   <td className="p-4">From $100/month</td>
                   <td className="p-4">
-                    5x more usage than Plus, Pro reasoning powered by GPT-6 Astra, and
-                    unlimited, faster image creation
+                    Much higher usage than Plus, the strongest reasoning models, and
+                    faster image creation, in $100 and $200 tiers
                   </td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-400 text-sm mb-6">
-            Dollar prices are US prices. Since 10 September 2026, new sign-ups and
-            upgrades to the $200 Pro tier (Pro 20x) are temporarily paused, while the
-            $100 Pro tier stays open.
+            Dollar prices are US prices. OpenAI has changed Pro sign-ups and usage
+            rules several times in 2026, so check chatgpt.com/pricing before you
+            upgrade.
           </p>
           <h3 className="text-2xl font-bold mt-10 mb-4">
             Two things beginners should know about the free plan in 2026
@@ -504,7 +553,7 @@ export default function HowToUseChatGPTBeginners2026() {
               some markets). OpenAI&apos;s 12-month free Go offer for India ran from
               November 2025 until 21 January 2026 and is no longer open, so check
               chatgpt.com/pricing while logged in for the current rupee price. If you
-              want the stronger GPT-5.6 Sol or GPT-6 Astra models, you need Plus. Treat this as guidance, not a guarantee, since OpenAI
+              want the stronger GPT-6.2 Sol or GPT-6.2 Astra models, you need Plus. Treat this as guidance, not a guarantee, since OpenAI
               adjusts plans and availability over time.
             </p>
           </div>
@@ -646,12 +695,12 @@ export default function HowToUseChatGPTBeginners2026() {
               <h3 className="text-xl font-bold mb-2 text-emerald-400">Voice</h3>
               <p className="text-gray-400 text-sm">
                 On the app or at chatgpt.com, tap the Voice icon in the message box and
-                start talking. Voice runs inside the chat, lets you interrupt
-                naturally, can use web search and memory, and shows the reply as text
-                so you can switch to typing. Free accounts get limited voice time; Go
-                and Plus get up to 3 hours a day. Sharing live video or your screen
-                needs a paid plan and works only in the iOS and Android apps using the
-                Advanced voice option (Settings &gt; Voice).
+                start talking. Since 11 December 2026 every voice chat runs on
+                GPT-Live, which lets you interrupt naturally and shows the reply as
+                text so you can switch to typing. Free accounts get limited voice
+                time; paid plans get more. GPT-Live cannot use your camera or screen
+                yet, so live video and screen sharing still run on Advanced Voice in
+                the iOS and Android apps for eligible subscribers.
               </p>
             </div>
             <div className="bg-white/5 p-6 rounded-2xl border border-white/10">
@@ -680,7 +729,8 @@ export default function HowToUseChatGPTBeginners2026() {
               2.5 followed on 8 September 2026 with sharper detail, more precise
               editing, faster generation, ready-made Templates (Images &gt; Templates)
               and, on mobile, a Sketch tool (type @ and select Sketch) that turns a
-              drawing into an image. Free image generation is still limited and
+              drawing into an image. Images 2.5 is still the current version in
+              December 2026. Free image generation is still limited and
               slower. If image creation excites you, see our guide to{" "}
               <Link
                 href="/blog/viral-chatgpt-image-prompts-2026"

@@ -1,4 +1,4 @@
-import { BLOG_POSTS } from "@/data/posts";
+import { BLOG_POSTS, postDateUtc } from "@/data/posts";
 import BlogSidebar from "@/components/BlogSidebar";
 import ShareButtons from "@/components/ShareButtons";
 import Image from "next/image";
@@ -74,8 +74,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
             description: post.description,
             url: `https://mohitkoli.in/blog/${post.slug}`,
             type: "article",
-            publishedTime: new Date(post.date).toISOString(),
-            modifiedTime: new Date(post.updated ?? post.date).toISOString(),
+            publishedTime: postDateUtc(post.date).toISOString(),
+            modifiedTime: postDateUtc(post.updated ?? post.date).toISOString(),
             images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }],
         },
         twitter: {
@@ -169,8 +169,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
     const authorityLinks = AUTHORITY_LINKS[post.category] ?? [];
 
-    const publishedISO = new Date(post.date).toISOString();
-    const modifiedISO = new Date(post.updated ?? post.date).toISOString();
+    const publishedISO = postDateUtc(post.date).toISOString();
+    const modifiedISO = postDateUtc(post.updated ?? post.date).toISOString();
     const canonical = `https://mohitkoli.in/blog/${post.slug}`;
     // Article rich results need a raster image, so the schema points at the PNG twin
     // even though the hero above renders the lighter SVG.

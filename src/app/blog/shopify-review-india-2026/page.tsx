@@ -7,7 +7,7 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/shopify-review-india-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/shopify-review-india-2026.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
-const MODIFIED = "2026-12-02T00:00:00.000Z";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
 
 // Shopify's own affiliate program declined this site (2 Dec 2026), so the only
 // honest money link here is the WooCommerce path the review already recommends
@@ -318,7 +318,7 @@ export default function ShopifyReviewIndia() {
                         <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.03] p-6">
                             <p className="text-sm text-gray-300 leading-7">
                                 Going the WooCommerce route instead? It needs hosting of its own. Hostinger&rsquo;s
-                                Premium plan is ₹139/mo on a 48-month term and renews at ₹449/mo — enough for a
+                                Premium plan is ₹149/mo on a 48-month term and renews at ₹449/mo — enough for a
                                 WooCommerce store at small volumes, and a fraction of Shopify&rsquo;s fixed cost.
                             </p>
                             <a
@@ -330,7 +330,7 @@ export default function ShopifyReviewIndia() {
                                 Check Hostinger Plans →
                             </a>
                             <p className="mt-2 text-xs text-gray-500">
-                                Referral link · prices exclude GST · checked 30 November 2026
+                                Referral link · prices exclude GST · checked 23 December 2026
                             </p>
                         </div>
                     </section>

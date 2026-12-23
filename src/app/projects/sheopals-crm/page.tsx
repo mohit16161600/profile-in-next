@@ -18,6 +18,8 @@ export const metadata: Metadata = {
     alternates: {
         canonical: "https://mohitkoli.in/projects/sheopals-crm",
     },
+    // ~100-word case study: too thin to index; still linked and followed.
+    robots: { index: false, follow: true },
     openGraph: {
         title: "Sheopals CRM Case Study | Custom CRM Development by Mohit Koli",
         description:

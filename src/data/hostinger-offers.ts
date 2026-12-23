@@ -15,8 +15,10 @@
 
 import { inr, withCode } from "./hostinger-vps";
 
-export const OFFERS_VERIFIED = "30 November 2026";
-export const OFFERS_VERIFIED_ISO = "2026-11-30T00:00:00.000Z";
+// Re-read 23 Dec 2026: shared/WordPress/AI Builder changed (see SHARED_PLANS); email and game
+// panel prices were unchanged. A re-verify is not a republish: never feed this to datePublished.
+export const OFFERS_VERIFIED = "23 December 2026";
+export const OFFERS_VERIFIED_ISO = "2026-12-23T00:00:00.000Z";
 
 /** Referral links per product line. Always the page matching the article's topic. */
 export const REF = {
@@ -39,12 +41,17 @@ export type Tier = {
     termTotal?: number;
 };
 
-/** Shared + cloud plans, 48-month term. hostinger.com/in/web-hosting */
+/**
+ * Shared + cloud plans, 48-month term. hostinger.com/in/web-hosting
+ * Shared prices re-read 23 December 2026: Premium went ₹139 -> ₹149, Unlimited ₹199 -> ₹249,
+ * and Unlimited now renews for 12 months (was 48). Hostinger also renamed Cloud Startup to
+ * "Pro" (same ₹599 / ₹1,599); written "Cloud Pro" here so it is not confused with other "Pro" tiers.
+ */
 export const SHARED_PLANS: readonly (Tier & { sites: string; storage: string })[] = [
     { name: "Single", sale: 69, regular: 399, off: 83, renewal: 289, termMonths: 48, termTotal: 3312, sites: "1 website", storage: "10 GB SSD" },
-    { name: "Premium", sale: 139, regular: 599, off: 77, renewal: 449, termMonths: 48, termTotal: 6672, sites: "3 websites", storage: "20 GB SSD" },
-    { name: "Unlimited", sale: 199, regular: 699, off: 72, renewal: 649, termMonths: 48, termTotal: 9552, sites: "Unlimited", storage: "50 GB NVMe" },
-    { name: "Cloud Startup", sale: 599, regular: 1699, off: 65, renewal: 1599, termMonths: 48, termTotal: 28752, sites: "Unlimited", storage: "100 GB NVMe" },
+    { name: "Premium", sale: 149, regular: 599, off: 75, renewal: 449, termMonths: 48, termTotal: 7152, sites: "3 websites", storage: "20 GB SSD" },
+    { name: "Unlimited", sale: 249, regular: 699, off: 64, renewal: 649, termMonths: 48, termTotal: 11952, sites: "Unlimited", storage: "50 GB NVMe" },
+    { name: "Cloud Pro", sale: 599, regular: 1699, off: 65, renewal: 1599, termMonths: 48, termTotal: 28752, sites: "Unlimited", storage: "100 GB NVMe" },
 ];
 
 /** Business email, 48-month term, priced per mailbox. hostinger.com/in/business-email */
@@ -63,7 +70,7 @@ export const GAME_PLANS: readonly (Tier & { vcpu: number; ramGb: number; diskGb:
 ];
 
 /** One-time AI credits bundled with a plan, per /in/ai-builder/pricing. */
-export const AI_CREDITS: Record<string, number> = { Premium: 5, Unlimited: 15, "Cloud Startup": 15 };
+export const AI_CREDITS: Record<string, number> = { Premium: 5, Unlimited: 15, "Cloud Pro": 15 };
 
 /**
  * Discount off the crossed-out regular rate once the referral 20% is applied.

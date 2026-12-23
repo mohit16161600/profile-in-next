@@ -43,21 +43,21 @@ export default function Top25FreeAITools2026() {
       category: "Writing & Brainstorming",
       freePlan: "Generous Free Tier",
       bestFor: "Content Creation, Research",
-      description: "The OG of AI. As of September 2026, free ChatGPT users get GPT-5.6 Luna as the default model, with unlimited text chats and a Think option for harder questions. Free accounts also get limited deep research and limited ChatGPT Work access in the desktop app.",
-      features: ["Advanced reasoning", "File analysis", "Image generation (ChatGPT Images 2.5)", "Custom GPTs"],
+      description: "The OG of AI. As of December 2026, free ChatGPT users chat on GPT-6 Luna (since 8 October 2026), with unlimited everyday text chats, limited image generation with ChatGPT Images 2.5 and GPT-Live voice (the only voice since 11 December 2026). Custom GPTs were retired on 11 December 2026; Projects now do that job.",
+      features: ["Advanced reasoning", "File analysis", "Image generation (ChatGPT Images 2.5)", "Projects"],
       pros: "Extremely versatile, huge community.",
       cons: "Text chats are unlimited, but file uploads, image generation, voice and data analysis have separate usage limits.",
       useCase: "Writing a 2000-word blog post or debugging complex Python scripts in seconds.",
-      hiddenFeature: "Voice Mode conversation for brainstorming on the go.",
+      hiddenFeature: "GPT-Live voice conversation for brainstorming on the go — you can interrupt it mid-sentence.",
       trend2026: "Autonomous personal assistant for daily life management."
     },
     {
-      name: "Claude Sonnet 5 (Anthropic)",
+      name: "Claude Sonnet 5.5 (Anthropic)",
       replaces: "Professional Editors, Grammarly Premium",
       category: "Writing & Coding",
-      freePlan: "Sonnet + Haiku, 5-hour limits",
+      freePlan: "Sonnet 5.5, 5-hour limits",
       bestFor: "Human-like writing, Complex Coding",
-      description: "Claude is widely considered the most 'human' sounding AI. Its ability to follow complex instructions without sounding robotic is unmatched in 2026.",
+      description: "Claude is widely considered the most 'human' sounding AI. Claude Sonnet 5.5 (late September 2026) is available to free users on the web and in the apps, while Opus 5.5 and Fable 5.2 (November 2026) stay on paid plans.",
       features: ["Artifacts UI", "Massive context window", "Superior safety alignment", "Nuanced writing"],
       pros: "Best at creative writing and coding logic.",
       cons: "Usage limits reset on a rolling five-hour window; Pro costs $20/month ($17/month billed annually).",
@@ -66,12 +66,12 @@ export default function Top25FreeAITools2026() {
       trend2026: "The go-to tool for 'Human-in-the-loop' professional workflows."
     },
     {
-      name: "Gemini 3.6 Flash (Google)",
+      name: "Gemini 4 (Google)",
       replaces: "PDF Analyzers, Long-form Video Tools",
       category: "Multimodal Analysis",
-      freePlan: "Free via Google AI Studio",
+      freePlan: "Free app + Google AI Studio",
       bestFor: "Long Context, Google Ecosystem",
-      description: "Gemini 3.6 Flash has a context window of up to 1 million tokens and up to 64K output tokens. Google's free plan in India (Rs.0) also includes Gemini 3.1 Pro subject to availability, Deep Research, Gemini Live, Canvas, Gems and 15 GB of storage; Google AI Plus starts at Rs.399/month.",
+      description: "Google moved to Gemini 4 in November 2026. The free Gemini app uses a Flash-Lite model and switches to Gemini 4 Hydrogen automatically on some prompts, Tasks in Gemini became free in India on 17 November 2026, and Nano Banana 3 image editing reached all users 18+ on 8 December 2026. Developers can use Hydrogen on the Gemini API free tier in Google AI Studio. Google AI Plus starts at Rs.399/month.",
       features: ["Deep Google integration", "Long context window", "Native multimodal", "Fast processing"],
       pros: "Connects with Gmail, Drive, and Docs seamlessly.",
       cons: "UI can be cluttered.",
@@ -400,7 +400,7 @@ export default function Top25FreeAITools2026() {
     },
     {
       question: "Which is the best free AI for coding in 2026?",
-      answer: "As of September 2026, DeepSeek V4.1-Flash (MIT open weights, released 10 September 2026), Cursor's free Hobby plan and GitHub Copilot Free (2,000 code completions a month) are leading. Cursor and Copilot are best for integrated development, while DeepSeek is the powerhouse for pure logic and algorithmic solving."
+      answer: "As of December 2026, DeepSeek V4.1-Flash (MIT open weights, released 10 September 2026 and still DeepSeek's newest model), Cursor's free Hobby plan and GitHub Copilot Free (2,000 code completions a month) are leading. Cursor and Copilot are best for integrated development, while DeepSeek is the powerhouse for pure logic and algorithmic solving."
     },
     {
       question: "Is ChatGPT still the best free AI?",
@@ -476,7 +476,7 @@ export default function Top25FreeAITools2026() {
               }
             },
             "datePublished": "2026-05-06",
-            "dateModified": "2026-09-13",
+            "dateModified": "2026-12-23",
             "mainEntityOfPage": {
               "@type": "WebPage",
               "@id": "https://mohitkoli.in/blog/top-25-free-ai-tools-2026"
@@ -543,7 +543,7 @@ export default function Top25FreeAITools2026() {
             <span>•</span>
             <time dateTime="2026-05-06">May 6, 2026</time>
             <span>•</span>
-            <span>Updated <time dateTime="2026-09-13">13 September 2026</time></span>
+            <span>Updated <time dateTime="2026-12-23">23 December 2026</time></span>
             <span>•</span>
             <span className="flex items-center gap-1">
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
@@ -579,8 +579,14 @@ export default function Top25FreeAITools2026() {
           </p>
 
           <div className="bg-white/5 border border-orange-500/20 rounded-3xl p-8 mb-16">
-            <h2 className="text-3xl font-bold mb-6 text-white">What Changed Since May 2026 (Updated 13 September)</h2>
+            <h2 className="text-3xl font-bold mb-6 text-white">What Changed Since May 2026 (Updated 23 December)</h2>
             <ul className="space-y-3 text-gray-400 list-disc pl-5">
+              <li><strong>11 Dec 2026:</strong> ChatGPT retired Advanced and Standard Voice (GPT-Live is now the default voice) and retired custom GPTs. <Link href="/blog/chatgpt-advanced-voice-band-gpt-live-2026" className="text-orange-400 underline">What changed</Link></li>
+              <li><strong>8 Dec 2026:</strong> Google launched Nano Banana 3 with object-level editing and layers, rolling out to all Gemini users aged 18+. <a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" target="_blank" rel="noopener" className="text-orange-400 underline">Source</a></li>
+              <li><strong>18 Nov 2026:</strong> Gemini 4 Neon replaced Gemini 3.1 Pro in the Gemini app for AI Pro and Ultra; Gemini 4 Hydrogen (12 Nov) went into Google Search and the free tier of the Gemini API. <Link href="/blog/gemini-4-models-neon-carbon-hydrogen-2026" className="text-orange-400 underline">Gemini 4 explained</Link></li>
+              <li><strong>17 Nov 2026:</strong> Tasks in Gemini started rolling out free in India, the US, Canada, Australia, Japan and Korea. <Link href="/blog/gemini-tasks-india-free-kaise-use-kare" className="text-orange-400 underline">How to use it</Link></li>
+              <li><strong>9 Nov 2026:</strong> Anthropic released Claude Fable 5.2 for paid plans; Claude Sonnet 5.5 had already reached free users in late September. <a href="https://9to5mac.com/2026/11/09/anthropic-upgrades-claude-with-new-fable-5-2-model-details-here/" target="_blank" rel="noopener" className="text-orange-400 underline">Source</a></li>
+              <li><strong>8 Oct 2026:</strong> ChatGPT Free and Go users moved to GPT-6 Luna in the Chat tab, with unlimited everyday text chats. <a href="https://notebookcheck.net/ChatGPT-Free-and-Go-users-start-getting-GPT-6-Luna-in-Chat.1419032.0.html" target="_blank" rel="noopener" className="text-orange-400 underline">Source</a></li>
               <li><strong>10 Sep 2026:</strong> DeepSeek released DeepSeek-V4.1-Flash, a 552B-parameter MoE model (API id deepseek-flash). <a href="https://api-docs.deepseek.com/news/news260910/" target="_blank" rel="noopener" className="text-orange-400 underline">Source</a></li>
               <li><strong>3 Sep 2026:</strong> NVIDIA announced it will acquire Hugging Face for $12.93 billion, saying Hugging Face &quot;will remain an open platform for the entire AI ecosystem&quot;. <a href="https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/" target="_blank" rel="noopener" className="text-orange-400 underline">Source</a></li>
               <li><strong>2 Sep 2026:</strong> Gemini Notebook moved to compute-based usage limits (AI Plus 2x, AI Pro 4x, AI Ultra 5x or 20x of Pro). <a href="https://support.google.com/gemininotebook/answer/17670842?hl=en" target="_blank" rel="noopener" className="text-orange-400 underline">Source</a></li>
@@ -697,7 +703,7 @@ export default function Top25FreeAITools2026() {
                       <div className="p-6 bg-orange-500/5 border border-orange-500/20 rounded-3xl">
                         <div className="flex items-center justify-between mb-4">
                           <h4 className="font-bold text-orange-400">Tool Snapshot</h4>
-                          <span className="text-[10px] text-gray-500 uppercase tracking-widest">v2026.9</span>
+                          <span className="text-[10px] text-gray-500 uppercase tracking-widest">v2026.12</span>
                         </div>
                         <div className="space-y-4">
                           <div>

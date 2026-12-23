@@ -6,7 +6,7 @@ import RelatedPosts from "@/components/RelatedPosts";
 export const metadata: Metadata = {
   title: "How to Build an AI Agent Without Coding in 2026 (Free)",
   description:
-    "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and Google Opal, with a support bot and WhatsApp bot walkthrough.",
+    "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
   // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
   // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "How to Build an AI Agent Without Coding in 2026 (Free)",
     description:
-      "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and Google Opal, with a support bot and WhatsApp bot walkthrough.",
+      "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
     url: "https://mohitkoli.in/blog/how-to-build-ai-agent-no-code-2026",
     type: "article",
     images: ["/assets/blog/how-to-build-ai-agent-no-code-2026.png"],
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "How to Build an AI Agent Without Coding in 2026 (Free)",
     description:
-      "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and Google Opal, with a support bot and WhatsApp bot walkthrough.",
+      "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
     images: ["/assets/blog/how-to-build-ai-agent-no-code-2026.png"],
   },
 };
@@ -46,12 +46,12 @@ export default function BuildAIAgentNoCode2026() {
     {
       question: "Can I build an AI agent without coding?",
       answer:
-        "Yes. No-code platforms like Botpress, Google Opal and Meta's Business AI for WhatsApp let you build working agents using visual builders and guided setup, no programming required. Lindy is also no-code but has no free plan, and AgentGPT is archived.",
+        "Yes. Platforms like Botpress, n8n and Meta's Business AI for WhatsApp let you build working agents using visual builders and guided setup, no programming required. Lindy is also no-code but has no free plan; Google Opal shut down on 17 November 2026, OpenAI's Agent Builder on 30 November 2026, and AgentGPT is archived.",
     },
     {
       question: "Are there free AI agent builders?",
       answer:
-        "Yes, several tools offer free tiers suitable for learning and small projects, though high usage may require a paid plan.",
+        "Yes. Botpress has a $0 Free plan, n8n's Community Edition is free to self-host, and Meta's Business AI in the WhatsApp Business app is free to start. High usage will need a paid plan or paid hosting.",
     },
     {
       question: "What is the difference between a chatbot and an AI agent?",
@@ -66,7 +66,7 @@ export default function BuildAIAgentNoCode2026() {
     {
       question: "Can I make money building AI agents?",
       answer:
-        "Yes, many freelancers build agents for local businesses on a monthly retainer; it is one of the fastest-growing AI service models in 2026.",
+        "Yes. A common model is building agents for local businesses for a one-time setup fee plus a monthly retainer to maintain and improve them.",
     },
     {
       question: "Do I need to know AI to start?",
@@ -86,7 +86,7 @@ export default function BuildAIAgentNoCode2026() {
   ];
 
   const keyTakeaways = [
-    "Botpress (free plan), Meta's Business AI for WhatsApp (free to start) and Google Opal let anyone build AI agents without code; Lindy is paid-only and AgentGPT is archived.",
+    "Botpress (free plan), Meta's Business AI for WhatsApp (free to start) and n8n (free to self-host) let anyone build AI agents without code; Lindy is paid-only, and Google Opal and OpenAI's Agent Builder both shut down in November 2026.",
     "An AI agent does more than chat; it takes actions across your tools to finish tasks.",
     "You can launch a template-based support or WhatsApp agent in about an hour.",
     "Building agents for local businesses on retainer is a fast-growing 2026 income model.",
@@ -98,10 +98,10 @@ export default function BuildAIAgentNoCode2026() {
     "@type": "BlogPosting",
     headline: "How to Build an AI Agent Without Coding in 2026 (Free)",
     description:
-      "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and Google Opal, with a support bot and WhatsApp bot walkthrough.",
+      "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
     image: "https://mohitkoli.in/assets/blog/how-to-build-ai-agent-no-code-2026.png",
     datePublished: "2026-06-06",
-    dateModified: "2026-09-13",
+    dateModified: "2026-12-23",
     author: {
       "@type": "Person",
       name: "Mohit Koli",
@@ -211,7 +211,7 @@ export default function BuildAIAgentNoCode2026() {
             <span>•</span>
             <span>16 min read</span>
           </div>
-          <p className="text-gray-500 text-xs">Updated September 13, 2026</p>
+          <p className="text-gray-500 text-xs">Updated 23 December 2026</p>
         </header>
 
         <div className="relative w-full aspect-[1200/630] mb-12 rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-emerald-500/10">
@@ -351,9 +351,10 @@ export default function BuildAIAgentNoCode2026() {
             <h3 className="text-xl font-bold mb-4 text-emerald-300">What changed in 2026 (read this before you pick a tool)</h3>
             <ul className="list-disc pl-6 text-gray-300 space-y-3">
               <li><strong>Lindy has no free plan.</strong> Paid plans start at $29.99 per user per month with 3,000 credits.</li>
-              <li><strong>Botpress repriced.</strong> Workspaces created after 14 May 2026 are billed per conversation with AI usage bundled. The Free plan is $0 for 25 conversations and 3 AI agents; Plus is $150/month billed annually.</li>
+              <li><strong>Botpress repriced.</strong> Workspaces created after 14 May 2026 are billed per conversation with AI usage bundled. The Free plan is $0 with a small monthly conversation allowance and 3 AI agents (third-party trackers disagree on the exact number, so check botpress.com/pricing); Plus is about $150/month billed annually for 250 conversations.</li>
               <li><strong>AgentGPT is archived.</strong> Its GitHub repository is archived and unmaintained, so do not build on it.</li>
-              <li><strong>OpenAI is retiring Agent Builder.</strong> On 3 June 2026 OpenAI announced its no-code Agent Builder is deprecated and will shut down on 30 November 2026, pointing users to the Agents SDK or ChatGPT workspace agents, which are only for Business, Enterprise, Edu and Teachers plans.</li>
+              <li><strong>Google Opal is gone.</strong> Google turned down opal.google on 17 November 2026 and folded the idea of reusable workflows into Skills in Gemini. Saved Opal files stay in your Google Drive, but nothing migrated automatically, so any Opal mini-app has to be rebuilt.</li>
+              <li><strong>OpenAI Agent Builder has shut down.</strong> Announced as deprecated on 3 June 2026, it was switched off on 30 November 2026. OpenAI points users to the Agents SDK or ChatGPT workspace agents, which are only for Business, Enterprise, Edu and Teachers plans.</li>
             </ul>
           </div>
 
@@ -377,14 +378,14 @@ export default function BuildAIAgentNoCode2026() {
                 <tr>
                   <td className="p-4 font-semibold text-emerald-300">Botpress</td>
                   <td className="p-4">Customer support & WhatsApp</td>
-                  <td className="p-4 text-green-400">Yes: $0, 25 conversations, 3 AI agents</td>
+                  <td className="p-4 text-green-400">Yes: $0, small conversation cap, 3 AI agents</td>
                   <td className="p-4">Easy-Medium</td>
                 </tr>
                 <tr>
-                  <td className="p-4 font-semibold text-emerald-300">Google Opal</td>
-                  <td className="p-4">Experiments & learning how agents plan</td>
-                  <td className="p-4">No pricing listed (Google Labs experiment)</td>
-                  <td className="p-4">Easy</td>
+                  <td className="p-4 font-semibold text-emerald-300">n8n</td>
+                  <td className="p-4">Multi-step workflows across many apps</td>
+                  <td className="p-4 text-green-400">Yes: Community Edition free to self-host (you pay for the server)</td>
+                  <td className="p-4">Medium</td>
                 </tr>
               </tbody>
             </table>
@@ -407,7 +408,7 @@ export default function BuildAIAgentNoCode2026() {
             <div className="border border-white/10 rounded-2xl overflow-hidden">
               <div className="bg-emerald-600/20 p-4 text-center font-bold">Botpress</div>
               <div className="p-4 space-y-3 text-sm">
-                <p className="text-gray-300">A visual builder built for chat. A strong free option for a support bot: the $0 Free plan includes 25 conversations, and the plan comparison lists the WhatsApp channel on every plan, including Free.</p>
+                <p className="text-gray-300">A visual builder built for chat. A strong free option for a support bot: the $0 Free plan is enough to build and test, and the plan comparison lists the WhatsApp channel on every plan, including Free.</p>
                 <div className="text-green-400">
                   <p>✔ WhatsApp & web chat</p>
                   <p>✔ Knowledge-base upload</p>
@@ -419,21 +420,40 @@ export default function BuildAIAgentNoCode2026() {
               </div>
             </div>
             <div className="border border-white/10 rounded-2xl overflow-hidden">
-              <div className="bg-teal-600/20 p-4 text-center font-bold">Google Opal</div>
+              <div className="bg-teal-600/20 p-4 text-center font-bold">n8n</div>
               <div className="p-4 space-y-3 text-sm">
-                <p className="text-gray-300">A Google Labs no-code tool for building AI mini-apps, rolling out in India since 7 October 2025. It replaces AgentGPT here, whose GitHub project is archived.</p>
+                <p className="text-gray-300">An open-source, node-based workflow builder that replaces Google Opal in this list (Opal shut down on 17 November 2026). You drag nodes onto a canvas, add an AI agent step, and connect Gmail, Sheets, WhatsApp and hundreds of other apps.</p>
                 <div className="text-green-400">
-                  <p>✔ Agent step that works out which tools and models it needs (added 24 February 2026)</p>
-                  <p>✔ Memory, dynamic routing and interactive chat</p>
+                  <p>✔ Community Edition is free to self-host</p>
+                  <p>✔ Full control over your data and workflows</p>
                 </div>
                 <div className="text-red-400">
-                  <p>✘ Labs experiment, no pricing published</p>
-                  <p>✘ No WhatsApp or website chat deployment like Botpress</p>
+                  <p>✘ Needs a server if you self-host (n8n Cloud is paid)</p>
+                  <p>✘ Steeper learning curve than Botpress</p>
                 </div>
               </div>
             </div>
           </div>
 
+          <p className="text-gray-300 mb-6">
+            If you pick n8n, the cheapest reliable route is to self-host it on a small
+            VPS. My{" "}
+            <Link href="/blog/hostinger-n8n-hosting-india-2026" className="text-emerald-400 underline hover:text-emerald-300">
+              n8n hosting guide for India
+            </Link>{" "}
+            covers which server size you actually need and how the n8n template setup
+            works.
+          </p>
+          <p className="text-gray-300 mb-6">
+            And if you do not want to build anything at all, ready-made personal agents
+            now cover a lot of everyday work: Tasks in Gemini began rolling out free in
+            India in November 2026, and ChatGPT Dots reached the $20 Plus plan from 2
+            December 2026. See{" "}
+            <Link href="/blog/dots-vs-gemini-tasks-vs-hostinger-agent-2026" className="text-emerald-400 underline hover:text-emerald-300">
+              Dots vs Gemini Tasks vs Hostinger Agent
+            </Link>{" "}
+            for which one suits which job.
+          </p>
           <p className="text-gray-300 mb-6">
             Want more options beyond these three? My roundup of the{" "}
             <Link href="/blog/top-25-free-ai-tools-2026" className="text-emerald-400 underline hover:text-emerald-300">
@@ -482,11 +502,11 @@ export default function BuildAIAgentNoCode2026() {
           <h2 id="build-support-bot" className="text-3xl font-bold mt-12 mb-6">Build a Customer Support Agent</h2>
           <p className="text-gray-300 mb-6">
             We will use <strong>Botpress</strong> for this build because its free tier and
-            knowledge-base feature make it ideal for support. The Free plan (25
-            conversations, 3 AI agents, 100 MB of vector storage for the knowledge base,
-            hard-capped with no add-ons) is enough to build and test; running it for real
-            traffic means upgrading to Plus, which includes 250 conversations a month for
-            $150/month billed annually. The goal: an agent that
+            knowledge-base feature make it ideal for support. The Free plan (a small
+            conversation allowance and 3 AI agents, hard-capped with no paid top-ups) is
+            enough to build and test; running it for real traffic means upgrading to
+            Plus, which includes 250 conversations a month for about $150/month billed
+            annually. The goal: an agent that
             answers common questions on your website and escalates anything tricky to a
             human. Follow these steps.
           </p>
@@ -528,7 +548,9 @@ export default function BuildAIAgentNoCode2026() {
           <p className="text-gray-300 mb-6">
             On 3 June 2026 Meta expanded Meta Business Agent to businesses of all sizes
             globally across WhatsApp, Messenger and Instagram, saying getting started is
-            free and paid subscriptions will follow. Its developer docs list business
+            free and paid subscriptions will follow; Meta has said smaller businesses will
+            get it through select tiers of the WhatsApp Business Premium subscription. Its
+            developer docs list business
             information, FAQs, websites and files as knowledge sources, allow handoff to
             your app, and exclude finance, government, health, alcohol, gambling,
             over-the-counter drug and matrimony businesses. On the WhatsApp Business
@@ -549,7 +571,7 @@ export default function BuildAIAgentNoCode2026() {
             <li><strong>Set up WhatsApp Business.</strong> You need a WhatsApp Business account connected through Meta. In Botpress Studio open Explore Hub, install the WhatsApp integration and select Authorize WhatsApp; Meta then has to verify your business before the bot can send messages.</li>
             <li><strong>Reuse your support agent.</strong> The same bot you built above can serve WhatsApp; you simply enable the WhatsApp channel rather than rebuilding logic.</li>
             <li><strong>Add quick-reply buttons.</strong> WhatsApp supports buttons. Offer choices like Track Order, Talk to Human, or See Catalog to keep chats fast.</li>
-            <li><strong>Respect templates.</strong> WhatsApp requires approved templates for proactive messages, which Meta has billed per delivered message since 1 July 2025. Free-form replies and utility templates inside the 24-hour customer service window are free only until 30 September 2026; from 1 October 2026 Meta charges for them per message. Messages sent in the 72-hour free entry point window opened by a Click-to-WhatsApp ad or Facebook call-to-action button remain free.</li>
+            <li><strong>Respect templates.</strong> WhatsApp requires approved templates for proactive messages, which Meta has billed per delivered message since 1 July 2025. Since 1 October 2026, free-form replies and utility templates inside the 24-hour customer service window are also charged per message (they were free before). Conversations started from a Click-to-WhatsApp ad still get a free entry point window; check Meta&apos;s current rate card for its length and your country&apos;s rates before you budget.</li>
             <li><strong>Test on your own phone.</strong> Message the number, walk through every path, and confirm the handoff actually reaches you.</li>
           </ol>
           <p className="text-gray-300 mb-6">

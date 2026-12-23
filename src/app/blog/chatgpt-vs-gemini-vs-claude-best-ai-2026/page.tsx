@@ -6,12 +6,13 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/chatgpt-vs-gemini-vs-claude-best-ai-2026";
 const IMAGE = "https://mohitkoli.in/assets/mohitkoli-chatgpt-gemini-claude.webp";
 const PUBLISHED = "2026-04-25T00:00:00.000Z";
-const MODIFIED = "2026-09-14T00:00:00.000Z";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
+const DESCRIPTION =
+  "ChatGPT (GPT-6.2), Gemini 4 and Claude Fable 5.2 compared for December 2026 on coding, writing, reasoning and price, with a clear pick for each task.";
 
 export const metadata: Metadata = {
   title: "ChatGPT vs Gemini vs Claude 2026: Which One for Which Job",
-  description:
-    "ChatGPT (GPT-6 Astra), Gemini 3.1 Pro and Claude Fable 5.1 compared for 2026 on coding, writing, reasoning and price, with a clear pick for each task.",
+  description: DESCRIPTION,
   // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
   // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -26,15 +27,14 @@ export const metadata: Metadata = {
         "which AI is best", "Anthropic Claude vs OpenAI ChatGPT",
 
         // SUPPORTING / semantic
-        "ChatGPT alternatives", "GPT-6 Astra", "Claude Fable 5.1", "Gemini 3.1 Pro",
+        "ChatGPT alternatives", "GPT-6.2 Astra", "Claude Fable 5.2", "Gemini 4 Neon",
     ],
   alternates: {
     canonical: CANONICAL,
   },
   openGraph: {
     title: "ChatGPT vs Gemini vs Claude 2026: Which One for Which Job",
-    description:
-      "ChatGPT (GPT-6 Astra), Gemini 3.1 Pro and Claude Fable 5.1 compared for 2026 on coding, writing, reasoning and price, with a clear pick for each task.",
+    description: DESCRIPTION,
     url: CANONICAL,
     type: "article",
     publishedTime: PUBLISHED,
@@ -54,11 +54,11 @@ export default function AIComparison2026() {
   const faqData = [
     {
       question: "Which AI is the most accurate in 2026?",
-      answer: "As of September 2026, Claude Fable 5.1 (released 1 September 2026) is Anthropic's most capable generally available model, available on Pro through usage credits and on Max at up to 50% of weekly limits, while Claude Opus 5 (24 July 2026) is the strongest model included in Pro. OpenAI's newest flagship, GPT-6 Astra, arrived in early September 2026, so the top spot between Fable 5.1 and GPT-6 Astra is too new to call. Treat any 'most accurate' claim as workload-dependent — test it on your own task before committing.",
+      answer: "As of December 2026 the newest flagships are Anthropic's Claude Fable 5.2 (9 November 2026, on all paid Claude plans), OpenAI's GPT-6.2 Astra (17 November 2026, in ChatGPT Work and Codex) and Google's Gemini 4 Carbon, which Google calls its most powerful model. All three are only weeks old, and the published benchmarks are each company's own, so the top spot is too new to call. Treat any 'most accurate' claim as workload-dependent — test it on your own task before committing.",
     },
     {
       question: "Is ChatGPT still better than Gemini?",
-      answer: "For general tasks, voice interaction and agentic workflows, ChatGPT (GPT-5.6) is the stronger all-rounder. For long documents, video analysis and anything touching Google Workspace, Gemini 3.1 Pro wins on integration alone.",
+      answer: "For general tasks, agents and integrations, ChatGPT (GPT-6.2 Sol on paid plans, plus the Dots agent on Plus since 2 December 2026) is the stronger all-rounder. For long documents, video analysis and anything touching Google Workspace, Gemini 4 Neon wins on integration alone.",
     },
     {
       question: "Can Claude generate images?",
@@ -66,15 +66,19 @@ export default function AIComparison2026() {
     },
     {
       question: "Which AI is best for coding in 2026?",
-      answer: "As of September 2026, Claude Fable 5.1 is Anthropic's strongest coding model (73.4% on CursorBench 3.2.0), Claude Opus 5 is the strongest model fully included in Claude Pro, and OpenAI's comparable model is GPT-6 Astra; Google's Gemini 3.8 Flash (2 September 2026) is pitched at long-horizon software engineering. Claude and OpenAI are close enough that the honest answer is that both are excellent and the difference now shows up mostly on long, multi-file work.",
+      answer: "As of December 2026, Claude Fable 5.2 is Anthropic's strongest coding model, Claude Opus 5.5 (22 September 2026) is the strongest model included in Claude Pro, OpenAI's comparable model is GPT-6.2 Astra in Codex, and Google pitches Gemini 4 Carbon (with the /swarm preview in Google Antigravity) and Gemini 4 Neon at long, hard coding work. They are close enough that the honest answer is that all are excellent and the difference shows up mostly on long, multi-file work.",
     },
     {
-      question: "Is there a free version of GPT-5.6?",
-      answer: "Yes. Since August 2026, GPT-5.6 Luna has been the default for Free and ChatGPT Go users, with unlimited everyday text chats and a Think option for harder questions. GPT-5.6 Sol and GPT-6 Astra (introduced September 2026 and rolling out to paid plans) require Plus or higher.",
+      question: "Is there a free version of GPT-6?",
+      answer: "Yes. Since 8 October 2026, GPT-6 Luna has been the Chat model for Free and ChatGPT Go users, with unlimited everyday text chats. GPT-6.2 Sol (in Chat since 23 November 2026) and GPT-6.2 Astra (in ChatGPT Work and Codex) require Plus or higher.",
     },
     {
-      question: "How does Gemini 3.1 Pro compare to GPT-5.6?",
-      answer: "Context is now a three-way tie at about 1 million tokens, so the real differences lie elsewhere: Gemini 3.1 Pro's native video understanding and Google Workspace integration, GPT-6 Astra's reasoning and computer use for agentic work, and Claude's strength at long, multi-file coding.",
+      question: "How does Gemini 4 compare to GPT-6.2?",
+      answer: "Flagship models from all three companies now offer around 1 million tokens of context, so the real differences lie elsewhere: Gemini's native video understanding and Google Workspace integration, GPT-6.2 Astra's reasoning and computer use for agentic work in ChatGPT Work and Codex, and Claude's strength at long, multi-file coding.",
+    },
+    {
+      question: "Which one is best for free users?",
+      answer: "All three have a free tier. ChatGPT Free runs GPT-6 Luna with unlimited everyday text chats; Claude Free includes Sonnet 5.5 (since late September 2026) with usage limits that reset every few hours; and Gemini's free plan uses a Flash-Lite model, with Gemini 4 Hydrogen picked automatically for some prompts. Gemini also made Tasks free in India in November 2026.",
     },
     {
       question: "Which AI is best for students?",
@@ -82,7 +86,7 @@ export default function AIComparison2026() {
     },
     {
       question: "Is Claude faster than ChatGPT?",
-      answer: "ChatGPT (GPT-5.6) is generally snappier on short responses. Claude Opus 5 spends longer reasoning on hard problems, which costs seconds but usually buys accuracy. For quick lookups the difference is annoying; for real work it is worth it.",
+      answer: "ChatGPT is generally snappier on short responses. Claude Opus 5.5 spends longer reasoning on hard problems, which costs seconds but usually buys accuracy. For quick lookups the difference is annoying; for real work it is worth it.",
     },
     {
       question: "Which AI should businesses use?",
@@ -170,7 +174,7 @@ export default function AIComparison2026() {
             <span>•</span>
             <span>April 25, 2026</span>
             <span>•</span>
-            <span>Updated September 14, 2026</span>
+            <span>Updated 23 December 2026</span>
             <span>•</span>
             <span>25 min read</span>
           </div>
@@ -213,31 +217,36 @@ export default function AIComparison2026() {
 
           <h2 id="what-is-chatgpt" className="text-3xl font-bold mt-12 mb-6">What is ChatGPT in 2026? (The All-Rounder)</h2>
           <p className="text-gray-300 mb-6">
-            OpenAI’s ChatGPT remains the household name. In 2026, it is no longer just a text box; it’s a multimodal powerhouse. OpenAI released the <strong>GPT-5.6</strong> family on 9 July 2026 in three tiers — Sol (flagship), Terra (lower cost) and Luna (fastest and cheapest) — and on 6 August 2026 said GPT-5.6 Luna would become the default for Free and Go users, with unlimited text chats starting the following week. ChatGPT has become the closest thing to an "OS for your life." It excels in memory, personalization, and the ability to browse the live web with near-human intuition.
+            OpenAI’s ChatGPT remains the household name. In 2026, it is no longer just a text box; it’s a multimodal powerhouse. The <strong>GPT-6</strong> family reached the Chat tab on 7 October 2026 (GPT-6 Sol for paid plans) and 8 October for Free and Go (GPT-6 Luna, with unlimited everyday text chats). On 17 November 2026 OpenAI released <strong>GPT-6.2 Astra</strong> for long, hard projects and <strong>GPT-6.2 Sol</strong> for everyday work in ChatGPT Work and Codex, and a chat-tuned GPT-6.2 Sol reached the Chat tab for paid users on 23 November. Since 11 December 2026 all voice runs on GPT-Live. ChatGPT has become the closest thing to an "OS for your life." It excels in memory, personalization, and the ability to browse the live web with near-human intuition.
           </p>
 
           <h2 id="what-is-gemini" className="text-3xl font-bold mt-12 mb-6">What is Gemini in 2026? (The Google Ecosystem King)</h2>
           <p className="text-gray-300 mb-6">
-            Google Gemini has evolved into the most "connected" AI. Because it lives inside Google Workspace (Docs, Gmail, Sheets) and powers the latest Android devices, its integration is unmatched. In 2026, Gemini 3.1 Pro&apos;s <strong>1-million-token context window</strong> lets you upload entire document sets or hours of video and ask questions about specific passages and frames.
+            Google Gemini has evolved into the most "connected" AI. Because it lives inside Google Workspace (Docs, Gmail, Sheets) and powers the latest Android devices, its integration is unmatched. In November 2026 Google moved to <strong>Gemini 4</strong>: Hydrogen (in Google Search globally and the headline model on Google AI Plus), Neon (for AI Pro and Ultra, with a <strong>1-million-token context window</strong>, replacing Gemini 3.1 Pro in the app) and Carbon (Google&apos;s most powerful model). A fourth model, Argon, is not publicly released. The Gemini app picker now shows Auto, Hydrogen, Neon and Carbon. Our{" "}
+            <Link href="/blog/gemini-4-models-neon-carbon-hydrogen-2026" className="text-purple-400 underline hover:text-purple-300">
+              Gemini 4 Neon vs Carbon vs Hydrogen guide
+            </Link>{" "}
+            explains which one is which.
           </p>
 
           <h2 id="what-is-claude" className="text-3xl font-bold mt-12 mb-6">What is Claude in 2026? (The Ethical Intellectual)</h2>
           <p className="text-gray-300 mb-6">
-            Anthropic&apos;s September 2026 lineup is <strong>Claude Fable 5.1</strong> (1 September 2026; the top model, on Pro via usage credits and on Max), <strong>Claude Opus 5</strong> (24 July 2026; the strongest model on Pro), Claude Sonnet 5 (available from the Free plan up) and Claude Haiku 4.5 — and Claude has solidified its spot as the "Writer's AI." Known for its "Artifacts" feature and superior coding reasoning, Claude is the most human-sounding of the trio. It avoids the "robotic" fluff that often plagues ChatGPT and offers a level of nuance in logic that makes it the favorite for researchers and high-level developers.
+            Anthropic&apos;s December 2026 lineup is <strong>Claude Fable 5.2</strong> (9 November 2026; the top generally available model, on all paid plans), <strong>Claude Opus 5.5</strong> (22 September 2026; paid plans, Pro included) and <strong>Claude Sonnet 5.5</strong> (late September 2026; available on the Free plan) — and Claude has solidified its spot as the "Writer's AI." Known for its "Artifacts" feature and superior coding reasoning, Claude is the most human-sounding of the trio. It avoids the "robotic" fluff that often plagues ChatGPT and offers a level of nuance in logic that makes it the favorite for researchers and high-level developers.
           </p>
 
-          <h3 className="text-2xl font-bold mt-10 mb-4">What Changed by September 2026</h3>
+          <h3 className="text-2xl font-bold mt-10 mb-4">What Changed Between September and December 2026</h3>
           <ul className="list-disc pl-6 text-gray-300 space-y-3 mb-8">
-            <li><strong>Anthropic:</strong> Claude Fable 5 launched on 9 June 2026 and Claude Opus 5 on 24 July 2026 ($5/$25 per million tokens, like Opus 4.8, with an effort setting). Claude Fable 5.1 followed on 1 September 2026 for Pro, Max, Team and Enterprise users at $10/$50 per million tokens; Anthropic says it scores 73.4% on CursorBench 3.2.0 (Fable 5: 70.5%) and 52.6% on Terminal-Bench-Science 0.1 (Fable 5: 24.7%).</li>
-            <li><strong>OpenAI:</strong> GPT-5.6 shipped in Sol, Terra and Luna tiers on 9 July 2026. On 6 August OpenAI made GPT-5.6 Luna the Free and Go default, saying responses with a factual error were 68% less common with Sol than GPT-5.5 Instant on finance, medical and legal prompts. GPT-6 Astra arrived in early September 2026, described by OpenAI as &quot;our most capable model, built for the hardest end-to-end work&quot;, with a 1,050,000-token context, 128K output, $10/$50 per million tokens and an April 30, 2026 knowledge cutoff.</li>
-            <li><strong>Google:</strong> Gemini 3.5 Pro was announced on 19 May 2026, but Google&apos;s model page still says &quot;3.5 Pro coming soon&quot;, so Gemini 3.1 Pro (1M input, 64k output) remains its Pro model. The Flash line moved to 3.7 Flash (13 August) and 3.8 Flash (GA 2 September, &quot;engineered for long-horizon software engineering&quot;), and a Gemini Windows app arrived on 10 September 2026 (Alt + Space).</li>
+            <li><strong>Anthropic:</strong> Claude Opus 5.5 arrived on 22 September 2026 — Anthropic says it performs at roughly Fable 5.1&apos;s level on most work for less — followed by Claude Sonnet 5.5 a week later, which also reached the Free plan. Claude Fable 5.2 launched on 9 November 2026 on all paid plans and the API (<code>claude-fable-5-2</code>); Anthropic says it generates output up to 30% faster than its predecessors and costs less. These are Anthropic&apos;s own figures.</li>
+            <li><strong>OpenAI:</strong> GPT-6 reached the Chat tab on 7 October 2026 (Sol for paid plans) and 8 October (Luna for Free and Go). GPT-6.2 Astra and GPT-6.2 Sol launched on 17 November 2026 in ChatGPT Work and Codex for Plus, Pro, Enterprise and Edu, and a chat-tuned GPT-6.2 Sol came to the Chat tab on 23 November. GPT-5.6 Sol is retired on 23 December 2026. The Dots agent opened to Plus on 2 December, Advanced Voice gave way to GPT-Live on 11 December, and from December ChatGPT and Codex share one usage allowance on Plus, Pro and Business.</li>
+            <li><strong>Google:</strong> Gemini 4 Hydrogen launched on 12 November 2026 (Google Search, the Gemini app and the API) and Gemini 4 Neon on 18 November, replacing Gemini 3.1 Pro in the Gemini app for AI Pro and Ultra members. Gemini 4 Carbon is Google&apos;s most powerful model, and Gemini 4 Argon is held back from public release. Gemini 3.5 Pro, announced at I/O in May 2026, still has no confirmed release. Tasks in Gemini became free in India on 17 November 2026 — see{" "}
+              <Link href="/blog/gemini-tasks-india-free-kaise-use-kare" className="text-purple-400 underline hover:text-purple-300">how to use Gemini Tasks free in India</Link>.</li>
           </ul>
-          <p className="text-gray-300 mb-6">The honest September verdict: Fable 5.1 versus GPT-6 Astra is too new to call, so test your own task.</p>
+          <p className="text-gray-300 mb-6">The honest December verdict: Fable 5.2, GPT-6.2 Astra and Gemini 4 Carbon are all only weeks old, so test your own task.</p>
 
           <div className="bg-gradient-to-r from-purple-600/20 to-blue-600/20 border-l-4 border-purple-500 p-6 my-8 rounded-r-2xl">
             <h3 className="text-xl font-bold mb-2">💡 Surprising 2026 Result:</h3>
             <p className="text-gray-200 italic">
-              As of September 2026, the two newest flagship models are Anthropic&apos;s <strong>Claude Fable 5.1</strong> (1 September 2026) and OpenAI&apos;s <strong>GPT-6 Astra</strong> (early September 2026), while Claude Opus 5 stands out on ARC-AGI 3, where Anthropic says its score is three times that of the next-best model. Neither lead is settled — run your own real task through both before you commit a workflow to either.
+              All three companies shipped a new flagship within ten days of each other in November 2026 — Claude Fable 5.2 (9 November), Gemini 4 Hydrogen and Neon (12 and 18 November) and GPT-6.2 Astra (17 November). Every benchmark in those launches is self-reported, so no lead is settled — run your own real task through each before you commit a workflow to one.
             </p>
           </div>
 
@@ -247,9 +256,9 @@ export default function AIComparison2026() {
               <thead className="bg-white/5">
                 <tr>
                   <th className="p-4 font-bold text-white">Feature</th>
-                  <th className="p-4 font-bold text-white">ChatGPT (GPT-5.6)</th>
-                  <th className="p-4 font-bold text-white">Gemini 3.1 Pro</th>
-                  <th className="p-4 font-bold text-white">Claude (Fable 5.1 / Opus 5)</th>
+                  <th className="p-4 font-bold text-white">ChatGPT (GPT-6.2)</th>
+                  <th className="p-4 font-bold text-white">Gemini 4 (Neon / Carbon)</th>
+                  <th className="p-4 font-bold text-white">Claude (Fable 5.2 / Opus 5.5)</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-white/10">
@@ -261,9 +270,9 @@ export default function AIComparison2026() {
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-purple-300">Context Window</td>
-                  <td className="p-4">1.05M (API)</td>
-                  <td className="p-4">1M</td>
-                  <td className="p-4">1M</td>
+                  <td className="p-4">~1M (API)</td>
+                  <td className="p-4">1M (Neon)</td>
+                  <td className="p-4">~1M</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-purple-300">Coding Power</td>
@@ -283,12 +292,12 @@ export default function AIComparison2026() {
 
           <h3 className="text-2xl font-bold mt-8 mb-4">Context Window Is No Longer Gemini&apos;s Moat</h3>
           <p className="text-gray-300 mb-6">
-            Gemini&apos;s 1-million-token window was once unique, but by September 2026 GPT-5.6 Sol and GPT-6 Astra (1,050,000 tokens on the API, 128K output), Claude Fable 5.1, Opus 5 and Sonnet 5 (1M tokens, 128K output; Haiku 4.5 is 200K) and Gemini 3.1 Pro (1M input, 64k output) are effectively equal. What still differs: Gemini reads video natively and lives inside Google Workspace, Claude&apos;s 1M tokens are roughly 555k words on its current tokenizer, and ChatGPT&apos;s in-app window varies by plan. Judge on task quality, not the context number.
+            Gemini&apos;s 1-million-token window was once unique, but by late 2026 the flagship models from all three companies sit at roughly 1 million tokens on the API — GPT-6 Astra launched with 1,050,000, Claude&apos;s frontier models offer 1M, and Gemini 4 Neon has 1M. What still differs: Gemini reads video natively and lives inside Google Workspace, and the in-app window in ChatGPT and Claude varies by plan. Judge on task quality, not the context number.
           </p>
 
           <h2 id="coding-writing" className="text-3xl font-bold mt-12 mb-6">Coding & Writing: Who Wins?</h2>
           <p className="text-gray-300 mb-6">
-            For developers, <strong>Claude</strong> is a top pick: Fable 5.1 is Anthropic&apos;s strongest coding model and Opus 5 the strongest fully included in Pro, though Fable 5.1 versus GPT-6 Astra is too new to call. Its ability to handle large codebases and provide live previews is a game-changer.
+            For developers, <strong>Claude</strong> is a top pick: Fable 5.2 is Anthropic&apos;s strongest coding model and Opus 5.5 the strongest included in Pro, though Fable 5.2 versus GPT-6.2 Astra in Codex is too new to call. Its ability to handle large codebases and provide live previews is a game-changer.
             However, for <strong>writing</strong>, Claude also wins for its human-like cadence. ChatGPT is still better for structuring SEO articles and high-speed drafting.
           </p>
 
@@ -297,8 +306,8 @@ export default function AIComparison2026() {
             Hallucination is much better than it was, largely thanks to self-correction passes and built-in web grounding — but it is not solved, and any model will still state a confident wrong answer. Verify anything that matters. The three differ mainly in how they behave when uncertain.
           </p>
           <ul className="list-disc pl-6 text-gray-300 space-y-3 mb-8">
-            <li><strong>Claude Opus 5:</strong> The most willing to admit uncertainty. If it doesn't know, it says so. Its reasoning is grounded in a "Constitutional AI" framework that prioritizes factual integrity.</li>
-            <li><strong>ChatGPT (GPT-5.6):</strong> Extremely capable but occasionally suffers from "User Pleasing" bias, where it tries to agree with your premise even if it's slightly off.</li>
+            <li><strong>Claude Opus 5.5:</strong> The most willing to admit uncertainty. If it doesn't know, it says so. Its reasoning is grounded in a "Constitutional AI" framework that prioritizes factual integrity.</li>
+            <li><strong>ChatGPT (GPT-6.2):</strong> Extremely capable but occasionally suffers from "User Pleasing" bias, where it tries to agree with your premise even if it's slightly off.</li>
             <li><strong>Gemini:</strong> The fastest at retrieving real-world data, but sometimes suffers from "Google Search bias," prioritizing snippets over deep synthesis.</li>
           </ul>
 
@@ -347,26 +356,26 @@ export default function AIComparison2026() {
               <div className="bg-purple-500/20 p-2 rounded-lg text-purple-400 font-bold">GPT</div>
               <div>
                 <p className="font-bold">ChatGPT Plus</p>
-                <p className="text-sm text-gray-400">Includes ChatGPT Images 2.5, Advanced Voice and agentic workflows. Best value for general users.</p>
+                <p className="text-sm text-gray-400">Includes GPT-6.2 Sol in Chat, GPT-6.2 Astra in ChatGPT Work and Codex, ChatGPT Images 2.5, GPT-Live voice and the Dots agent (since 2 December 2026). Chat and Codex share one usage allowance from December 2026. Best value for general users.</p>
               </div>
             </div>
             <div className="flex items-start gap-4 p-4 bg-white/5 rounded-xl border border-white/10">
               <div className="bg-blue-500/20 p-2 rounded-lg text-blue-400 font-bold">GEM</div>
               <div>
                 <p className="font-bold">Google AI Pro</p>
-                <p className="text-sm text-gray-400">₹1,950/month in India. Includes 5 TB storage, Gemini 3.1 Pro with a 1-million-token context window and Gemini in Gmail and Docs. Best for Google users.</p>
+                <p className="text-sm text-gray-400">₹1,950/month in India. Includes 5 TB storage, Gemini 4 Neon with a 1-million-token context window and Gemini in Gmail and Docs. Best for Google users.</p>
               </div>
             </div>
             <div className="flex items-start gap-4 p-4 bg-white/5 rounded-xl border border-white/10">
               <div className="bg-green-500/20 p-2 rounded-lg text-green-400 font-bold">CLA</div>
               <div>
                 <p className="font-bold">Claude Pro</p>
-                <p className="text-sm text-gray-400">$20/month ($17/month billed annually). Includes Opus, Sonnet, Haiku and Claude Code, with Fable 5.1 through usage credits. For higher limits, Claude Max starts at $100/month for 5x or 20x Pro&apos;s usage. Best for Pros.</p>
+                <p className="text-sm text-gray-400">$20/month ($17/month billed annually). Includes Opus 5.5, Sonnet 5.5 and Claude Code, and Fable 5.2 is available on all paid plans. For higher limits, Claude Max starts at $100/month for 5x or 20x Pro&apos;s usage. Best for Pros.</p>
               </div>
             </div>
           </div>
 
-          <h3 className="text-2xl font-bold mt-8 mb-4">Plan Snapshot (September 2026)</h3>
+          <h3 className="text-2xl font-bold mt-8 mb-4">Plan Snapshot (December 2026)</h3>
           <div className="overflow-x-auto mb-6 border border-white/10 rounded-2xl">
             <table className="w-full text-left text-sm">
               <thead className="bg-white/5">
@@ -380,21 +389,21 @@ export default function AIComparison2026() {
               <tbody className="divide-y divide-white/10 text-gray-300">
                 <tr>
                   <td className="p-4 font-semibold text-purple-300">Free</td>
-                  <td className="p-4">GPT-5.6 Luna, unlimited text chats, ChatGPT Images</td>
-                  <td className="p-4">Gemini 3.6 Flash, 15 GB storage</td>
-                  <td className="p-4">Sonnet and Haiku</td>
+                  <td className="p-4">GPT-6 Luna, unlimited text chats, ChatGPT Images</td>
+                  <td className="p-4">Flash-Lite model (Gemini 4 Hydrogen on some prompts via Auto), free Tasks in India, 15 GB storage</td>
+                  <td className="p-4">Sonnet 5.5 with usage limits</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-purple-300">Entry</td>
                   <td className="p-4">—</td>
-                  <td className="p-4">Google AI Plus: ₹399/month (400 GB)</td>
+                  <td className="p-4">Google AI Plus: ₹399/month (400 GB), Gemini 4 Hydrogen</td>
                   <td className="p-4">—</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-purple-300">Mid</td>
-                  <td className="p-4">Plus: GPT-5.6 Sol, lists GPT-6 Astra</td>
-                  <td className="p-4">Google AI Pro: ₹1,950/month (Gemini 3.1 Pro, 1M context, 5 TB)</td>
-                  <td className="p-4">Pro: $20/month or $17/month annual (Opus 5, Sonnet 5, Haiku 4.5, Claude Code; Fable 5.1 via usage credits)</td>
+                  <td className="p-4">Plus: GPT-6.2 Sol in Chat, GPT-6.2 Astra in Work and Codex, Dots agent</td>
+                  <td className="p-4">Google AI Pro: ₹1,950/month (Gemini 4 Neon, 1M context, 5 TB)</td>
+                  <td className="p-4">Pro: $20/month or $17/month annual (Opus 5.5, Sonnet 5.5, Claude Code, Fable 5.2)</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-purple-300">Top</td>
@@ -414,7 +423,7 @@ export default function AIComparison2026() {
               <div className="bg-purple-600/20 p-4 text-center font-bold">ChatGPT</div>
               <div className="p-4 space-y-4">
                 <div className="text-green-400 text-sm">
-                  <p>✔ Best Voice Mode</p>
+                  <p>✔ GPT-Live voice &amp; Dots agent</p>
                   <p>✔ Custom GPTs &amp; connectors</p>
                   <p>✔ Best for Task Execution</p>
                 </div>
@@ -464,7 +473,7 @@ export default function AIComparison2026() {
             </div>
             <div className="bg-white/5 p-6 rounded-2xl border border-white/10">
               <h3 className="text-xl font-bold mb-2 text-purple-400">For Developers</h3>
-              <p className="text-gray-400 text-sm">Claude Fable 5.1 is Anthropic&apos;s strongest coding model and Opus 5 the strongest fully included in Pro. GPT-6 Astra is OpenAI&apos;s comparable model.</p>
+              <p className="text-gray-400 text-sm">Claude Fable 5.2 is Anthropic&apos;s strongest coding model and Opus 5.5 the strongest included in Pro. GPT-6.2 Astra in Codex is OpenAI&apos;s comparable model.</p>
             </div>
             <div className="bg-white/5 p-6 rounded-2xl border border-white/10">
               <h3 className="text-xl font-bold mb-2 text-green-400">For Content Creators</h3>
@@ -472,7 +481,7 @@ export default function AIComparison2026() {
             </div>
             <div className="bg-white/5 p-6 rounded-2xl border border-white/10">
               <h3 className="text-xl font-bold mb-2 text-pink-400">For Data Scientists</h3>
-              <p className="text-gray-400 text-sm">Gemini 3.1 Pro&apos;s 1M-token window, native video understanding and Google Workspace integration make it strong for document sets and long video.</p>
+              <p className="text-gray-400 text-sm">Gemini 4 Neon&apos;s 1M-token window, native video understanding and Google Workspace integration make it strong for document sets and long video.</p>
             </div>
           </div>
 
@@ -497,7 +506,7 @@ export default function AIComparison2026() {
 
           <h2 className="text-3xl font-bold mt-12 mb-6 text-center">Final Winner in 2026</h2>
           <p className="text-gray-300 text-center mb-10 italic">
-            There is no single winner, and anyone telling you otherwise is selling something. For raw reasoning and code, the contest is now <strong>Claude Fable 5.1</strong> against <strong>GPT-6 Astra</strong>, both too new to call; for versatility, voice and breadth of integrations, <strong>ChatGPT</strong> leads; for Google Workspace and native video, <strong>Gemini 3.1 Pro</strong> wins; and on context length all three are effectively tied.
+            There is no single winner, and anyone telling you otherwise is selling something. For raw reasoning and code, the contest is now <strong>Claude Fable 5.2</strong> against <strong>GPT-6.2 Astra</strong> and <strong>Gemini 4 Carbon</strong>, all too new to call; for versatility, agents and breadth of integrations, <strong>ChatGPT</strong> leads; for Google Workspace and native video, <strong>Gemini 4</strong> wins; and on context length all three are effectively tied.
           </p>
 
           <h2 id="faq" className="text-3xl font-bold mt-12 mb-10 border-t border-white/10 pt-10">Frequently Asked Questions</h2>

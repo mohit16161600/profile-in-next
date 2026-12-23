@@ -7,12 +7,13 @@ const CANONICAL = "https://mohitkoli.in/blog/ek-rupee-domain-sach-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/ek-rupee-domain-sach-2026.svg";
 const PUBLISHED = "2026-12-04T00:00:00.000Z";
 const VERIFIED = "4 December 2026";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
 
 const REFERRAL_URL = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
 
 const TITLE = "₹1 Me Domain Mil Raha Hai — Par Doosre Saal ₹899 Dene Padenge";
 const DESCRIPTION =
-    "Hostinger par .in aur .com dono ₹1 me hain. Ye sach hai. Par renewal .in ₹899 aur .com ₹1,499 hai — aur .store ₹5,329. Paanch saal ka poora hisaab, 4 December 2026 ko check kiya.";
+    "Hostinger par .in aur .com dono ₹1 me hain — sach hai. Par renewal .in ₹899, .com ₹1,499, .store ₹5,329. Paanch saal ka hisaab, 4 December 2026 ko check kiya.";
 
 export const metadata: Metadata = {
     title: "₹1 Me Domain: Sach Hai, Par Renewal ₹899 Hai",
@@ -38,7 +39,7 @@ export const metadata: Metadata = {
         url: CANONICAL,
         type: "article",
         publishedTime: PUBLISHED,
-        modifiedTime: PUBLISHED,
+        modifiedTime: MODIFIED,
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "₹1 domain ka sach — renewal price 2026" }],
     },
     twitter: {
@@ -100,7 +101,7 @@ const TRAPS = [
     {
         n: 4,
         title: "Free domain wala plan sirf ek saal bachaata hai",
-        body: "Hosting ke saath 'free domain' milta hai — Premium se upar ke plan par, 12 mahine ya zyada ke term par. Par wo free sirf pehle saal ka hai. Doosre saal se wahi ₹899 ya ₹1,499 lagega. Agar aap hosting le hi rahe hain to ye faayda hai; agar sirf free domain ke liye hosting le rahe hain to ye ghaata hai.",
+        body: "Hosting ke saath 'free domain' milta hai — Premium, Unlimited aur Cloud Pro par 12 mahine ya zyada ke term par, aur Single ke plan card par bhi 'Free domain' tick hai (23 December 2026 ko Hostinger ka plan card dekha; Single par term likha nahi hai). Par Premium aur upar wala free sirf pehle saal ka hai. Doosre saal se wahi ₹899 ya ₹1,499 lagega. Agar aap hosting le hi rahe hain to ye faayda hai; agar sirf free domain ke liye hosting le rahe hain to ye ghaata hai.",
     },
 ];
 
@@ -147,7 +148,7 @@ const jsonLd = [
         description: DESCRIPTION,
         image: IMAGE,
         datePublished: PUBLISHED,
-        dateModified: PUBLISHED,
+        dateModified: MODIFIED,
         author: { "@id": "https://mohitkoli.in/#person" },
         publisher: { "@id": "https://mohitkoli.in/#person" },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
@@ -184,7 +185,7 @@ export default function EkRupeeDomainSach() {
 
                     <header className="mb-10">
                         <p className="text-sm font-semibold uppercase tracking-wider text-primary-400 mb-3">
-                            Domains · {VERIFIED} ko verified
+                            Domains · {VERIFIED} ko verified · Updated 23 December 2026
                         </p>
                         <h1 className="text-4xl sm:text-5xl font-bold text-white leading-tight mb-4">
                             ₹1 Me Domain Mil Raha Hai — Aur Ye Sach Hai
@@ -276,8 +277,8 @@ export default function EkRupeeDomainSach() {
                             Audience India me hai to <strong className="text-white">.in</strong> lijiye — ₹899 renewal
                             is list ka sabse kam number hai. Brand global banana hai to{" "}
                             <strong className="text-white">.com</strong>, aur ₹1,499/saal ka hisaab pehle se maan kar
-                            chaliye. Hosting bhi chahiye to Premium se upar ke plan par pehla saal domain free aa jaata
-                            hai — par ye faisla hosting ki zaroorat par kijiye, free domain par nahi.
+                            chaliye. Hosting bhi chahiye to Premium aur upar ke plan par pehla saal domain free aa jaata
+                            hai, aur Single ke plan card par bhi free domain dikhaya gaya hai — par ye faisla hosting ki zaroorat par kijiye, free domain par nahi.
                         </p>
                         <a
                             href={REFERRAL_URL}

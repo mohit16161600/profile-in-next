@@ -49,7 +49,7 @@ const faqSchema = {
       name: "Does AI change whether I should learn frontend or backend first?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. The Stack Overflow 2025 Developer Survey found 84% of respondents use or plan to use AI tools, but only about 3% highly trust AI output, so developers still need strong fundamentals to review generated code. GitHub's Octoverse 2025 reports TypeScript became the most-used language on GitHub by monthly contributors in August 2025, so learning TypeScript early helps on either side.",
+        text: "No. In the Stack Overflow 2026 Developer Survey, about two-thirds of respondents use AI coding assistants or agents, yet nearly half trust AI output only when they can easily verify it (in 2025 only about 3% highly trusted it), so developers still need strong fundamentals to review generated code. GitHub's Octoverse 2026 keeps TypeScript as the most-used language on GitHub by monthly contributors, so learning TypeScript early helps on either side.",
       },
     },
   ],
@@ -121,7 +121,7 @@ export default function Blog6() {
           <ul className="list-disc list-inside text-gray-300 space-y-2">
             <li><strong>HTML and CSS:</strong> Structure and styling</li>
             <li><strong>JavaScript:</strong> Logic and interaction</li>
-            <li><strong>Frameworks:</strong> React (19.3), Next.js (16.3), Vue (3.5; 3.6 Vapor Mode still a release candidate), Angular (22)</li>
+            <li><strong>Frameworks:</strong> React (19.3), Next.js (16.4), Vue (3.5; 3.6 Vapor Mode still a release candidate), Angular (22)</li>
             <li><strong>Responsive design:</strong> Mobile and desktop support</li>
             <li><strong>Accessibility:</strong> Building usable interfaces for everyone</li>
             <li><strong>Performance:</strong> Faster rendering and cleaner UI behavior</li>
@@ -230,18 +230,19 @@ export default function Blog6() {
           </table>
         </div>
         <p className="text-gray-300 mt-4 leading-relaxed">
-          Why TypeScript sits on both sides: according to GitHub&apos;s Octoverse 2025 report, August 2025 was the first month TypeScript became the most used language on GitHub by contributor count, overtaking Python by about 42,000 contributors.
+          Why TypeScript sits on both sides: according to GitHub&apos;s Octoverse 2025 report, August 2025 was the first month TypeScript became the most used language on GitHub by contributor count, overtaking Python by about 42,000 contributors. Octoverse 2026 (published 28 October 2026) kept TypeScript in first place, ahead of Python and JavaScript.
         </p>
 
         <div className="rounded-2xl border border-white/10 bg-white/5 p-6 mt-6">
-          <h3 className="text-2xl font-semibold text-white mb-4">The 2026 toolchain at a glance (as of September 2026)</h3>
+          <h3 className="text-2xl font-semibold text-white mb-4">The 2026 toolchain at a glance (as of December 2026)</h3>
           <ul className="list-disc list-inside text-gray-300 space-y-2">
             <li><strong>React 19.3</strong> (9 September 2026): makes &lt;ViewTransition&gt; and Fragment Refs stable, and adds use(browser()) and Trusted Types support.</li>
-            <li><strong>Next.js 16.3</strong> (3 August 2026): opt-in Instant Navigations, up to 90% less dev-server memory, and a version-matched AGENTS.md for AI coding agents.</li>
+            <li><strong>Next.js 16.4</strong> (October 2026): ships React 19.3 and recommends Cache Components for every app. It follows 16.3 (3 August 2026), which added opt-in Instant Navigations and a version-matched AGENTS.md for AI coding agents.</li>
             <li><strong>Angular 22</strong> (3 June 2026): the active line, with v21 in long-term support.</li>
+            <li><strong>SvelteKit 3</strong> (October 2026) and <strong>Solid 2.0</strong> (November 2026) both reached stable, if you want to look beyond React.</li>
             <li><strong>Vue 3.5</strong> is the stable line; Vue 3.6 with Vapor Mode is still a release candidate, so it is not stable yet.</li>
             <li><strong>TypeScript 7.0</strong> (8 July 2026): a native Go port with 8x&ndash;12x faster full builds.</li>
-            <li><strong>Node.js 26</strong> (5 May 2026, Temporal API on by default): becomes LTS in October 2026. From Node.js 27 (April 2027) there is one major release per year and every release is LTS.</li>
+            <li><strong>Node.js 26</strong> (5 May 2026, Temporal API on by default): the LTS line since October 2026. From Node.js 27 (April 2027) there is one major release per year and every release is LTS.</li>
           </ul>
           <p className="text-gray-300 mt-4 leading-relaxed">
             You do not need to chase these versions as a beginner. Just install the current stable or LTS lines and focus on fundamentals.
@@ -287,7 +288,7 @@ export default function Blog6() {
           <li><strong>Build simple frontend projects.</strong> Landing pages, forms, portfolios, and small apps are perfect early practice.</li>
           <li><strong>Learn a framework like React.</strong> This makes you more job-ready and teaches component thinking. Start a project with <code>npx create-next-app@latest</code> (Next.js App Router), <code>npx create-react-router@latest</code> (React Router) or <code>npm create vite@latest</code> for a plain single-page app. Create React App was deprecated by the React team on 14 February 2025, so skip tutorials that use it.</li>
           <li><strong>Connect to APIs.</strong> This becomes your bridge from frontend into backend thinking.</li>
-          <li><strong>Then learn backend basics.</strong> Start with Node.js, databases, authentication, and CRUD patterns. Install the current Node.js LTS line (Node.js 26 becomes LTS in October 2026).</li>
+          <li><strong>Then learn backend basics.</strong> Start with Node.js, databases, authentication, and CRUD patterns. Install the current Node.js LTS line (Node.js 26, LTS since October 2026).</li>
         </ol>
         <div className="rounded-2xl border border-amber-500/30 bg-amber-900/10 p-6">
           <p className="text-amber-200 leading-relaxed">
@@ -315,11 +316,11 @@ export default function Blog6() {
           Does AI Change Which Side You Should Learn First?
         </h2>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          AI coding tools are now part of everyday development. The Stack Overflow 2025 Developer Survey (49,000+ responses from 177 countries) found that 84% of respondents use or plan to use AI tools and 47.1% use them daily. Yet only about 3% highly trust AI output, and 45.7% distrust it. In practice, that means a growing part of the job is reviewing code a tool produced, and that needs the same fundamentals on either side.
+          AI coding tools are now part of everyday development. In the Stack Overflow 2026 Developer Survey (results published 6 October 2026), reported figures put coding assistants or agents at 66% of respondents and general-purpose AI chat tools at 63%, with only 17% saying they use no AI tools at all. Trust is still conditional: nearly half say they trust AI output only when they can easily verify it. The 2025 edition (49,000+ responses) was harsher, with only about 3% highly trusting AI output and 45.7% distrusting it. In practice, that means a growing part of the job is reviewing code a tool produced, and that needs the same fundamentals on either side.
         </p>
         <ul className="list-disc list-inside text-gray-300 space-y-3 mb-4">
           <li>GitHub&apos;s Octoverse 2025 reports that nearly 80% of new developers on GitHub use Copilot within their first week, and that more than 180 million developers build on GitHub.</li>
-          <li>The same report notes TypeScript became the most-used language by monthly contributors in August 2025, citing research that 94% of LLM-generated compilation errors were type-check failures. Takeaway: learn TypeScript early, whichever side you start on.</li>
+          <li>The same report notes TypeScript became the most-used language by monthly contributors in August 2025, citing research that 94% of LLM-generated compilation errors were type-check failures, and Octoverse 2026 kept it at number one. Takeaway: learn TypeScript early, whichever side you start on.</li>
           <li>Next.js 16.3 (3 August 2026) now writes a version-matched AGENTS.md block so coding agents read the right docs, a sign that frameworks are being built around AI-assisted workflows.</li>
         </ul>
         <p className="text-gray-300 leading-relaxed">

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
         // SECONDARY — H2s and body
         "nano banana saree prompt", "nano banana saree trend", "gemini saree photo prompt",
-        "nano banana 2 prompts",
+        "nano banana 2 prompts", "nano banana 3 saree prompt",
 
         // LONG-TAIL — FAQ and specific sections
         "retro 90s bollywood ai photo", "viral ai saree photo prompt", "nano banana ai photo trend",
@@ -47,12 +47,17 @@ export default function NanoBananaSareeTrendPrompts2026() {
     {
       question: "Is the Nano Banana saree trend free?",
       answer:
-        "Yes. You can access Nano Banana image generation free inside the Google Gemini app, though free users may hit daily image limits during peak demand.",
+        "Yes. You can access Nano Banana image generation free inside the Google Gemini app, though free users may hit daily image limits during peak demand. Since 8 December 2026 the newest model, Nano Banana 3, is rolling out to all Gemini users aged 18+, free accounts included.",
+    },
+    {
+      question: "Do these saree prompts work with Nano Banana 3?",
+      answer:
+        "Yes. Nano Banana 3 launched on 8 December 2026 and is rolling out globally in the Gemini app to users aged 18 and over. The prompts here work as written. Its new object-level editing helps with saree photos: you can change just the saree colour or the backdrop without regenerating your face. Free users can generate up to four images at a time, and Google AI Pro and Ultra subscribers up to ten.",
     },
     {
       question: "What is Nano Banana?",
       answer:
-        "Nano Banana is the nickname for Google's Gemini image models. The original (Gemini 2.5 Flash Image) arrived in the Gemini app on 26 August 2025 with edits that keep a person looking like themselves. Nano Banana Pro (Gemini 3 Pro Image) followed on 20 November 2025, Nano Banana 2 (Gemini 3.1 Flash Image) became the default in the Gemini app on 26 February 2026, and Nano Banana 2 Lite, Google's fastest and most cost-efficient Gemini image model, launched on 30 June 2026.",
+        "Nano Banana is the nickname for Google's Gemini image models. The original (Gemini 2.5 Flash Image) arrived in the Gemini app on 26 August 2025 with edits that keep a person looking like themselves. Nano Banana Pro (Gemini 3 Pro Image) followed on 20 November 2025, Nano Banana 2 (Gemini 3.1 Flash Image) became the default in the Gemini app on 26 February 2026, Nano Banana 2 Lite, Google's fastest and most cost-efficient Gemini image model, launched on 30 June 2026, and Nano Banana 3 — which Google calls its most precise image model yet, with object-level editing and layers — launched on 8 December 2026.",
     },
     {
       question: "Which app do I use for the saree trend?",
@@ -87,7 +92,7 @@ export default function NanoBananaSareeTrendPrompts2026() {
     {
       question: "Does the saree trend work with Nano Banana Pro?",
       answer:
-        "Yes, the prompts in this guide work with it, but Nano Banana Pro is for paid plans only: with Google AI Plus, Pro or Ultra and the Gemini model set to Pro, you can redo an image with Nano Banana Pro. Free accounts get Nano Banana 2 (model set to Flash or Pro) or Nano Banana 2 Lite (Flash-Lite), and once you reach your daily Nano Banana 2 quota you cannot redo images with Nano Banana Pro either.",
+        "Yes, the prompts in this guide work with it, but redoing an image with Nano Banana Pro is a paid-plan feature (Google AI Plus, Pro or Ultra). For most people the better choice now is Nano Banana 3, which launched on 8 December 2026 and is rolling out to all Gemini users aged 18+, free accounts included.",
     },
     {
       question: "Can I turn off the Gemini watermark in India?",
@@ -107,7 +112,7 @@ export default function NanoBananaSareeTrendPrompts2026() {
   ];
 
   const keyTakeaways = [
-    "The Nano Banana saree trend runs free in the Gemini app: image requests use Nano Banana 2 when the model is set to Flash or Pro, and Nano Banana 2 Lite on Flash-Lite. Free downloads are 1K (2K with a Google AI plan), and redoing with Nano Banana Pro needs a paid plan.",
+    "The Nano Banana saree trend runs free in the Gemini app, and since 8 December 2026 Nano Banana 3 is rolling out to all users aged 18+, with object-level editing that lets you change the saree or backdrop without touching your face.",
     "A strong prompt names the subject, saree style, lighting, background, and aspect ratio for realistic results.",
     "Copy-paste the 12 ready prompts, then tweak fabric and backdrop to make each photo unique.",
     "Use a clear front-facing source photo to avoid distortion, and re-roll if the face warps.",
@@ -180,7 +185,7 @@ export default function NanoBananaSareeTrendPrompts2026() {
             image:
               "https://mohitkoli.in/assets/blog/nano-banana-saree-trend-prompts-2026.png",
             datePublished: "2026-06-18",
-            dateModified: "2026-09-13",
+            dateModified: "2026-12-23",
             author: {
               "@type": "Person",
               name: "Mohit Koli",
@@ -288,7 +293,7 @@ export default function NanoBananaSareeTrendPrompts2026() {
             <span>•</span>
             <span>12 min read</span>
           </div>
-          <p className="text-gray-500 text-sm -mt-4">Updated September 13, 2026</p>
+          <p className="text-gray-500 text-sm -mt-4">Updated 23 December 2026</p>
         </header>
 
         <div className="relative w-full aspect-[1200/630] mb-12 rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-rose-500/10">
@@ -340,6 +345,20 @@ export default function NanoBananaSareeTrendPrompts2026() {
                   <span>{point}</span>
                 </li>
               ))}
+            </ul>
+          </div>
+
+          {/* Dec 2026 update */}
+          <div className="bg-white/5 border border-rose-500/30 rounded-2xl p-6 mb-6">
+            <h2 className="text-2xl font-bold mb-4 text-rose-400">December 2026 update: Nano Banana 3 is here</h2>
+            <ul className="list-disc pl-6 text-gray-300 space-y-3">
+              <li><strong>8 December 2026:</strong> Google launched <strong>Nano Banana 3</strong>, which it calls its most precise image model yet. It is rolling out globally in the Gemini app, Google Search, Google Flow and Antigravity, and it is available to all Gemini users aged 18 and over — free accounts included.</li>
+              <li><strong>Object-level editing:</strong> you can pick one object in an image and change it while the rest stays the same. For this trend that means you can swap the saree colour, the border or the backdrop without regenerating your face.</li>
+              <li><strong>Layers:</strong> it can split a flat image into separate layers (background, objects, text), and it supports transparent backgrounds — handy if you want your saree portrait on a different poster or card.</li>
+              <li><strong>Limits:</strong> free users can generate up to four images at a time; Google AI Pro and Ultra subscribers up to ten. Google has not published a daily cap for free accounts.</li>
+              <li><strong>Gemini 4 model picker:</strong> since November 2026 the Gemini app picker shows Auto, Hydrogen, Neon and Carbon, so older guides that say &quot;set the model to Flash&quot; no longer match the screen. You do not need to pick anything special — just upload your photo and paste a prompt. See our{" "}
+                <Link href="/blog/gemini-4-models-neon-carbon-hydrogen-2026" className="text-rose-400 underline hover:text-rose-300">Gemini 4 models guide</Link>{" "}
+                for what each name means.</li>
             </ul>
           </div>
 
@@ -458,7 +477,10 @@ export default function NanoBananaSareeTrendPrompts2026() {
           <div className="bg-gradient-to-r from-amber-600/20 to-rose-600/20 border-l-4 border-amber-500 p-6 mb-10 rounded-r-2xl">
             <h3 className="text-xl font-bold mb-2">Which Nano Banana model am I actually using?</h3>
             <p className="text-gray-200 mb-3">
-              According to Gemini Help, the model picker decides the image model:
+              Since 8 December 2026, Nano Banana 3 is rolling out to all Gemini users aged 18+, so
+              that is the model most adults will now get. Before that, Gemini Help described the
+              image model by the old Flash / Flash-Lite / Pro picker, which the Gemini 4 picker
+              (Auto, Hydrogen, Neon, Carbon) has since replaced:
             </p>
             <ul className="list-disc pl-6 text-gray-200 space-y-2 mb-3">
               <li><strong>Flash-Lite</strong> uses Nano Banana 2 Lite (optimised for speed).</li>

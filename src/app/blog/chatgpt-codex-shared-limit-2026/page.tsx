@@ -6,14 +6,17 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/chatgpt-codex-shared-limit-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/chatgpt-codex-shared-limit-2026.svg";
 const PUBLISHED = "2026-12-04T00:00:00.000Z";
-const VERIFIED = "4 December 2026";
+// Separate from PUBLISHED on purpose: 23 December par "December se hoga" ko
+// "December me rollout ho raha hai" me badla gaya. Publish date kabhi mat badaliye.
+const MODIFIED = "2026-12-23T00:00:00.000Z";
+const VERIFIED = "23 December 2026";
 
-const TITLE = "ChatGPT Aur Codex Ka Limit Ek Ho Raha — December Se, Plus Pro Business";
+const TITLE = "ChatGPT Codex Shared Limit Shuru — Ek Allowance, Instant Chat Count Nahi";
 const DESCRIPTION =
-    "December se Plus, Pro aur Business ka usage ChatGPT aur Codex me ek hi allowance se katega. Tokens me ginti hogi, message me nahi. Kya count hoga, kya nahi, aur usage kahan check karein.";
+    "Plus, Pro aur Business me ChatGPT aur Codex ka shared limit December 2026 me rollout ho raha hai. Tokens me ginti, Instant chat count nahi. Usage kahan dekhein.";
 
 export const metadata: Metadata = {
-    title: "ChatGPT Aur Codex Ka Limit Ek Ho Raha: December Se",
+    title: "ChatGPT Codex Shared Limit Shuru: Instant Chat Count Nahi",
     description: DESCRIPTION,
     // Keyword tiers. Meta keywords apne aap rank nahi karte — ye isliye hai ki page ka
     // ek PRIMARY term saaf rahe, aur title, H1 aur intro usi ke around likhe jaayein.
@@ -28,6 +31,7 @@ export const metadata: Metadata = {
         // LONG-TAIL — FAQ aur specific sections
         "chatgpt limit khatam ho gayi kya kare", "instant chat limit count hota hai kya",
         "chatgpt per card device limit", "chatgpt pro five hour window",
+        "chatgpt codex shared limit kab se", "codex limit chatgpt me count hota hai kya",
     ],
     alternates: { canonical: CANONICAL },
     openGraph: {
@@ -36,43 +40,50 @@ export const metadata: Metadata = {
         url: CANONICAL,
         type: "article",
         publishedTime: PUBLISHED,
-        modifiedTime: PUBLISHED,
+        modifiedTime: MODIFIED,
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "ChatGPT aur Codex ka shared usage limit December 2026" }],
     },
     twitter: {
         card: "summary_large_image",
-        title: "ChatGPT Aur Codex Ka Limit Ek Ho Raha",
-        description: "December se ek hi allowance dono me. Tokens me ginti, message me nahi.",
+        title: "ChatGPT Codex Shared Limit Shuru",
+        description: "December 2026 me rollout: ek hi allowance dono me, tokens me ginti. Instant chats count nahi hote.",
         images: [IMAGE],
     },
 };
 
 /**
  * Sources: OpenAI ka help article (public coverage ke mutabik 31 October 2026 ko update
- * hua) aur uski December 2026 coverage, 4 December 2026 ko check ki gayi.
- * Jaan-boojh kar nahi likha: exact start date (OpenAI ne di hi nahi), aur Pro ka
- * five-hour window — uspar reporting aapas me match nahi karti.
+ * hua) aur uski December 2026 coverage, 23 December 2026 ko dobara check ki gayi.
+ * Jaan-boojh kar nahi likha: har plan ki exact rollout date (official source me nahi —
+ * ek blog ki "14 Dec, Pro pehle" wali baat unconfirmed hai), allowance ka size (OpenAI ne
+ * publish nahi kiya; third-party estimates official nahi), aur Pro ka five-hour window —
+ * uspar reporting aapas me match nahi karti.
  */
 const FACTS = [
     {
-        q: "Badal kya raha hai",
-        a: "Plus, Pro aur Business subscribers ka usage ab ek hi allowance se katega — ChatGPT ho ya Codex. Pehle dono ka hisaab alag tha.",
+        q: "Kya badla hai",
+        a: "Plus, Pro aur Business subscribers ke liye ChatGPT (Work) aur Codex ka usage ek hi allowance se katta hai. Ye badlaav December 2026 me rollout ho raha hai, isliye ho sakta hai aapke account par abhi na dikhe. Pehle dono ka hisaab alag tha.",
         tone: "amber" as const,
     },
     {
-        q: "Ginti kis cheez ki hogi",
-        a: "Tokens ki, message count ki nahi. Matlab chhote sawaal se kam katega, lambe code aur bade context se zyada. Message gin kar andaza lagana ab kaam nahi karega.",
+        q: "Ginti kis cheez ki hoti hai",
+        a: "Tokens ki, message count ki nahi. Matlab chhote sawaal se kam katta hai, lambe code, advanced models aur agent tasks se zyada. Message gin kar andaza lagana ab kaam nahi karta.",
         tone: "amber" as const,
     },
     {
-        q: "Kya count nahi hoga",
-        a: "Instant chats shared limit me nahi gine jaayenge. Chhote, jaldi wale kaam ke liye ye raasta khula rahega.",
+        q: "Kya count nahi hota",
+        a: "Regular Instant chats shared limit me nahi gine jaate. Chhote, jaldi wale kaam ke liye ye raasta khula hai.",
         tone: "green" as const,
     },
     {
-        q: "Usage kahan dikhega",
-        a: "Settings me Usage section me. Wahan dono ka milaa hua bacha hua usage aur reset ka time dikhega.",
+        q: "Usage kahan dikhta hai",
+        a: "Settings me Usage section me. Wahan dono ka milaa hua bacha hua usage aur reset ka time dikhta hai.",
         tone: "green" as const,
+    },
+    {
+        q: "Allowance kitna hai",
+        a: "OpenAI ne har plan ka allowance size publish nahi kiya hai. Internet par kuch third-party andaze ghoom rahe hain, par wo official nahi hain — isliye is page par koi number nahi diya gaya. Apna asli number Settings → Usage me hi dikhega.",
+        tone: "red" as const,
     },
     {
         q: "Ek alag badlaav bhi aaya hai",
@@ -117,27 +128,31 @@ const TODO = [
 
 const FAQ = [
     {
-        q: "ChatGPT aur Codex ka limit ek kab se hoga?",
-        a: "December 2026 se. OpenAI ne exact tareekh public nahi ki — sirf mahina bataya hai. Isliye is page par koi date nahi likhi gayi. Pakka pata karne ka ek hi tareeka hai: Settings me Usage kholiye, wahan aapka asli number dikhta hai.",
+        q: "ChatGPT aur Codex ka shared limit kab se laga?",
+        a: "Ye December 2026 ka badlaav hai aur abhi rollout ho raha hai. Har plan ki exact tareekh kisi official source ne confirm nahi ki — kuch blogs ne dates likhi hain, par wo OpenAI ki taraf se nahi hain. Isliye ye maan kar mat chaliye ki har account par ek saath lag gaya. Apne account ka haal dekhne ke liye Settings me Usage kholiye.",
     },
     {
         q: "Iska matlab meri limit aadhi ho gayi?",
-        a: "Zaroori nahi. Allowance ek ho gaya hai, iska matlab ye nahi ki kam ho gaya. Farak unhe padega jo dono cheezein bhaari use karte hain — ChatGPT me bhi kaam aur Codex me bhi coding. Agar aap sirf ek use karte hain, to aapke liye kuch khaas nahi badla.",
+        a: "Zaroori nahi. Allowance ek hua hai, iska matlab ye nahi ki kam ho gaya. Farak unhe padta hai jo dono cheezein bhaari use karte hain — ChatGPT me bhi kaam aur Codex me bhi coding. Agar aap sirf ek use karte hain, to aapke liye kuch khaas nahi badla.",
     },
     {
-        q: "Ginti message me hogi ya tokens me?",
-        a: "Tokens me. Ye farak samajhna zaroori hai — 10 chhote sawaal se kam katega aur 1 bade code file ke sawaal se zyada. Pehle jo log message gin kar apna usage andaza lagate the, unka tareeka ab kaam nahi karega.",
+        q: "Har plan me allowance kitna hai?",
+        a: "OpenAI ne ye number publish nahi kiya. Third-party andaze maujood hain, par official nahi — isliye yahan koi number nahi likha gaya. Aapka asli bacha hua usage Settings → Usage me dikhta hai.",
     },
     {
-        q: "Instant chat bhi count hogi?",
-        a: "Nahi. Instant chats shared limit me nahi gine jaate. Chhote kaam ke liye ye raasta khula hai, aur ye asli bachat ka tareeka hai.",
-        },
+        q: "Ginti message me hoti hai ya tokens me?",
+        a: "Tokens me. Ye farak samajhna zaroori hai — 10 chhote sawaal se kam katta hai aur 1 bade code file ke sawaal se zyada. Advanced models aur agent tasks bhi zyada usage lete hain. Pehle jo log message gin kar apna usage andaza lagate the, unka tareeka ab kaam nahi karta.",
+    },
+    {
+        q: "Instant chat bhi count hoti hai?",
+        a: "Nahi. Regular Instant chats shared limit me nahi gine jaate. Chhote kaam ke liye ye raasta khula hai, aur ye asli bachat ka tareeka hai.",
+    },
     {
         q: "Apna bacha hua usage kahan dekhoon?",
         a: "Settings me Usage section kholiye. Wahan ChatGPT aur Codex ka milaa hua bacha hua usage aur reset ka time dono dikhega.",
     },
     {
-        q: "Konse plans par ye lag raha hai?",
+        q: "Konse plans par ye lagta hai?",
         a: "Shared allowance Plus, Pro aur Business par. Jo alag badlaav hai — ek card aur ek device par paid accounts ka cap — wo Go, Plus, Pro 100, Pro 200 aur Pro 500 par lagta hai.",
     },
     {
@@ -158,7 +173,7 @@ const jsonLd = [
         description: DESCRIPTION,
         image: IMAGE,
         datePublished: PUBLISHED,
-        dateModified: PUBLISHED,
+        dateModified: MODIFIED,
         author: { "@id": "https://mohitkoli.in/#person" },
         publisher: { "@id": "https://mohitkoli.in/#person" },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
@@ -193,18 +208,19 @@ export default function ChatGPTCodexSharedLimit() {
 
                     <header className="mb-10">
                         <p className="text-sm font-semibold uppercase tracking-wider text-primary-400 mb-3">
-                            AI Tools · {VERIFIED} ko verified
+                            AI Tools · {VERIFIED} ko updated
                         </p>
                         <h1 className="text-4xl sm:text-5xl font-bold text-white leading-tight mb-4">
-                            ChatGPT Aur Codex Ka Limit Ek Ho Raha Hai — December Se
+                            ChatGPT Aur Codex Ka Shared Limit Shuru — Ab Ek Hi Allowance
                         </h1>
                         <p className="text-lg text-gray-300 leading-8">
-                            Ab tak ChatGPT ka usage aur Codex ka usage alag-alag gine jaate the. December se nahi.
-                            <strong className="text-white"> Plus, Pro aur Business</strong> wale ek hi allowance se
-                            kharch karenge, dono jagah. Aur ginti <strong className="text-white">tokens</strong> me
-                            hogi, message count me nahi — matlab purana andaza lagane ka tareeka kaam nahi karega.
-                            Bahut logon ko ye tab pata chalega jab beech kaam me limit khatam ho jaayegi. Neeche saaf
-                            hai ki kya count hoga, kya nahi, aur apna asli number kahan dikhta hai.
+                            Ab tak ChatGPT ka usage aur Codex ka usage alag-alag gine jaate the. December 2026 me ye
+                            badal raha hai: <strong className="text-white">Plus, Pro aur Business</strong> ke liye ek hi
+                            allowance dono jagah kharch hota hai, aur ye badlaav abhi rollout ho raha hai — har account
+                            par ek saath nahi. Ginti <strong className="text-white">tokens</strong> me hoti hai, message
+                            count me nahi — matlab purana andaza lagane ka tareeka kaam nahi karta. Bahut logon ko ye tab
+                            pata chalta hai jab beech kaam me limit khatam ho jaati hai. Neeche saaf hai ki kya count
+                            hota hai, kya nahi, aur apna asli number kahan dikhta hai.
                         </p>
                     </header>
 
@@ -218,7 +234,7 @@ export default function ChatGPTCodexSharedLimit() {
                     </section>
 
                     <section className="mb-12">
-                        <h2 className="text-3xl font-bold text-white mb-6">Poora badlaav, chhe point me</h2>
+                        <h2 className="text-3xl font-bold text-white mb-6">Poora badlaav, saat point me</h2>
                         <div className="space-y-4">
                             {FACTS.map((f) => (
                                 <div key={f.q} className={`rounded-2xl border p-5 ${TONE[f.tone]}`}>
@@ -246,8 +262,8 @@ export default function ChatGPTCodexSharedLimit() {
                     <section className="mb-12 rounded-2xl border border-amber-400/30 bg-amber-400/5 p-6">
                         <h2 className="text-2xl font-bold text-white mb-3">Ye panic wali baat nahi hai</h2>
                         <p className="text-gray-300 leading-8">
-                            Allowance ek ho gaya, iska matlab ye nahi ki wo aadha ho gaya. Farak sirf un logon ko
-                            padega jo dono cheezein bhaari use karte hain — din me ChatGPT par kaam aur Codex par
+                            Allowance ek hua, iska matlab ye nahi ki wo aadha ho gaya. Farak sirf un logon ko
+                            padta hai jo dono cheezein bhaari use karte hain — din me ChatGPT par kaam aur Codex par
                             coding, dono. Agar aap sirf ek use karte hain, to aapke liye asal me kuch nahi badla, bas
                             hisaab ka tareeka badla. Pehle number dekhiye, phir pareshaan hoiye — usi kram me.
                         </p>
@@ -257,9 +273,10 @@ export default function ChatGPTCodexSharedLimit() {
                         <h2 className="text-2xl font-bold text-white mb-3">Ye jaankari kahan se hai</h2>
                         <p className="text-gray-300 leading-8">
                             Ye badlaav OpenAI ke apne help article me likha hai, jo public coverage ke mutabik
-                            31 October 2026 ko update hua tha. Yahan ki details uski coverage se 4 December 2026 ko
-                            check ki gayi hain. Do cheezein jaan-boojh kar nahi likhi gayi: exact start date, kyunki
-                            OpenAI ne sirf mahina bataya hai, aur Pro ka five-hour window, jis par reports aapas me
+                            31 October 2026 ko update hua tha. Yahan ki details uski coverage se 23 December 2026 ko
+                            dobara check ki gayi hain. Teen cheezein jaan-boojh kar nahi likhi gayi: har plan ki exact
+                            rollout date, kyunki kisi official source ne confirm nahi ki; har plan ka allowance size,
+                            kyunki OpenAI ne publish nahi kiya; aur Pro ka five-hour window, jis par reports aapas me
                             match nahi karti. Jo saaf nahi hai use saaf bata diya hai — andaza likhna aapke kaam ka
                             nahi hai.
                         </p>

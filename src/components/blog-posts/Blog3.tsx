@@ -28,6 +28,10 @@ export default function Blog3() {
                         <li>React Foundation (24 February 2026): React, React Native and JSX moved from Meta to a Linux Foundation-hosted foundation.</li>
                         <li>TypeScript 7.0 (8 July 2026): a Go port, not a rewrite, with 8x–12x faster full builds.</li>
                         <li>Bun 1.4 (20 August 2026): rewritten from Zig to Rust.</li>
+                        <li>SvelteKit 3 (October 2026): stable, requires Vite 8 and Svelte 5.</li>
+                        <li>Next.js 16.4 (October 2026): ships React 19.3 and makes Cache Components the recommended model.</li>
+                        <li>Node.js 26 (October 2026): promoted to LTS, the last line on the old two-releases-a-year schedule.</li>
+                        <li>Solid 2.0 (November 2026): stable after five years, with async built into its reactive core.</li>
                     </ul>
                 </div>
             </section>
@@ -46,8 +50,9 @@ export default function Blog3() {
                 <p className="text-gray-300 mb-4 leading-relaxed">
                     As the leading React meta-framework, Next.js has become the default for production-grade
                     React applications. Next.js 16 made Turbopack the default bundler and replaced
-                    middleware.ts with proxy.ts; the latest release, Next.js 16.3 (3 August 2026), adds opt-in
-                    Instant Navigations.
+                    middleware.ts with proxy.ts. Next.js 16.3 (3 August 2026) added opt-in Instant Navigations, and
+                    Next.js 16.4 (October 2026) bundles React 19.3 and recommends Cache Components for every app;
+                    the Next.js team says Cache Components will become the default in Next.js 17.
                 </p>
 
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">3. Svelte & SvelteKit</h3>
@@ -55,7 +60,8 @@ export default function Blog3() {
                     Svelte&apos;s popularity has skyrocketed due to its unique approach. As a compiler, it shifts
                     work from the browser to the build step, resulting in highly optimized vanilla JavaScript
                     with incredible performance and smaller bundle sizes. SvelteKit, its companion framework,
-                    makes building full-fledged apps a joy. Current: svelte 5.57.0, with SvelteKit 3 in preview.
+                    makes building full-fledged apps a joy. SvelteKit 3 went stable in October 2026; it requires
+                    Svelte 5 and Vite 8, and npx sv migrate sveltekit-3 automates most of the upgrade.
                 </p>
 
                 <div className="bg-blue-900/20 border-l-4 border-blue-500/30 p-6 mb-6">
@@ -71,16 +77,17 @@ export default function Blog3() {
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">4. Vue.js & Nuxt</h3>
                 <p className="text-gray-300 mb-4 leading-relaxed">
                     Vue remains a strong favorite, especially for its gentle learning curve and flexibility. The
-                    latest stable Vue is 3.5.42, while Vue 3.6, whose opt-in Vapor Mode compiles components without
-                    a virtual DOM, is at release candidate 3.6.0-rc.8. Nuxt 4.5 (18 July 2026) runs on Vite 8, and
+                    stable line is still Vue 3.5; Vue 3.6, whose opt-in Vapor Mode compiles components without a
+                    virtual DOM, was still a release candidate in autumn 2026, so check the vuejs/core releases page
+                    before adopting it. Nuxt 4.5 (18 July 2026) runs on Vite 8, and
                     Nuxt 3 reached end-of-life on 31 July 2026.
                 </p>
 
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">5. Node.js</h3>
                 <p className="text-gray-300 mb-4 leading-relaxed">
                     While a runtime environment and not a frontend framework, Node.js is the backbone of the
-                    entire modern JavaScript ecosystem. Node.js 26 enters LTS in October 2026, and Node.js 20 is
-                    end-of-life. It powers backend services, build tools, and server-side
+                    entire modern JavaScript ecosystem. Node.js 26 became the LTS line in October 2026, and Node.js 20 is
+                    end-of-life. From Node.js 27 the project moves to one major release per year. It powers backend services, build tools, and server-side
                     rendering for virtually all meta-frameworks. Proficiency in Node.js is a non-negotiable
                     skill for any serious web developer.
                 </p>
@@ -88,30 +95,34 @@ export default function Blog3() {
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">6. Angular</h3>
                 <p className="text-gray-300 mb-4 leading-relaxed">
                     Angular remains a dominant force in the enterprise sector. Angular v22, released on 3 June 2026,
-                    made Signal Forms, Asynchronous Signals and Angular Aria stable; the current npm release is
-                    @angular/core 22.1.6. Its tight integration with TypeScript ensures robust, type-safe code.
+                    made Signal Forms, Asynchronous Signals and Angular Aria stable, and it is still the current major.
+                    Angular is reported to be moving to one major release a year, so v23 is not expected before
+                    mid-2027. Its tight integration with TypeScript ensures robust, type-safe code.
                 </p>
 
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">7. Qwik</h3>
                 <p className="text-gray-300 mb-4 leading-relaxed">
                     Qwik is a framework focused on startup performance through a concept called
                     &quot;resumability,&quot; sending minimal JavaScript to the browser and only loading more code as
-                    the user interacts. Its stable release is still 1.20.0, the Qwik 2.0 rewrite remains in beta
-                    (2.0.0-beta.43), and its satisfaction rank keeps falling in State of JS 2025.
+                    the user interacts. Its stable line is still Qwik 1.x; the Qwik 2.0 rewrite reached release candidate on 1 October
+                    2026 (with experimental out-of-order streaming), and its satisfaction rank kept falling in
+                    State of JS 2025.
                 </p>
 
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">8. SolidJS</h3>
                 <p className="text-gray-300 mb-4 leading-relaxed">
                     For developers who love React&apos;s syntax but crave top-tier performance, SolidJS is the
                     answer. It uses fine-grained reactivity to update the DOM directly, eliminating the need for
-                    a virtual DOM. Solid 2.0 is at 2.0.0-rc.8, and in State of JS 2025
+                    a virtual DOM. Solid 2.0 went stable in November 2026, moving async work
+                    into the reactive core (createResource and batch are gone, so upgrades need code changes), and in
+                    State of JS 2025
                     Solid had the highest satisfaction for the fifth year running.
                 </p>
 
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">9. Three.js</h3>
                 <p className="text-gray-300 mb-4 leading-relaxed">
                     As the demand for immersive web experiences grows, Three.js has become the de-facto standard
-                    for creating 3D graphics in the browser. The current release is r186, whose WebGPURenderer uses
+                    for creating 3D graphics in the browser. Its WebGPURenderer uses
                     WebGPU when supported and falls back to WebGL 2, powering everything from product configurators
                     and portfolio sites to data visualisations and browser games.
                 </p>
@@ -120,7 +131,7 @@ export default function Blog3() {
                 <p className="text-gray-300 mb-6 leading-relaxed">
                     When it comes to data visualization, D3.js (Data-Driven Documents) is in a class of its own.
                     It provides unparalleled power and flexibility to bind data to the DOM and create stunning,
-                    interactive charts and graphs for data-heavy applications. The current release is D3 7.9.0.
+                    interactive charts and graphs for data-heavy applications. D3 v7 is the current major version.
                 </p>
 
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">Honourable Mentions: Vite, Astro and TypeScript 7</h3>
@@ -172,8 +183,8 @@ export default function Blog3() {
                     </div>
                     <div>
                         <h3 className="font-semibold text-lg">Which Node.js version should I use in late 2026?</h3>
-                        <p className="text-gray-400 mt-1">Run Node.js 24 (LTS) today and standardise new projects on
-                            Node.js 26 once it becomes LTS in October 2026 (it enables the Temporal API by default).
+                        <p className="text-gray-400 mt-1">Start new projects on Node.js 26, which became LTS in October
+                            2026 (it enables the Temporal API by default); Node.js 24 is also still an LTS line.
                             Node.js 20 reached end-of-life in April 2026, so upgrade any remaining apps. From Node.js
                             27, every release will become LTS, with one major release per year.</p>
                     </div>

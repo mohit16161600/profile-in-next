@@ -18,10 +18,12 @@ const IMAGE = "https://mohitkoli.in/assets/blog/best-vps-hosting-india-2026.png"
 // Real publish date. It must not track VPS_VERIFIED_ISO — re-checking VPS prices is not
 // republishing, and bumping it told Google this was a 30 November post.
 const PUBLISHED = "2026-09-17T00:00:00.000Z";
-const VERIFIED = "18 December 2026";
-const TITLE = "Hostinger VPS Review in Hindi 2026: KVM 1 ya KVM 2?";
+const VERIFIED = "23 December 2026";
+// Built from VPS_PLANS so a price re-check can't leave a stale number in the title.
+// "Tak" because the discount differs per plan; this is the highest one.
+const TITLE = `Hostinger VPS Ki Poori Kundali: ${inr(VPS_PLANS[0].sale)} Se Shuru, ${Math.max(...VPS_PLANS.map((p) => p.off))}% Tak Off`;
 const DESCRIPTION =
-    "KVM 1 aur KVM 2 ka 24 mahine ka bill, renewal aur RAM compare karein. Kab VPS lena chahiye aur kab managed hosting se kaam chal jayega?";
+    "Hostinger VPS ka review: VPS kya hai, KVM 1-8 ka 24 mahine ka bill, renewal ka jhatka aur kaunsa plan lein. Free trial, Windows aur GST ka sach bhi.";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -29,16 +31,17 @@ export const metadata: Metadata = {
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
     // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
-        // PRIMARY
-        "hostinger vps price india",
+        // PRIMARY — the English KVM page owns "hostinger vps price india"; this page owns review + "kya hai"
+        // (Google India autocomplete, 23 Dec 2026).
+        "hostinger vps review",
 
         // SECONDARY — H2s and body
-        "hostinger vps kya hai", "vps hosting kya hai", "hostinger vps kaise kharide",
-        "hostinger vps price india", "hostinger vps discount code",
+        "hostinger vps kya hai", "vps hosting kya hai", "vps server kya hai", "hostinger vps kaise kharide",
+        "hostinger vps price in hindi", "hostinger vps discount code",
 
         // LONG-TAIL — FAQ and specific sections
-        "hostinger vps price in hindi", "hostinger kvm 2 review hindi", "kaunsa hostinger vps plan le",
-        "hostinger vps renewal price hindi", "shared hosting aur vps mein fark",
+        "vps ka full form", "hostinger vps free trial", "hostinger vps windows", "kaunsa hostinger vps plan le",
+        "hostinger vps renewal price hindi", "hostinger vps vs shared hosting", "hostinger kvm 1 vs kvm 2",
 
         // SUPPORTING / semantic
         "hostinger vps review in hindi",
@@ -50,7 +53,7 @@ export const metadata: Metadata = {
         url: CANONICAL,
         type: "article",
         publishedTime: "2026-09-17T00:00:00.000Z",
-        modifiedTime: "2026-12-18T00:00:00.000Z",
+        modifiedTime: "2026-12-23T00:00:00.000Z",
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Hostinger VPS ki poori kundali — KVM 1, 2, 4, 8 price aur renewal" }],
     },
     twitter: {
@@ -162,6 +165,22 @@ const FAQ = [
         a: "Is page ke kisi bhi button se Hostinger kholein, discount apne aap lag jaata hai. Agar order summary mein nahi dikhe, to order summary ke neeche coupon field mein MOHITKOLI daalein. Ek order par ek hi code lagta hai, aur renewal par koi code nahi lagta — pay karne se pehle discounted total confirm karein.",
     },
     {
+        q: "VPS ka full form kya hai?",
+        a: "VPS ka full form Virtual Private Server hai. Ek bada physical server virtualization se kai hisson mein baanta jaata hai, aur har hissa apne alag CPU, RAM aur disk ke saath ek private server ki tarah chalta hai — root access aapke paas hota hai.",
+    },
+    {
+        q: "Kya Hostinger VPS ka free trial hai?",
+        a: "Nahi, 23 December 2026 ko Hostinger ke VPS page par free trial ka zikr nahi hai. Uski jagah 30-day money-back guarantee hai — pasand na aaye to 30 din mein paisa wapas maang sakte hain.",
+    },
+    {
+        q: "Hostinger KVM 1 vs KVM 2 — kaunsa lein?",
+        a: "KVM 1 (1 vCPU, 4 GB RAM) testing aur chhote personal projects ke liye hai. KVM 2 (2 vCPU, 8 GB RAM) mein doguna resource sirf ₹200/mo zyada mein milta hai, isliye production website ya app ke liye KVM 2 behtar deal hai. Renewal ka farq bhi ₹200 hi hai (₹999 vs ₹1,199).",
+    },
+    {
+        q: "Kya Hostinger ka ₹499 wala VPS bhi hai?",
+        a: "Haan — Hostinger apne VM plans (VM 1 ₹499/mo, 1 vCPU, 4 GB RAM, 40 GB NVMe) OpenClaw, Hermes Agent aur n8n jaise AI apps ke liye bechta hai. Ye KVM 1 se ₹100 sasta hai par disk 10 GB kam hai. Website ya general server ke liye KVM, sirf AI agent ya n8n ke liye VM.",
+    },
+    {
         q: "Kya GST alag se lagta hai?",
         a: "Haan — Indian billing par checkout ke time 18% GST judta hai, isliye invoice listed price se zyada aata hai. GSTIN hai to checkout ke dauran daal sakte hain. Dollar mein price batane wale providers se compare karte waqt ye zaroor jodein.",
     },
@@ -191,7 +210,7 @@ const jsonLd = {
             description: DESCRIPTION,
             image: IMAGE,
             datePublished: PUBLISHED,
-            dateModified: "2026-12-18T00:00:00.000Z",
+            dateModified: "2026-12-23T00:00:00.000Z",
             inLanguage: "hi-Latn",
             author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
             publisher: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
@@ -846,7 +865,7 @@ export default function HostingerVpsReviewHindi() {
                         </ul>
                     </section>
 
-                    <ShareButtons title="Hostinger VPS Ki Poori Kundali 2026" url={CANONICAL} />
+                    <ShareButtons title={TITLE} url={CANONICAL} />
                     <RelatedPosts slug="hostinger-vps-review-hindi-2026" />
                 </article>
             </main>

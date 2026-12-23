@@ -11,7 +11,7 @@ const VERIFIED = "4 October 2026";
 const VERIFIED_ISO = "2026-10-04T00:00:00.000Z";
 const REF_AGENCY = "https://www.hostinger.com/in/pro?REFERRALCODE=mohitkoli";
 
-const TITLE = "Agency Hosting ₹1,999/mo: 100 Client Sites, White-Label Panel";
+const TITLE = "Agency Hosting ₹1,999/mo: 100 Client Sites, White-Label";
 const DESCRIPTION =
     "Agency Startup ₹2,499/mo par — 100 websites, 6 CPU, 12 GB RAM, aur client ko Hostinger ka naam dikhta hi nahi. Renewal ₹3,499 ka sach bhi. Oct 2026 verified.";
 

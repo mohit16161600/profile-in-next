@@ -6,7 +6,7 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/will-ai-replace-your-job-2026";
 const IMAGE = "https://mohitkoli.in/assets/ai-replace-job.webp";
 const PUBLISHED = "2026-05-01T00:00:00.000Z";
-const MODIFIED = "2026-09-13T00:00:00.000Z";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
 
 export const metadata: Metadata = {
   title: "Will AI Replace Your Job? The Real Truth (2026)",
@@ -64,6 +64,10 @@ export default function AIJobTruth2026() {
     {
       question: "Is AI better than humans at creative writing?",
       answer: "In 2026, AI can write perfect grammar and follow structures, but it still lacks true lived experience, personal unique voice, and emotional nuance that makes a story truly human.",
+    },
+    {
+      question: "How many jobs has AI replaced in 2026?",
+      answer: "There is no count of jobs AI actually replaced, only of layoffs where employers named AI. Challenger, Gray & Christmas counted 142,393 announced US job cuts attributed to AI from January to November 2026, about 21% of all announced cuts, while economic conditions remained the top stated reason. Some companies cite AI to explain cost cuts that fund AI spending rather than work AI now does.",
     },
     {
       question: "Should I be scared of AI taking my job?",
@@ -156,7 +160,7 @@ export default function AIJobTruth2026() {
             <span>•</span>
             <span>May 1, 2026</span>
             <span>•</span>
-            <span>Updated Sept 13, 2026</span>
+            <span>Updated 23 December 2026</span>
             <span>•</span>
             <span>35 min read</span>
           </div>
@@ -208,6 +212,9 @@ export default function AIJobTruth2026() {
           <p className="text-gray-300 mb-6">
             In 2026, we’ve moved from "Chatbots" to "AI Agents." These agents don't just answer questions; they perform tasks. They can book your flights, write your reports, and even manage your emails. They work by spotting patterns. If a task is predictable, AI can do it faster and cheaper than any human.
           </p>
+          <p className="text-gray-300 mb-6">
+            By December 2026 these agents are mainstream consumer products, not lab demos: OpenAI&apos;s always-on Dots agents began reaching the $20 ChatGPT Plus plan on 2 December 2026, and Google began rolling out Tasks in Gemini free in India in November 2026. If the term is new to you, our <Link href="/blog/what-are-ai-agents-2026-guide" className="text-orange-400 underline decoration-orange-400/30 hover:decoration-orange-400 transition">beginner guide to AI agents</Link> explains how they work.
+          </p>
 
           <div className="bg-orange-500/10 border-l-4 border-orange-500 p-6 my-8 rounded-r-2xl">
             <h3 className="text-xl font-bold mb-2">💡 Quick Insight:</h3>
@@ -218,7 +225,7 @@ export default function AIJobTruth2026() {
 
           <h2 id="why-the-fear" className="text-3xl font-bold mt-12 mb-6">Why People Fear the Jobocalypse</h2>
           <p className="text-gray-300 mb-6">
-            The fear is real because the numbers are real. Through August 2026, US employers cited AI in 116,175 announced job cuts, about 22% of all cuts, making it the leading stated reason year to date; AI was the top monthly reason from March to July 2026 before falling to fourth in August with 3,462 cuts (Challenger, Gray &amp; Christmas, 2 September 2026). Earlier, in May 2023, IBM said it expected to pause or slow hiring for around 7,800 back-office roles it believed AI could handle over the following years. Plenty of companies have signalled something similar since. Why?
+            The fear is real because the numbers are real. Through November 2026, US employers cited AI in 142,393 announced job cuts, about 21% of all cuts and up 160% from the 54,694 attributed to AI in the same period of 2025. AI-linked cuts dipped in early autumn, then jumped back in November to 20,992, 28% of that month&apos;s 75,321 announced cuts. Market and economic conditions (155,638 cuts) remain the leading stated reason for the year (Challenger, Gray &amp; Christmas, November 2026 report). Earlier, in May 2023, IBM said it expected to pause or slow hiring for around 7,800 back-office roles it believed AI could handle over the following years. Plenty of companies have signalled something similar since. Why?
           </p>
           <ul className="list-disc pl-6 text-gray-300 space-y-3 mb-8">
             <li><strong>Speed:</strong> AI can do in 2 seconds what takes a human 2 hours.</li>
@@ -343,7 +350,7 @@ export default function AIJobTruth2026() {
             <div className="bg-white/5 p-6 rounded-2xl border border-white/10">
               <p className="font-bold text-white mb-2">India: TCS Shrinks, AI/ML Hiring Grows:</p>
               <p className="text-gray-400 mb-3">TCS ended FY26 (31 March 2026) with 584,519 employees, 23,460 fewer than a year earlier, after a restructuring that included voluntary exits mainly at mid-to-senior levels. In April 2026 its CHRO said the layoff cycle had concluded, that the drop cannot be fully attributed to the restructuring, and that TCS added 2,356 people in Q4, has made 25,000 campus offers and remains on track to hire about 40,000 freshers a year.</p>
-              <p className="text-gray-400">Meanwhile Naukri JobSpeak for June 2026 shows white-collar hiring up 6% year on year (index 3,027 vs 2,854) and AI/ML roles up 25% — one of the most consistently high-performing segments over two years — with Kolkata +12%, Hyderabad +11%, Chennai +10% and Bengaluru +7%. The takeaway: generic services headcount is being trimmed while AI-skilled roles keep growing. Same task-vs-job split, Indian IT edition.</p>
+              <p className="text-gray-400">Meanwhile Naukri JobSpeak keeps showing AI/ML as India&apos;s strongest hiring segment: June 2026 had white-collar hiring up 6% year on year with AI/ML roles up 25%, and the October 2026 report (released 5 November) put white-collar hiring up 14% with AI/ML roles up 32%, according to coverage of the release. Note that JobSpeak counts job postings on Naukri.com, so it shows direction rather than jobs actually filled. The takeaway: generic services headcount is being trimmed while AI-skilled roles keep growing. Same task-vs-job split, Indian IT edition.</p>
             </div>
           </div>
 
@@ -355,7 +362,7 @@ export default function AIJobTruth2026() {
                 <li>✅ 4-Day Work Weeks (due to high productivity)</li>
                 <li>✅ Elimination of "Drudge Work"</li>
                 <li>✅ Personalized Learning & Healthcare</li>
-                <li>✅ New Job Categories (AI Ethics, AI/ML Engineering; Naukri JobSpeak shows AI/ML roles +25% YoY in June 2026)</li>
+                <li>✅ New Job Categories (AI Ethics, AI/ML Engineering; Naukri JobSpeak shows AI/ML roles +32% YoY in October 2026)</li>
               </ul>
             </div>
             <div className="border border-red-500/20 bg-red-500/5 p-6 rounded-2xl">
@@ -440,7 +447,8 @@ export default function AIJobTruth2026() {
                 <p className="text-sm text-gray-400 uppercase tracking-widest font-semibold">Organisations Using AI in at Least One Function (McKinsey)</p>
               </div>
             </div>
-            <p className="mt-8 text-xs text-gray-500 italic">*Sources: World Economic Forum, Future of Jobs Report 2025 (January 2025), projections to 2030; McKinsey, The State of AI in 2025 (November 2025).</p>
+            <p className="mt-6 text-sm text-gray-400">McKinsey&apos;s follow-up, The State of AI in 2026: On the Road to ROI (August 2026, 1,719 respondents), adds an agent signal: 40% of respondents from large organisations (over $1 billion in revenue) say they are scaling AI agents, up from 27% a year earlier, while only 37% report that AI has contributed positively to EBIT, essentially unchanged from 2025.</p>
+            <p className="mt-8 text-xs text-gray-500 italic">*Sources: World Economic Forum, Future of Jobs Report 2025 (January 2025), projections to 2030; McKinsey, The State of AI in 2025 (November 2025) and The State of AI in 2026 (August 2026).</p>
           </div>
 
           <h2 id="faq" className="text-3xl font-bold mt-12 mb-10 border-t border-white/10 pt-10">Frequently Asked Questions</h2>

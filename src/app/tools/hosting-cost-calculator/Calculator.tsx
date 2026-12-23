@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-// Every figure below was price-checked on hostinger.com/in/pricing in September 2026.
+// Every figure below was price-checked on hostinger.com/in/web-hosting on 23 December 2026.
 // `intro` = sale price on the 48-month term. `code` = that price with the extra 20% off.
 // `renewal` = the standard rate the plan reverts to once a term expires.
 // `cart` = plan-specific 48-month cart link; Single has none yet, so it falls back to
@@ -16,7 +16,7 @@ const PLANS = [
     { id: "single", name: "Single", intro: 69, code: 55.2, renewal: 289, specs: "1 website · 10 GB SSD", cart: REFERRAL_URL },
     { id: "premium", name: "Premium", intro: 149, code: 119.2, renewal: 449, specs: "3 websites · 20 GB SSD", cart: CART_PREMIUM_48 },
     { id: "unlimited", name: "Unlimited", intro: 249, code: 199.2, renewal: 649, specs: "Unlimited websites · 50 GB NVMe", cart: CART_UNLIMITED_48 },
-    { id: "cloud", name: "Cloud Startup", intro: 599, code: 479.2, renewal: 1599, specs: "Unlimited websites · 100 GB NVMe", cart: CART_CLOUD_STARTUP_48 },
+    { id: "cloud", name: "Cloud Pro", intro: 599, code: 479.2, renewal: 1599, specs: "Unlimited websites · 100 GB NVMe", cart: CART_CLOUD_STARTUP_48 },
 ] as const;
 
 const TERM_MONTHS = 48;

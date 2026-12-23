@@ -9,8 +9,7 @@ import {
     VPS_PLANS,
     VPS_REFERRAL_URL,
     VPS_REGIONS,
-    VPS_VERIFIED,
-    VPS_VERIFIED_ISO,
+    VM_PLANS,
     inr,
     withCode,
 } from "@/data/hostinger-vps";
@@ -20,44 +19,60 @@ const CANONICAL = "https://mohitkoli.in/blog/hostinger-kvm-vps-plans-india-2026"
 const HINGLISH = "/blog/hostinger-vps-review-hindi-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/best-vps-hosting-india-2026.png";
 const PUBLISHED = "2026-09-07T00:00:00.000Z";
-const VERIFIED = VPS_VERIFIED;
+// KVM prices re-read on hostinger.com/in/vps-hosting on 23 Dec 2026 (unchanged from 18 Dec).
+const VERIFIED = "23 December 2026";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
+const TITLE = "Hostinger VPS Pricing India 2026: KVM 1-8 From ₹599/mo";
+
+/** 24-month upfront totals exactly as the plan cards print them ("Today you pay…"). */
+const TERM_TOTAL: Record<string, number> = { "KVM 1": 14376, "KVM 2": 19176, "KVM 4": 26376, "KVM 8": 52776 };
+
+/** Our own dated checks of the India VPS page (git history of src/data/hostinger-vps.ts). */
+const PRICE_HISTORY = [
+    { date: "20 Sep 2026", kvm1: 599, kvm2: 799, kvm4: 1099, kvm8: 2199, note: "Regular sale" },
+    { date: "1 Dec 2026", kvm1: 599, kvm2: 779, kvm4: 1099, kvm8: 2199, note: "Black Friday — KVM 2 dipped ₹20" },
+    { date: "18 Dec 2026", kvm1: 599, kvm2: 799, kvm4: 1099, kvm8: 2199, note: "KVM 2 back to ₹799" },
+    { date: "23 Dec 2026", kvm1: 599, kvm2: 799, kvm4: 1099, kvm8: 2199, note: "Unchanged" },
+];
 
 export const metadata: Metadata = {
-    title: "Hostinger KVM VPS India 2026: KVM 1-8 Price and Renewal",
+    title: TITLE,
     description:
-        "KVM 4 more than doubles at renewal — ₹1,099 to ₹2,399. Every Hostinger VPS plan's specs, real renewal rate, and which one is worth buying.",
-    // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
-    // one explicit PRIMARY term, which the title, H1 and intro are then written around.
+        "KVM 4 more than doubles at renewal — ₹1,099 to ₹2,399. Every Hostinger VPS plan's price, 24-month bill, renewal rate, specs and price history.",
+    // Built from Google India autocomplete on 23 Dec 2026 — "hostinger vps pricing" is the head term,
+    // and the FAQ/H2s below carry the long-tail ("price increase", "monthly cost", "kvm 1 vs kvm 2").
+    // Meta keywords do not rank on their own.
     keywords: [
         // PRIMARY
-        "hostinger kvm vps",
+        "hostinger vps pricing",
 
         // SECONDARY — H2s and body
-        "hostinger vps price", "hostinger vps price india", "hostinger kvm 1", "hostinger kvm 2",
-        "hostinger kvm 4", "hostinger kvm 8", "hostinger vps plans", "hostinger vps hosting india",
+        "hostinger vps price", "hostinger vps price india", "hostinger vps pricing india", "hostinger kvm 1",
+        "hostinger kvm 2", "hostinger kvm 4", "hostinger kvm 8", "hostinger vps plans", "hostinger kvm vps",
 
         // LONG-TAIL — FAQ and specific sections
-        "which hostinger vps plan is best", "hostinger vps one year price",
+        "which hostinger vps plan is best", "hostinger vps pricing yearly", "hostinger vps monthly cost",
+        "hostinger vps price increase", "hostinger vps price history", "hostinger vps price list",
+        "hostinger kvm 1 vs kvm2", "hostinger kvm 2 specs", "hostinger vps free trial",
 
         // SUPPORTING / semantic
-        "hostinger vps renewal price", "hostinger kvm vps review", "hostinger vps specs",
-        "kvm vps india price", "hostinger vps review", "hostinger vps coupon code",
-        "hostinger vps security features",
+        "hostinger vps renewal price", "hostinger vps specs", "hostinger vps coupon code",
+        "hostinger vps vs cloud hosting", "hostinger vps security features",
     ],
     alternates: { canonical: CANONICAL },
     openGraph: {
-        title: "Hostinger KVM VPS India 2026: KVM 1-8 Price and Renewal",
+        title: TITLE,
         description:
             "Every Hostinger KVM VPS plan priced for India — KVM 1 to KVM 8, sale price, renewal rate, specs and which one is actually worth buying.",
         url: CANONICAL,
         type: "article",
         publishedTime: PUBLISHED,
-        modifiedTime: VPS_VERIFIED_ISO,
+        modifiedTime: MODIFIED,
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Hostinger KVM VPS plans and prices in India 2026" }],
     },
     twitter: {
         card: "summary_large_image",
-        title: "Hostinger KVM VPS India 2026: From ₹599/mo",
+        title: TITLE,
         description: "KVM 1, 2, 4 and 8 compared — sale price, renewal rate, specs, and the plan most people should actually buy.",
         images: [IMAGE],
     },
@@ -104,11 +119,35 @@ const PLANS = VPS_PLANS.map((p) => ({
 const FAQ = [
     {
         q: "How much does Hostinger VPS cost in India?",
-        a: "On the current sale, KVM 1 is ₹599/mo, KVM 2 is ₹799/mo, KVM 4 is ₹1,099/mo and KVM 8 is ₹2,199/mo. Those rates require paying the full term upfront and apply to your first purchase only — the plans renew at ₹999, ₹1,199, ₹2,399 and ₹4,399 per month respectively. Prices verified on Hostinger's India VPS page on 18 December 2026.",
+        a: "On the current sale, KVM 1 is ₹599/mo, KVM 2 is ₹799/mo, KVM 4 is ₹1,099/mo and KVM 8 is ₹2,199/mo. Those rates require paying the full term upfront and apply to your first purchase only — the plans renew at ₹999, ₹1,199, ₹2,399 and ₹4,399 per month respectively. Prices verified on Hostinger's India VPS page on 23 December 2026.",
     },
     {
         q: "How much is Hostinger VPS for one year?",
-        a: "At the sale rates, twelve months costs ₹7,188 on KVM 1, ₹9,588 on KVM 2, ₹13,188 on KVM 4 and ₹26,388 on KVM 8, before 18% GST. The same year at the renewal rates is ₹11,988, ₹14,388, ₹28,788 and ₹52,788. The cart shows the exact term and total before you pay.",
+        a: "The headline rates are for a 24-month term paid upfront, so a year's share at those rates is ₹7,188 on KVM 1, ₹9,588 on KVM 2, ₹13,188 on KVM 4 and ₹26,388 on KVM 8, before 18% GST. The same year at the renewal rates is ₹11,988, ₹14,388, ₹28,788 and ₹52,788. On 23 December 2026 Hostinger's India VPS page showed only the 24-month price; a shorter term usually carries a smaller discount, so check the cart for the exact 12-month total.",
+    },
+    {
+        q: "What is the Hostinger VPS monthly cost?",
+        a: "₹599 (KVM 1), ₹799 (KVM 2), ₹1,099 (KVM 4) and ₹2,199 (KVM 8) — but that is an average, not a bill. Hostinger's page says all plans are paid upfront and the monthly rate is the total divided by the months in the plan. On the 24-month term you actually pay ₹14,376, ₹19,176, ₹26,376 or ₹52,776 on day one, plus 18% GST.",
+    },
+    {
+        q: "Has the Hostinger VPS price increased?",
+        a: "Not the sale price, in our checks. KVM 1 has been ₹599, KVM 4 ₹1,099 and KVM 8 ₹2,199 on every check since 20 September 2026; KVM 2 dipped to ₹779 over Black Friday and returned to ₹799 by 18 December. The real increase is at renewal: +67% on KVM 1, +50% on KVM 2, +118% on KVM 4 and +100% on KVM 8.",
+    },
+    {
+        q: "Hostinger KVM 1 vs KVM 2 — which should I buy?",
+        a: "KVM 2 doubles everything — 2 vCPU instead of 1, 8 GB RAM instead of 4, 100 GB NVMe instead of 50 — for ₹200/mo more, and it renews only ₹200 higher too (₹1,199 vs ₹999). KVM 1 is fine for testing, a bot or a single light service; anything with a database and real traffic belongs on KVM 2.",
+    },
+    {
+        q: "Does Hostinger VPS have a free trial?",
+        a: "No free trial is mentioned on Hostinger's India VPS page (checked 23 December 2026). What it offers instead is a 30-day money-back guarantee, which works as a paid trial: deploy your real app, test it, and cancel inside 30 days if it does not fit.",
+    },
+    {
+        q: "Is there a cheaper Hostinger VPS than KVM 1?",
+        a: "Yes — Hostinger's VM 1 is ₹499/mo (1 vCPU, 4 GB RAM, 40 GB NVMe, renews at ₹799), sold for AI agents and n8n on its OpenClaw, Hermes Agent and self-hosted n8n pages. It is ₹100 cheaper than KVM 1 with 10 GB less disk. For websites and general-purpose servers, KVM is the line to buy.",
+    },
+    {
+        q: "Hostinger VPS vs cloud hosting — which is better?",
+        a: "Cloud Pro and KVM 1 both start at ₹599/mo, but they are different products. Cloud hosting is managed — Hostinger runs the server and you get hPanel, a free domain for the first year and mailboxes. A KVM VPS is unmanaged with root access, for custom stacks like Node.js, Docker or background workers. If you only host websites, cloud is less work; if you need root, buy the VPS.",
     },
     {
         q: "Which Hostinger KVM plan is best?",
@@ -132,7 +171,7 @@ const FAQ = [
     },
     {
         q: "Does Hostinger VPS have an uptime SLA?",
-        a: "Hostinger's VPS plan page does not state an uptime percentage or SLA as of 17 September 2026, so treat any 99.9% figure quoted elsewhere as unconfirmed for VPS. If contractual uptime matters for your business, read Hostinger's current terms of service before relying on one.",
+        a: "Hostinger's VPS plan page does not state an uptime percentage or SLA as of 23 December 2026, so treat any 99.9% figure quoted elsewhere as unconfirmed for VPS. If contractual uptime matters for your business, read Hostinger's current terms of service before relying on one.",
     },
     {
         q: "Does Hostinger VPS support Windows Server?",
@@ -188,6 +227,8 @@ const TOC = [
     ["plans", "Hostinger VPS price list"],
     ["features", "What every KVM plan includes"],
     ["renewal", "Renewal price — the year-two number"],
+    ["price-history", "Price history and the upfront bill"],
+    ["vm-plans", "Cheaper ₹499 VM plans"],
     ["which-plan", "Which KVM plan to buy"],
     ["kvm", "Why KVM matters"],
     ["vs-budget-vps", "Hostinger vs a typical budget VPS"],
@@ -203,12 +244,12 @@ const jsonLd = {
     "@graph": [
         {
             "@type": "BlogPosting",
-            headline: "Hostinger KVM VPS Plans in India (2026): KVM 1, 2, 4 and 8 Compared",
+            headline: TITLE,
             description:
                 "Every Hostinger KVM VPS plan priced for India with real renewal rates, full specs, security features, and which plan is actually worth buying.",
             image: IMAGE,
             datePublished: PUBLISHED,
-            dateModified: VPS_VERIFIED_ISO,
+            dateModified: MODIFIED,
             inLanguage: "en-IN",
             author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
             publisher: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
@@ -293,7 +334,7 @@ export default function HostingerKvmVpsPlans() {
                             <li>/</li>
                             <li><Link href="/blog" className="hover:text-primary-400">Blog</Link></li>
                             <li>/</li>
-                            <li className="text-gray-300">Hostinger KVM VPS Plans</li>
+                            <li className="text-gray-300">Hostinger VPS Pricing</li>
                         </ol>
                     </nav>
 
@@ -301,7 +342,7 @@ export default function HostingerKvmVpsPlans() {
                         VPS Pricing · Verified {VERIFIED}
                     </p>
                     <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-5">
-                        Hostinger KVM VPS Plans in India (2026): KVM 1, 2, 4 and 8 Compared
+                        Hostinger VPS Pricing in India (2026): KVM 1, 2, 4 and 8 From ₹599/mo
                     </h1>
                     <p className="text-lg text-gray-300 leading-8 mb-4">
                         Four plans, one hardware platform, and a price gap of nearly 4× between the cheapest and the
@@ -512,6 +553,93 @@ export default function HostingerKvmVpsPlans() {
                                 hosting cost calculator
                             </Link>.
                         </p>
+                    </section>
+
+                    {/* ---------- Upfront bill + price history ---------- */}
+                    <section id="price-history" className="mb-14 scroll-mt-28">
+                        <h2 className="text-3xl font-bold text-white mb-4">Hostinger VPS price history — and what you pay on day one</h2>
+                        <p className="text-gray-300 leading-8 mb-6">
+                            The “/mo” figure is an average. Hostinger&apos;s page says every plan is paid upfront, so the
+                            number that leaves your account is the full 24-month total — before 18% GST.
+                        </p>
+                        <div className="overflow-x-auto rounded-2xl border border-white/10 mb-8">
+                            <table className="w-full text-left text-sm">
+                                <thead className="bg-white/5 text-gray-200">
+                                    <tr>
+                                        <th className="p-4 font-semibold">Plan</th>
+                                        <th className="p-4">Monthly average</th>
+                                        <th className="p-4">You pay today (24 mo)</th>
+                                        <th className="p-4">With 18% GST</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="text-gray-300">
+                                    {PLANS.map((p, i) => (
+                                        <tr key={p.name} className={`border-t border-white/5 ${i % 2 === 0 ? "bg-white/[0.02]" : ""}`}>
+                                            <td className="p-4 font-medium text-white">{p.name}</td>
+                                            <td className="p-4">{inr(p.sale)}/mo</td>
+                                            <td className="p-4 text-white">{inr(TERM_TOTAL[p.name])}</td>
+                                            <td className="p-4">~{inr(Math.round(TERM_TOTAL[p.name] * 1.18))}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                        <h3 className="text-xl font-bold text-white mb-3">Has the price gone up? Our dated checks</h3>
+                        <div className="overflow-x-auto rounded-2xl border border-white/10">
+                            <table className="w-full text-left text-sm">
+                                <thead className="bg-white/5 text-gray-200">
+                                    <tr>
+                                        <th className="p-4 font-semibold">Checked</th>
+                                        <th className="p-4">KVM 1</th>
+                                        <th className="p-4">KVM 2</th>
+                                        <th className="p-4">KVM 4</th>
+                                        <th className="p-4">KVM 8</th>
+                                        <th className="p-4">Note</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="text-gray-300">
+                                    {PRICE_HISTORY.map((r, i) => (
+                                        <tr key={r.date} className={`border-t border-white/5 ${i % 2 === 0 ? "bg-white/[0.02]" : ""}`}>
+                                            <td className="p-4 font-medium text-white">{r.date}</td>
+                                            <td className="p-4">{inr(r.kvm1)}</td>
+                                            <td className="p-4">{inr(r.kvm2)}</td>
+                                            <td className="p-4">{inr(r.kvm4)}</td>
+                                            <td className="p-4">{inr(r.kvm8)}</td>
+                                            <td className="p-4 text-gray-400">{r.note}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                        <p className="text-sm text-gray-500 mt-3">
+                            Sale prices have barely moved since September. The increase that matters is the renewal jump in the
+                            table above — that is where KVM 4 more than doubles.
+                        </p>
+                    </section>
+
+                    {/* ---------- Cheaper VM line ---------- */}
+                    <section id="vm-plans" className="mb-14 scroll-mt-28 rounded-2xl border border-white/10 bg-white/[0.03] p-6">
+                        <h2 className="text-2xl font-bold text-white mb-3">Cheaper than KVM 1: the ₹{VM_PLANS[0].sale} VM plans</h2>
+                        <p className="text-gray-300 leading-8 mb-4">
+                            Hostinger also sells a separate microVM line — VM 1 to VM 4, from {inr(VM_PLANS[0].sale)}/mo
+                            (renews at {inr(VM_PLANS[0].renewal)}) — on its OpenClaw, Hermes Agent and self-hosted n8n pages.
+                            VM 1 has the same 1 vCPU and 4 GB RAM as KVM 1 with 40 GB disk instead of 50. It is built for
+                            running one AI agent or n8n, not a general-purpose server.
+                        </p>
+                        <ul className="space-y-2 text-gray-300 text-sm">
+                            <li>
+                                <Link href="/blog/hostinger-openclaw-hermes-agent-price-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
+                                    Hostinger OpenClaw and Hermes Agent price
+                                </Link>{" "}
+                                — all four VM plans, renewal and VM vs KVM.
+                            </li>
+                            <li>
+                                <Link href="/blog/hostinger-n8n-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
+                                    Hostinger n8n price
+                                </Link>{" "}
+                                — VM or KVM for self-hosted n8n.
+                            </li>
+                        </ul>
                     </section>
 
                     {/* ---------- Which plan ---------- */}

@@ -40,7 +40,7 @@ const galleryImages = [
 
 export const metadata = {
     title: "Mohit Koli — Freelance Web Developer Profile",
-    description: "Official profile of Mohit Koli, the best freelance web developer in India. Full-stack expertise in React, Next.js, and Laravel with proven client impact.",
+    description: "About Mohit Koli: New Delhi full stack developer (Next.js, React, Laravel) open to freelance work, and author of this site's India hosting and domain guides.",
     keywords: [
         "best web developer profile",
         "best freelancer profile",
@@ -53,15 +53,62 @@ export const metadata = {
         canonical: "https://mohitkoli.in/profile",
     },
     openGraph: {
-        title: "Mohit Koli - Best Freelance Web Developer Profile",
-        description: "Discover the best freelance web developer in India, with proven React, Next.js and PHP/Laravel expertise for businesses.",
+        title: "Mohit Koli — Freelance Web Developer Profile",
+        description: "About Mohit Koli: New Delhi full stack developer (Next.js, React, Laravel) open to freelance work, and author of this site's India hosting and domain guides.",
+        url: "https://mohitkoli.in/profile",
+        type: "profile",
         images: ["/assets/mohit-koli-coding-setup-3.jpg"],
     },
 };
 
+// ponytail: the Person entity is declared once in layout.tsx under this @id; this page
+// only adds the ProfilePage wrapper and re-states the same identity, so Google merges
+// them instead of seeing a second Person with a different url.
+const profileSchema = {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "@id": "https://mohitkoli.in/profile#profilepage",
+    url: "https://mohitkoli.in/profile",
+    name: "About Mohit Koli",
+    mainEntity: {
+        "@type": "Person",
+        "@id": "https://mohitkoli.in/#person",
+        name: "Mohit Koli",
+        url: "https://mohitkoli.in",
+        jobTitle: "Senior Full Stack Developer",
+        image: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg",
+        sameAs: [
+            "https://github.com/mohit16161600",
+            "https://www.linkedin.com/in/mohit-koli-b47260213",
+            "https://x.com/mohitko86979490",
+            "https://www.instagram.com/mohit12162/",
+            "https://www.youtube.com/@rideswithmohit",
+        ],
+    },
+};
+
+const popularGuides = [
+    { href: "/blog/hostinger-review-2026", label: "Hostinger review", note: "speed, hPanel, the renewal trap and the Horizons AI builder" },
+    { href: "/blog/hostinger-plans-pricing-india-2026", label: "Hostinger plans and pricing in India", note: "the upfront cost per term, plus the renewal bill" },
+    { href: "/blog/how-to-get-hostinger-90-off-2026", label: "How to get the Hostinger discount", note: "stacking the sale with the referral discount" },
+    { href: "/blog/hostinger-renewal-price-india-2026", label: "Hostinger renewal prices", note: "what each plan renews at once the intro term ends" },
+    { href: "/blog/best-web-hosting-india-2026", label: "Best web hosting in India", note: "seven hosts ranked on INR prices and renewal costs" },
+    { href: "/blog/cheap-web-hosting-under-200-india", label: "Cheap web hosting under ₹200", note: "budget plans compared with year-one math" },
+    { href: "/blog/best-domain-registrars-india-2026", label: "Best domain registrars in India", note: "what a .com really costs over five years" },
+    { href: "/blog/migrate-wordpress-to-new-host", label: "Migrate WordPress to a new host", note: "three methods, plus the DNS order that keeps a site online" },
+];
+
+const h2 = "text-3xl font-bold text-white mb-6";
+const p = "text-gray-300 mb-4 leading-relaxed";
+const a = "text-primary-400 hover:text-primary-300 underline underline-offset-2";
+
 export default function ProfilePage() {
     return (
         <div className="bg-[#050505] min-h-screen">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(profileSchema) }}
+            />
             {/* --- HERO SECTION --- */}
             <section className="relative bg-gray-900 text-white py-32 overflow-hidden">
                 {/* Abstract Background Shapes */}
@@ -74,6 +121,7 @@ export default function ProfilePage() {
                             Inside the Life of a Developer
                         </div>
                         <h1 className="text-5xl md:text-7xl font-bold mb-6 tracking-tight">
+                            <span className="block text-2xl md:text-3xl font-semibold text-gray-400 mb-3">About Mohit Koli</span>
                             More Than Just <span className=" bg-clip-text bg-gradient-to-r from-primary-400 to-secondary-400">Code.</span>
                         </h1>
                         <p className="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
@@ -149,6 +197,94 @@ export default function ProfilePage() {
                     </div>
                 </div>
             </section>
+
+            {/* --- ABOUT / AUTHOR SECTIONS --- */}
+            <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-16">
+                <section id="about" className="mb-16">
+                    <h2 className={h2}>Who I Am and What I Build</h2>
+                    <p className={p}>
+                        I&apos;m Mohit Koli, a <strong className="text-white">Senior Web Developer and Full Stack Engineer</strong> based in New Delhi, India, with three-plus years of professional experience. I build modern websites, dashboards and custom web applications with <strong className="text-white">Next.js, React, PHP and Laravel</strong>, alongside JavaScript, Tailwind CSS, MySQL, REST APIs and technical SEO. I also handle Android and iOS app deployment end to end, from developer account to a live Play Store or App Store listing.
+                    </p>
+                    <p className={p}>
+                        I studied for a B.Tech in Computer Science Engineering at Bhagwan Parshuram Institute of Technology (2019&ndash;2023). My first role was at Danstring Technology (2023&ndash;2024), building and customising website themes and plugins and keeping sites fast, responsive and SEO-friendly. At GPDM Agency LLP (2024&ndash;2025) I worked on custom e-commerce themes, third-party app integrations and storefront performance.
+                    </p>
+                    <p className={p}>
+                        Today I work as a Senior Web Developer at Sheopals Pvt Ltd, where I build responsive dashboards and workflow-driven systems, including a CRM with role-based access for agents, team leads and admins, automation workflows, and cURL and webhook integrations with third-party services. The{" "}
+                        <Link href="/projects/sheopals-crm" className={a}>Sheopals CRM case study</Link>{" "}
+                        explains how that system is put together.
+                    </p>
+                </section>
+
+                <section id="what-the-blog-covers" className="mb-16">
+                    <h2 className={h2}>What This Site and Blog Cover</h2>
+                    <p className={p}>
+                        Most of the{" "}
+                        <Link href="/blog" className={a}>blog</Link>{" "}
+                        is written for Indian readers who are buying the pieces a website runs on, or the tools used to build and grow it. The topics follow the work I do every day:
+                    </p>
+                    <ul className="list-disc list-inside text-gray-300 space-y-3 mb-4">
+                        <li><strong className="text-white">Web hosting</strong> &mdash; the largest section: shared, WordPress, cloud and VPS plans, renewal prices, discounts and site migrations.</li>
+                        <li><strong className="text-white">Domains</strong> &mdash; registrar comparisons, .in and .com pricing, and the renewal jump after the first year.</li>
+                        <li><strong className="text-white">SEO</strong> &mdash; keyword research and SEO tools such as Semrush and Ahrefs compared, and how Google Search changes affect bloggers.</li>
+                        <li><strong className="text-white">AI tools</strong> &mdash; ChatGPT and other AI tools as they apply to development, content and careers.</li>
+                        <li><strong className="text-white">Web development and e-commerce</strong> &mdash; React, WordPress, and store platforms such as Shopify and WooCommerce.</li>
+                    </ul>
+                    <p className={p}>
+                        Prices are given in Indian rupees, as listed on each vendor&apos;s India pages. Where GST is added at checkout on top of the listed price, the post says so, because the invoice total ends up higher than the headline monthly rate.
+                    </p>
+                </section>
+
+                <section id="how-guides-are-researched" className="mb-16">
+                    <h2 className={h2}>How the Guides Are Researched</h2>
+                    <p className={p}>
+                        Prices are read from the vendor&apos;s own pricing page before an article is published, and the date they were checked is printed on the article itself &mdash; the hosting guides carry lines such as &ldquo;prices checked on&rdquo; with the exact day. Promotional prices change, and usually revert when a sale ends, so the hosting guides show the renewal rate next to the introductory one. Always confirm the final figure on the vendor&apos;s checkout screen before you pay.
+                    </p>
+                    <p className={p}>
+                        Some links on this site are affiliate links. If you buy through one, the company pays me a commission and you pay the same price either way. Every paid link is marked with <code className="text-gray-200">rel=&quot;nofollow sponsored&quot;</code>. The programmes currently live are Hostinger, Namecheap, Bluehost and Dynadot; GoDaddy and Shopify are written about here but are not affiliate partners, and no link to either earns anything.
+                    </p>
+                    <p className={p}>
+                        No company has paid for a review, approved a draft or seen an article before publication, and a commission does not move anything up a list. Where a product I earn from is the wrong choice, the article says so. The full details are on the{" "}
+                        <Link href="/affiliate-disclosure" className={a}>affiliate disclosure</Link>{" "}
+                        page. If you spot a price that is out of date, email{" "}
+                        <a href="mailto:contact@mohitkoli.in" className={a}>contact@mohitkoli.in</a>{" "}
+                        and I will correct it.
+                    </p>
+                </section>
+
+                <section id="popular-guides" className="mb-16">
+                    <h2 className={h2}>Popular Guides</h2>
+                    <p className={p}>A good place to start if you are choosing hosting or a domain for a new site:</p>
+                    <ul className="list-disc list-inside text-gray-300 space-y-3 mb-4">
+                        {popularGuides.map((g) => (
+                            <li key={g.href}>
+                                <Link href={g.href} className={a}>{g.label}</Link> &mdash; {g.note}
+                            </li>
+                        ))}
+                    </ul>
+                    <p className={p}>
+                        Browse every article on the{" "}
+                        <Link href="/blog" className={a}>blog</Link>.
+                    </p>
+                </section>
+
+                <section id="contact-details">
+                    <h2 className={h2}>Freelance Work and Contact</h2>
+                    <p className={p}>
+                        I&apos;m available for freelance projects: business websites, website redesigns, SEO-aware development, performance upgrades, dashboards and custom web applications. See the{" "}
+                        <Link href="/services" className={a}>web development services</Link>{" "}
+                        and{" "}
+                        <Link href="/services/app-deployment" className={a}>app deployment</Link>{" "}
+                        pages for details, or reach me directly:
+                    </p>
+                    <ul className="list-disc list-inside text-gray-300 space-y-3">
+                        <li><strong className="text-white">Email:</strong> <a href="mailto:contact@mohitkoli.in" className={a}>contact@mohitkoli.in</a></li>
+                        <li><strong className="text-white">Alternate email:</strong> <a href="mailto:mohitkoli12162@gmail.com" className={a}>mohitkoli12162@gmail.com</a></li>
+                        <li><strong className="text-white">Phone:</strong> <a href="tel:+918383868837" className={a}>+91 8383868837</a></li>
+                        <li><strong className="text-white">Location:</strong> New Delhi, India</li>
+                        <li><strong className="text-white">Contact form:</strong> <Link href="/#contact" className={a}>send a project message</Link></li>
+                    </ul>
+                </section>
+            </div>
 
             {/* --- GALLERY SECTION --- */}
             <section className="py-24">

@@ -73,7 +73,7 @@ const FAQ = [
   },
   {
     q: "Does a discount code lower my Hostinger renewal price?",
-    a: "No, and this is the part coupon pages never mention. Every code and sale applies to your first term only. Premium renews around ₹449/mo, Business around ₹649/mo and Cloud Startup around ₹1,599/mo regardless of what you paid initially. The only real defence is buying the longest term at the discounted rate so the renewal is four years away.",
+    a: "No, and this is the part coupon pages never mention. Every code and sale applies to your first term only. Premium renews around ₹449/mo, Unlimited (formerly Business) around ₹649/mo and Cloud Pro (formerly Cloud Startup) around ₹1,599/mo regardless of what you paid initially. The only real defence is buying the longest term at the discounted rate so the renewal is four years away.",
   },
 ];
 
@@ -85,7 +85,7 @@ const jsonLd = [
     description: DESCRIPTION,
     image: "https://mohitkoli.in/assets/hostinger-offer.webp",
     datePublished: "2026-03-24T00:00:00.000Z",
-    dateModified: "2026-11-30T00:00:00.000Z",
+    dateModified: "2026-12-23T00:00:00.000Z",
     author: {
       "@type": "Person",
       name: "Mohit Koli",
@@ -182,7 +182,7 @@ export default function HostingerDiscountCodeGuide() {
             </ol>
           </nav>
 
-          <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Coupon Codes · Updated: August 24, 2026</p>
+          <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Coupon Codes · Updated: 23 December 2026</p>
           <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-4">
             Hostinger Discount Code 2026 — Do Coupon Codes Actually Work?
           </h1>
@@ -197,7 +197,7 @@ export default function HostingerDiscountCodeGuide() {
           <p className="text-xs text-gray-500 mb-8 border-l-2 border-white/10 pl-3">
             Disclosure: links on this page use my Hostinger referral code — you get an extra discount, I earn a small
             commission at no extra cost to you. Prices quoted below were checked on the Hostinger India storefront in
-            July 2026 and move with Hostinger&apos;s sale cycles, so treat the live checkout total as the real number.
+            23 December 2026 and move with Hostinger&apos;s sale cycles, so treat the live checkout total as the real number.
           </p>
 
           {/* Hero image */}
@@ -221,14 +221,14 @@ export default function HostingerDiscountCodeGuide() {
             <h2 className="text-3xl font-bold text-white mb-4">The short answer: there is a discount, it is just not a coupon</h2>
             <p className="text-gray-300 leading-8 mb-4">
               Hostinger&apos;s discount is structural, not promotional. The price you see advertised — Premium at
-              ₹139/mo instead of its ₹599/mo regular rate — is not unlocked by a code. It is attached to the billing
+              ₹149/mo instead of its ₹599/mo regular rate — is not unlocked by a code. It is attached to the billing
               term. Choose the 48-month option and the discount appears on its own; choose monthly billing and you pay
               close to the regular rate no matter what you paste into the coupon field. That is the single biggest
               reason coupon hunting for Hostinger is wasted effort: the lever is the term selector, not a text box.
             </p>
             <p className="text-gray-300 leading-8 mb-4">
               There is exactly one layer that stacks on top of that sale price, and it is a referral discount —
-              roughly an extra 20% off, which takes Premium from ₹139/mo to about ₹111/mo. Mine is
+              roughly an extra 20% off, which takes Premium from ₹149/mo to about ₹119/mo. Mine is
               <span className="bg-white/10 text-white px-2 py-1 rounded font-mono mx-1">MOHITKOLI</span>
               and it applies automatically when checkout opens through the link below. You can also type it into the
               coupon field manually if you prefer to see it happen.
@@ -315,7 +315,7 @@ export default function HostingerDiscountCodeGuide() {
             <p className="text-gray-300 leading-8 mb-6">
               When it works properly you see two separate reductions, not one. The sale discount is already reflected in
               the plan price once you pick the 48-month term, and the referral discount comes off that. These are the
-              numbers I recorded on the India storefront in July 2026 — sale windows rotate, so open the live page
+              numbers I recorded on the India storefront on 23 December 2026 — sale windows rotate, so open the live page
               before you commit to any figure here:
             </p>
             <div className="overflow-x-auto rounded-2xl border border-white/10 mb-4">
@@ -333,19 +333,19 @@ export default function HostingerDiscountCodeGuide() {
                   <tr className="border-t border-white/5 bg-white/[0.02]">
                     <td className="p-4 font-medium text-white">Premium</td>
                     <td className="p-4 text-red-400 line-through">₹599/mo</td>
-                    <td className="p-4">₹139/mo</td>
-                    <td className="p-4 text-purple-300 font-bold">~₹111/mo</td>
+                    <td className="p-4">₹149/mo</td>
+                    <td className="p-4 text-purple-300 font-bold">~₹119/mo</td>
                     <td className="p-4">₹449/mo</td>
                   </tr>
                   <tr className="border-t border-white/5">
                     <td className="p-4 font-medium text-white">Unlimited (was Business)</td>
                     <td className="p-4 text-red-400 line-through">₹699/mo</td>
-                    <td className="p-4">₹199/mo</td>
+                    <td className="p-4">₹249/mo</td>
                     <td className="p-4 text-purple-300 font-bold">~₹199/mo</td>
                     <td className="p-4">₹649/mo</td>
                   </tr>
                   <tr className="border-t border-white/5 bg-white/[0.02]">
-                    <td className="p-4 font-medium text-white">Cloud Startup</td>
+                    <td className="p-4 font-medium text-white">Cloud Pro</td>
                     <td className="p-4 text-red-400 line-through">₹1,699/mo</td>
                     <td className="p-4">₹599/mo</td>
                     <td className="p-4 text-purple-300 font-bold">~₹479/mo</td>
@@ -365,7 +365,7 @@ export default function HostingerDiscountCodeGuide() {
               Two things people miss at this screen. First, the free domain for the first year (worth roughly ₹799) is
               claimed in the setup wizard after payment, not in the coupon field — skip the wizard and you have thrown
               it away. Second, the discount is a percentage of the term total, so it looks small per month and large on
-              the invoice: Premium at ₹139/mo is ₹6,672 for four years, and the referral layer takes a meaningful bite
+              the invoice: Premium at ₹149/mo is ₹7,152 for four years, and the referral layer takes a meaningful bite
               out of that.
             </p>
           </section>
@@ -375,29 +375,29 @@ export default function HostingerDiscountCodeGuide() {
             <h2 className="text-3xl font-bold text-white mb-4">Which plan is the discount actually worth taking on?</h2>
             <p className="text-gray-300 leading-8 mb-6">
               A percentage discount is most tempting on the most expensive plan, which is exactly the trap. The
-              discount is worth taking on the plan you would have bought anyway — paying ₹479/mo for Cloud Startup you
+              discount is worth taking on the plan you would have bought anyway — paying ₹479/mo for Cloud Pro you
               do not need is not a saving.
             </p>
             <ul className="space-y-3 text-gray-300 mb-6">
               <li className="leading-8">
-                <strong className="text-white">Blog, portfolio, or small business site:</strong> Premium. ₹6,672 upfront
+                <strong className="text-white">Blog, portfolio, or small business site:</strong> Premium. ₹7,152 upfront
                 for the 48-month term, three websites, free domain and free SSL. This is where the referral discount
                 does the most useful work per rupee.
               </li>
               <li className="leading-8">
-                <strong className="text-white">WooCommerce or client work:</strong> Unlimited (formerly Business) at ₹199/mo — ₹9,552 for the
-                term — for NVMe storage and daily backups. The extra ₹60/mo over Premium is the cheapest insurance in
+                <strong className="text-white">WooCommerce or client work:</strong> Unlimited (formerly Business) at ₹249/mo — ₹11,952 for the
+                term — for NVMe storage and daily backups. The extra ₹100/mo over Premium is the cheapest insurance in
                 the lineup.
               </li>
               <li className="leading-8">
-                <strong className="text-white">High traffic or an agency:</strong> Cloud Startup, and only once your
+                <strong className="text-white">High traffic or an agency:</strong> Cloud Pro, and only once your
                 traffic actually justifies it. Until then the discount is just a nicer price on unused resources.
               </li>
             </ul>
             <p className="text-gray-300 leading-8 mb-4">
               The most important sentence on any coupon-code page, and the one you will never see on an aggregator:
               <strong className="text-white"> no code changes your renewal price.</strong> Every discount here applies
-              to the first term only, after which Premium goes to ₹449/mo, Business to ₹649/mo and Cloud to ₹1,599/mo.
+              to the first term only, after which Premium goes to ₹449/mo, Unlimited to ₹649/mo and Cloud to ₹1,599/mo.
               I broke that trap down properly in the{" "}
               <Link href="/blog/hostinger-renewal-price-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
                 Hostinger renewal price guide for India

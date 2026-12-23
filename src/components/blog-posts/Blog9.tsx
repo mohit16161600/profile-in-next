@@ -53,6 +53,9 @@ export default function Blog9() {
                 <p className="text-sm text-gray-400 mb-6 leading-relaxed">
                     Disclosure: The Hostinger link above is a referral link. If you sign up through it, I may earn a commission at no extra cost to you.
                 </p>
+                <p className="text-gray-300 mb-6 leading-relaxed">
+                    Before you pay for hosting, compare the first-term price with the renewal price: our <Link href="/blog/hostinger-plans-pricing-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">Hostinger plans and pricing guide for India</Link> lays out every plan, and the <Link href="/blog/hostinger-renewal-price-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">renewal price breakdown</Link> shows what you pay from year two.
+                </p>
             </section>
 
             <section id="no-code-builders" className="mb-12">
@@ -61,13 +64,13 @@ export default function Blog9() {
                     Don&apos;t want to touch code? These builders are the fastest way to a landing page:
                 </p>
                 <ul className="list-disc list-inside text-gray-300 space-y-2 mb-4 ml-4">
-                    <li><strong>Hostinger AI Builder</strong> – Since 18 August 2026, Website Builder and Horizons are one platform. Manual mode (drag-and-drop) uses no AI credits; in Agentic mode each action uses credits. Included on 48-month plans: Premium Rs.149/month (up to 3 websites, 5 AI credits, renews Rs.449), Unlimited Rs.249/month (unlimited websites, 15 AI credits + 500 agent credits, renews Rs.649), Cloud Startup Rs.599/month (15 AI credits + 1,000 agent credits, renews Rs.1,599), each with a free domain and mailboxes for the first year.</li>
+                    <li><strong>Hostinger AI Builder</strong> – Since 18 August 2026, Website Builder and Horizons are one platform. Manual mode (drag-and-drop) uses no AI credits; in Agentic mode each action uses credits. Included on 48-month plans: Premium Rs.149/month (up to 3 websites, 5 AI credits, renews Rs.449), Unlimited Rs.249/month (unlimited websites, 15 AI credits + 500 agent credits, renews Rs.649), Cloud Pro (formerly Cloud Startup) Rs.599/month (15 AI credits + 1,000 agent credits, renews Rs.1,599), each with a free domain and mailboxes for the first year.</li>
                     <li><strong>v0 by Vercel</strong> – Free plan with $5 of monthly credits and a 7-messages-per-day limit; Plus $30 and Business $100 per user per month.</li>
                     <li><strong>Bolt.new</strong> – Free plan gives 300K tokens a day, up to 1 million a month; Pro from $25/month (10M tokens, rollover); Teams $30 per member per month.</li>
-                    <li><strong>Lovable</strong> – Free plan includes 5 build credits a day (up to 30 a month) plus 20 Cloud credits a month, with unlimited workspace members.</li>
+                    <li><strong>Lovable</strong> – Free plan includes 5 build credits a day (up to 30 a month) plus 20 Cloud credits a month, with unlimited workspace members; paid plans start with Pro at $25/month.</li>
                 </ul>
                 <p className="text-gray-300 mb-6 leading-relaxed">
-                    Builders win on speed; the ChatGPT + code route below gives you code you own.
+                    Builders win on speed; the ChatGPT + code route below gives you code you own. If you go the Hostinger route, our step-by-step <Link href="/blog/hostinger-ai-builder-se-website-kaise-banaye" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">Hostinger AI Builder walkthrough</Link> explains how far the included AI credits actually go.
                 </p>
             </section>
 
@@ -147,7 +150,7 @@ export default function Blog9() {
                     <p className="text-gray-300 mb-2 leading-relaxed font-bold">Boom 💥 Website Live.</p>
                     <h4 className="text-xl font-semibold text-gray-100 mt-6 mb-2">Shortcut on Plus and higher ChatGPT plans: ChatGPT Sites</h4>
                     <p className="text-gray-300 mb-2 leading-relaxed">
-                        ChatGPT Sites (public beta on Plus, Pro, Business, Enterprise and Edu – not Free or Go) lets ChatGPT create, host and share websites, web apps and games. Include the word &quot;website&quot; in your prompt or mention @Sites, refine in chat, then share the hosted URL. Beta usage limits vary by plan. For a client site, still use your own hosting (Vercel Pro or Hostinger) so the domain and code stay yours.
+                        ChatGPT Sites (public beta on Plus, Pro, Business, Enterprise and Edu – not Free or Go) lets ChatGPT create, host and share websites, web apps and games. Include the word &quot;website&quot; in your prompt or mention @Sites, refine in chat, then share the hosted URL. Beta usage limits vary by plan, building or editing a Site counts toward your Codex usage, and at launch it was not available in the EEA, Switzerland or the UK. For a client site, still use your own hosting (Vercel Pro or Hostinger) so the domain and code stay yours.
                     </p>
                 </div>
             </section>
@@ -232,8 +235,8 @@ export default function Blog9() {
                         <p className="text-sm text-gray-400">Deep dive into how AI is revolutionizing the industry.</p>
                     </Link>
                     <Link href="/blog/hostinger-discount-code-2026" className="glass p-4 rounded-xl hover:bg-white/5 transition-colors">
-                        <h4 className="text-primary-400 font-bold mb-2">Hostinger 90% Discount</h4>
-                        <p className="text-sm text-gray-400">Get the best hosting deal using code MOHITKOLI.</p>
+                        <h4 className="text-primary-400 font-bold mb-2">Hostinger Discount Code 2026</h4>
+                        <p className="text-sm text-gray-400">Which Hostinger codes still work at checkout, and what actually cuts the price.</p>
                     </Link>
                 </div>
             </section>

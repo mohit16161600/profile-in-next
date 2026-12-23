@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import HostingerCta from "@/components/HostingerCta";
-import { OFFERS_VERIFIED, OFFERS_VERIFIED_ISO, REF, SHARED_PLANS, inr, priceWithCode } from "@/data/hostinger-offers";
+import { REF, SHARED_PLANS, inr, priceWithCode } from "@/data/hostinger-offers";
 import RelatedPosts from "@/components/RelatedPosts";
 
 const CANONICAL = "https://mohitkoli.in/blog/domain-kaise-kharide-galtiyan-2026";
@@ -37,8 +37,8 @@ export const metadata: Metadata = {
         description: DESCRIPTION,
         url: CANONICAL,
         type: "article",
-        publishedTime: OFFERS_VERIFIED_ISO,
-        modifiedTime: OFFERS_VERIFIED_ISO,
+        publishedTime: "2026-09-20T00:00:00.000Z",
+        modifiedTime: "2026-12-23T00:00:00.000Z",
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Domain kaise kharide — India 2026 guide" }],
     },
     twitter: {
@@ -54,7 +54,7 @@ const DOMAIN_INCLUDED = [
     { plan: "Single", note: "Free domain", price: SHARED_PLANS[0] },
     { plan: "Premium", note: "Domain — 1 saal free", price: SHARED_PLANS[1] },
     { plan: "Unlimited", note: "Domain — 1 saal free", price: SHARED_PLANS[2] },
-    { plan: "Cloud Startup", note: "Domain — 1 saal free", price: SHARED_PLANS[3] },
+    { plan: "Cloud Pro", note: "Domain — 1 saal free", price: SHARED_PLANS[3] },
 ];
 
 const MISTAKES = [
@@ -91,7 +91,7 @@ const MISTAKES = [
 const FAQ = [
     {
         q: "Kya sach me hosting ke saath domain free milta hai?",
-        a: "Haan. 30 November 2026 ko Hostinger ke India web hosting page par Single plan me “Free domain” aur Premium, Unlimited aur Cloud Startup me “Domain — free for 1 year” listed hai. Matlab pehle saal domain ka alag paisa nahi lagta. Doosre saal se domain ka apna renewal charge lagta hai, jo hosting ke renewal se alag hota hai.",
+        a: "Haan. 30 November 2026 ko Hostinger ke India web hosting page par Single plan me “Free domain” aur Premium, Unlimited aur Cloud Pro (pehle Cloud Startup) me “Domain — free for 1 year” listed hai. Matlab pehle saal domain ka alag paisa nahi lagta. Doosre saal se domain ka apna renewal charge lagta hai, jo hosting ke renewal se alag hota hai.",
     },
     {
         q: "Pehle domain lein ya pehle hosting?",
@@ -133,7 +133,7 @@ const jsonLd = [
         // Real publish date. It must not track the offers constant — re-checking a price
         // is not republishing, and bumping it told Google this was a 30 November post.
         datePublished: "2026-09-20T00:00:00.000Z",
-        dateModified: OFFERS_VERIFIED_ISO,
+        dateModified: "2026-12-23T00:00:00.000Z",
         author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
         publisher: { "@type": "Person", name: "Mohit Koli", logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" } },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
@@ -168,7 +168,7 @@ export default function DomainKaiseKharide() {
 
                     <header className="mb-10">
                         <p className="text-sm font-semibold uppercase tracking-wider text-primary-400 mb-3">
-                            Domains · India · {OFFERS_VERIFIED} ko verified
+                            Domains · India · 30 November 2026 ko verified
                         </p>
                         <h1 className="text-4xl sm:text-5xl font-bold text-white leading-tight mb-4">
                             Domain Ke Paise Mat Dein: Hosting Me Free Aata Hai
@@ -251,7 +251,7 @@ export default function DomainKaiseKharide() {
                     <HostingerCta
                         href={REF.shared}
                         heading="Domain included plan par extra 20%"
-                        sub="Checkout par code daalne se sale price par aur 20% kat jaata hai. Single ₹69 se ₹55.20, Premium ₹139 se ₹111.20 — domain dono me included."
+                        sub="Checkout par code daalne se sale price par aur 20% kat jaata hai. Single ₹69 se ₹55.20, Premium ₹149 se ₹119.20 — domain dono me included."
                         buttonLabel="Domain wale plans dekhein"
                     />
 

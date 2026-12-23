@@ -7,7 +7,7 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/how-to-get-sora-2-invite-code-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/how-to-get-sora-2-invite-code-2026.png";
 const PUBLISHED = "2026-06-01T00:00:00.000Z";
-const UPDATED = "2026-09-13T00:00:00.000Z";
+const UPDATED = "2026-12-23T00:00:00.000Z";
 
 export const metadata: Metadata = {
   title: "What Happened to Sora? OpenAI Shut It Down (2026)",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
 const TIMELINE = [
   ["24 March 2026", "OpenAI posts a short farewell on X announcing the Sora app is shutting down."],
   ["26 April 2026", "The Sora web and mobile experiences are discontinued. Generation stops for everyone."],
-  ["24 September 2026", "The Videos API and the sora-2 and sora-2-pro models are scheduled to be removed — 11 days after this update, and the last piece of Sora to go."],
+  ["24 September 2026", "The Videos API and the sora-2 and sora-2-pro models are shut down — the last piece of Sora to go. OpenAI's model page says there is no one-to-one replacement API."],
 ];
 
 const ALTERNATIVES = [
@@ -80,7 +80,7 @@ const ALTERNATIVES = [
 const FAQ = [
   {
     q: "Is Sora 2 still available in 2026?",
-    a: "No. OpenAI announced the shutdown on 24 March 2026 and discontinued the Sora web and app experiences on 26 April 2026. The API is scheduled to follow on 24 September 2026. There is no way to sign up, no waitlist, and no working invite code — the product no longer exists for consumers.",
+    a: "No. OpenAI announced the shutdown on 24 March 2026, discontinued the Sora web and app experiences on 26 April 2026, and shut down the Videos API and Sora 2 models on 24 September 2026. There is no way to sign up, no waitlist, and no working invite code — the product no longer exists for consumers.",
   },
   {
     q: "How do I get a Sora 2 invite code now?",
@@ -108,7 +108,7 @@ const FAQ = [
   },
   {
     q: "Will OpenAI bring Sora back?",
-    a: "No return of Sora has been announced. OpenAI's deprecation notice for the Videos API lists no recommended replacement, and its creative launches since then — ChatGPT Images 2.0 on 21 April 2026 and ChatGPT Images 2.5 on 8 September 2026 — are image tools, not video. Treat any claim of a relaunch as rumour until OpenAI says so directly.",
+    a: "As of December 2026, no return of Sora has been announced. OpenAI's model page says the Sora 2 models and Videos API were shut down on 24 September 2026 with no one-to-one replacement, and its creative launches since then — ChatGPT Images 2.0 on 21 April 2026 and ChatGPT Images 2.5 on 8 September 2026 — are image tools, not video. Users have asked on OpenAI's community forum for video generation to come back to ChatGPT, but that is feedback, not a product announcement. Treat any claim of a relaunch as rumour until OpenAI says so directly.",
   },
 ];
 
@@ -194,7 +194,7 @@ export default function WhatHappenedToSora() {
             <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-gray-400">
               <span>By Mohit Koli</span>
               <span>•</span>
-              <span>Updated September 13, 2026</span>
+              <span>Updated 23 December 2026</span>
               <span>•</span>
               <span>8 min read</span>
             </div>
@@ -216,7 +216,7 @@ export default function WhatHappenedToSora() {
             <p className="text-gray-200 leading-8">
               An earlier version of this article explained how to get Sora 2 invite codes. That advice is now obsolete —
               the product it described has been switched off. Rather than quietly delete the page, I have rewritten it
-              with what is actually true in September 2026, because plenty of people are still searching for those codes
+              with what is actually true now (last checked 23 December 2026), because plenty of people are still searching for those codes
               and deserve a straight answer instead of another dead listicle.
             </p>
           </div>
@@ -284,8 +284,8 @@ export default function WhatHappenedToSora() {
               says all data associated with your use of Sora is permanently deleted after any such window. For
               developers, the Videos API and the <code>sora-2</code>, <code>sora-2-pro</code>,{" "}
               <code>sora-2-2025-10-06</code>, <code>sora-2-2025-12-08</code> and <code>sora-2-pro-2025-10-06</code>{" "}
-              models are removed on 24 September 2026 with no recommended replacement — download any stored video
-              assets before then.
+              models were shut down on 24 September 2026 with no one-to-one replacement, so API calls no longer
+              work and any video assets that were not downloaded before then are gone.
             </p>
           </section>
 
@@ -331,8 +331,9 @@ export default function WhatHappenedToSora() {
               </a>{" "}
               (blind user votes, with audio; snapshot from mid-September 2026), Wan 3.0 ranks first (Elo 1242), Gemini
               Omni Flash second (1237), MiniMax H3 Max third (1231), MiniMax H3 fourth (1225), Seedance 2.0 fifth (1220)
-              and Kling 3.0 Pro tenth (1108). Sora 2 sits 14th (1098) and Sora 2 Pro 21st (1079). The model you can no
-              longer use is also no longer near the top.
+              and Kling 3.0 Pro tenth (1108). Sora 2 sat 14th (1098) and Sora 2 Pro 21st (1079). The model you can no
+              longer use was also no longer near the top. The board has reshuffled several times since that snapshot,
+              so check the live page for the current order before you pick a tool.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
               {ALTERNATIVES.map((alt) => (
@@ -382,7 +383,7 @@ export default function WhatHappenedToSora() {
               <ul className="space-y-4">
                 {[
                   "Sora 2 invite codes do not exist any more — the app was discontinued on 26 April 2026.",
-                  "The API follows on 24 September 2026 — later this month — so nothing Sora-branded survives past this year.",
+                  "The API followed on 24 September 2026, so nothing Sora-branded is left — no app, no website, no API.",
                   "It closed because it cost roughly $1M/day to run and earned a fraction of that.",
                   "Anyone still selling Sora access in 2026 is scamming you. There is nothing to unlock.",
                   "Gemini Omni Flash (paid Google AI plan, or free remixing in YouTube Shorts and YouTube Create) and Kling 3.0 (limited free credits, watermarked output) are available today with no invite, and both rank above Sora 2 on the Artificial Analysis leaderboard.",

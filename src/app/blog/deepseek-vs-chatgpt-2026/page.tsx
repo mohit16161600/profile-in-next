@@ -51,12 +51,12 @@ export default function DeepSeekVsChatGPT2026() {
     {
       question: "Which is more free, DeepSeek or ChatGPT?",
       answer:
-        "Both give unlimited everyday text chat. ChatGPT Free (GPT-5.6 Luna) has done so since August 2026 but limits images, voice, file uploads and Codex and may show ads, while DeepSeek's app is free with no paid plan but cannot generate images.",
+        "Both give unlimited everyday text chat. ChatGPT Free has done so since August 2026 (on GPT-6 Luna since 8 October 2026) but limits images, voice, file uploads and Codex and may show ads, while DeepSeek's app is free with no paid plan but cannot generate images.",
     },
     {
       question: "Which is better for coding?",
       answer:
-        "Both are useful for coding for free. ChatGPT Free includes GPT-5.6 Luna plus limited Codex access, while DeepSeek's V4 family, including DeepSeek-V4-Pro (generally available since 13 August 2026 with low, high and max thinking effort) and DeepSeek-V4.1-Flash (10 September 2026), has MIT-licensed open weights and can be used in third-party coding tools through the API.",
+        "Both are useful for coding for free. ChatGPT Free includes GPT-6 Luna plus limited Codex access, while DeepSeek's V4 family, including DeepSeek-V4-Pro (generally available since 13 August 2026 with low, high and max thinking effort) and DeepSeek-V4.1-Flash (10 September 2026), has MIT-licensed open weights and can be used in third-party coding tools through the API.",
     },
     {
       question: "Which is safer for privacy?",
@@ -81,12 +81,12 @@ export default function DeepSeekVsChatGPT2026() {
     {
       question: "Which has better image and voice features?",
       answer:
-        "ChatGPT. It offers ChatGPT Images 2.5 and voice chats on every plan including Free (with limits), while DeepSeek can read images but not create them.",
+        "ChatGPT. It offers ChatGPT Images 2.5 and voice chats (on GPT-Live since 11 December 2026) on every plan including Free (with limits), while DeepSeek can read images but not create them.",
     },
     {
       question: "Does the free DeepSeek app use the latest models?",
       answer:
-        "It runs DeepSeek's V4-generation models, and DeepSeek released V4.1-Flash on 10 September 2026. ChatGPT's newest model, GPT-6 Astra, is for paid plans only, and Free users get GPT-5.6 Luna.",
+        "It runs DeepSeek's V4-generation models; V4.1-Flash (10 September 2026) is still DeepSeek's newest model as of December 2026. ChatGPT's newest models, GPT-6.2 Astra and GPT-6.2 Sol (November 2026), are for paid plans only, and Free users get GPT-6 Luna.",
     },
   ];
 
@@ -106,7 +106,7 @@ export default function DeepSeekVsChatGPT2026() {
       "DeepSeek vs ChatGPT 2026 compared on speed, reasoning, coding, cost and privacy. See which free AI wins for students and everyday users in India and beyond.",
     image: "https://mohitkoli.in/assets/blog/deepseek-vs-chatgpt-2026.png",
     datePublished: "2026-06-08",
-    dateModified: "2026-09-14",
+    dateModified: "2026-12-23",
     author: {
       "@type": "Person",
       name: "Mohit Koli",
@@ -215,7 +215,7 @@ export default function DeepSeekVsChatGPT2026() {
           <div className="flex items-center justify-center gap-4 text-gray-400 text-sm mb-8">
             <span>By Mohit Koli</span>
             <span>•</span>
-            <span>Updated September 14, 2026</span>
+            <span>Updated 23 December 2026</span>
             <span>•</span>
             <span>15 min read</span>
           </div>
@@ -314,10 +314,10 @@ export default function DeepSeekVsChatGPT2026() {
           </h2>
           <p className="text-gray-300 mb-6">
             Here is the short answer before we dig into details. In my opinion,
-            as of September 2026, <strong>both DeepSeek and ChatGPT are
+            as of December 2026, <strong>both DeepSeek and ChatGPT are
             genuinely excellent</strong> and both are free to start: the DeepSeek
             app and chat.deepseek.com run DeepSeek&apos;s V4-generation models,
-            and ChatGPT Free runs GPT-5.6 Luna with unlimited everyday text
+            and ChatGPT Free runs GPT-6 Luna with unlimited everyday text
             chats. They still win for different reasons.
             DeepSeek is the better pick when <strong>cost is your top concern</strong>{" "}
             and you want strong, transparent reasoning without hitting a paywall.
@@ -392,6 +392,35 @@ export default function DeepSeekVsChatGPT2026() {
             <li>
               <strong>GPT-6 Astra:</strong> rollout began on 3 September 2026 to
               Plus, Pro, Business, Enterprise and API users only, not Free.
+            </li>
+            <li>
+              <strong>GPT-6 for Free users:</strong> GPT-6 Luna became the Chat
+              model for Free and Go on 8 October 2026, a day after paid plans got
+              GPT-6 Sol.
+            </li>
+            <li>
+              <strong>GPT-6.2 (November 2026):</strong> GPT-6.2 Astra and GPT-6.2
+              Sol launched on 17 November in ChatGPT Work and Codex for paid plans,
+              and a chat-tuned GPT-6.2 Sol reached the Chat tab for paid users on
+              23 November. Free and Go stay on GPT-6 Luna.
+            </li>
+            <li>
+              <strong>December 2026 on ChatGPT:</strong> Advanced and Standard
+              Voice were retired on 11 December and GPT-Live is now the only voice
+              (see{" "}
+              <Link
+                href="/blog/chatgpt-advanced-voice-band-gpt-live-2026"
+                className="text-rose-400 underline hover:text-rose-300"
+              >
+                what changed with ChatGPT voice
+              </Link>
+              ). From December, ChatGPT and Codex share one usage allowance on
+              Plus, Pro and Business.
+            </li>
+            <li>
+              <strong>DeepSeek since September:</strong> no newer model has been
+              announced, so V4.1-Flash is still DeepSeek&apos;s latest as of
+              December 2026.
             </li>
             <li>
               <strong>ChatGPT Images 2.5:</strong> launched for all tiers on 8
@@ -470,7 +499,7 @@ export default function DeepSeekVsChatGPT2026() {
           </div>
 
           <h3 className="text-2xl font-bold mt-10 mb-4">
-            Which model you actually get for free (September 2026)
+            Which model you actually get for free (December 2026)
           </h3>
           <div className="overflow-x-auto mb-10 border border-white/10 rounded-2xl">
             <table className="w-full text-left">
@@ -485,7 +514,7 @@ export default function DeepSeekVsChatGPT2026() {
                 <tr>
                   <td className="p-4 font-semibold text-rose-300">Model</td>
                   <td className="p-4">V4-generation models</td>
-                  <td className="p-4">GPT-5.6 Luna, unlimited everyday text, Think button</td>
+                  <td className="p-4">GPT-6 Luna, unlimited everyday text</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-rose-300">Images</td>
@@ -500,7 +529,7 @@ export default function DeepSeekVsChatGPT2026() {
                 <tr>
                   <td className="p-4 font-semibold text-rose-300">Top models</td>
                   <td className="p-4">No paid consumer plan</td>
-                  <td className="p-4">GPT-5.6 Sol and GPT-6 Astra need a paid plan</td>
+                  <td className="p-4">GPT-6.2 Sol and GPT-6.2 Astra need a paid plan</td>
                 </tr>
                 <tr>
                   <td className="p-4 font-semibold text-rose-300">Ads</td>
@@ -547,7 +576,7 @@ export default function DeepSeekVsChatGPT2026() {
             <div className="p-6 bg-white/5 border border-white/10 rounded-2xl">
               <p className="font-bold text-emerald-400 mb-2 text-lg">ChatGPT free tier</p>
               <p className="text-sm text-gray-400">
-                ChatGPT Free now gives unlimited everyday text chats on GPT-5.6
+                ChatGPT Free now gives unlimited everyday text chats on GPT-6
                 Luna, but image generation (ChatGPT Images 2.5 since 8 September
                 2026), file uploads, voice chats, deep research and Codex still
                 have separate usage limits. Ads may appear on the Free plan, and
@@ -760,7 +789,7 @@ export default function DeepSeekVsChatGPT2026() {
           </h2>
           <p className="text-gray-300 mb-6">
             This is ChatGPT&apos;s strongest category. Beyond plain text, ChatGPT
-            offers built-in <strong>image generation</strong>, advanced{" "}
+            offers built-in <strong>image generation</strong>, GPT-Live{" "}
             <strong>voice conversation</strong>, file uploads, and a deep library
             of community guides, prompts, and integrations. When you search for
             help with almost any task, the odds are high that someone has already

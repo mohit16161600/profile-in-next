@@ -33,6 +33,37 @@ export const VPS_PLANS: readonly VpsPlan[] = [
     { name: "KVM 8", sale: 2199, regular: 6199, off: 65, renewal: 4399, vcpu: 8, ramGb: 32, diskGb: 400, bandwidthTb: 32 },
 ];
 
+/**
+ * Hostinger's microVM line ("VM 1-4"). One plan table is sold under several names:
+ * /in/self-hosted-n8n, /in/ai-automation-apps (OpenClaw, Hermes Agent, managed n8n, Paperclip),
+ * /in/applications/hermes-agent and /in/computers-for-ai-agents.
+ * 24-month prices, pre-GST, read on all four pages on 23 December 2026.
+ * Not confirmed on that date, so not claimed anywhere: whether the referral 20% applies to VM plans.
+ */
+export const VM_VERIFIED = "23 December 2026";
+
+export type VmPlan = {
+    name: "VM 1" | "VM 2" | "VM 3" | "VM 4";
+    sale: number;
+    regular: number;
+    off: number;
+    renewal: number;
+    termTotal: number;
+    vcpu: number;
+    ramGb: number;
+    diskGb: number;
+    bandwidthTb: number;
+};
+
+export const VM_PLANS: readonly VmPlan[] = [
+    { name: "VM 1", sale: 499, regular: 1329, off: 62, renewal: 799, termTotal: 11976, vcpu: 1, ramGb: 4, diskGb: 40, bandwidthTb: 4 },
+    { name: "VM 2", sale: 649, regular: 1799, off: 64, renewal: 1099, termTotal: 15576, vcpu: 2, ramGb: 6, diskGb: 80, bandwidthTb: 8 },
+    { name: "VM 3", sale: 849, regular: 2199, off: 61, renewal: 1399, termTotal: 20376, vcpu: 3, ramGb: 8, diskGb: 120, bandwidthTb: 12 },
+    { name: "VM 4", sale: 999, regular: 2499, off: 60, renewal: 1699, termTotal: 23976, vcpu: 4, ramGb: 10, diskGb: 160, bandwidthTb: 16 },
+];
+
+export const VM_REFERRAL_URL = "https://www.hostinger.com/in/ai-automation-apps?REFERRALCODE=mohitkoli";
+
 export const VPS_REGIONS = ["North America", "Europe", "Asia", "South America"] as const;
 export const VPS_OS_TEMPLATES = ["Ubuntu", "Debian", "AlmaLinux", "Rocky Linux", "CentOS", "Fedora", "Alpine Linux"] as const;
 

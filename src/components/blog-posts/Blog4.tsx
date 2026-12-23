@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Blog4() {
     return (
         <>
@@ -31,8 +33,9 @@ export default function Blog4() {
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">1. ChatGPT (OpenAI)</h3>
                 <p className="text-gray-300 mb-4 leading-relaxed">
                     The go-to all-in-one tutor. Explains concepts, generates essays/outlines, solves math
-                    problems step-by-step, and even debugs code. GPT-4o was retired from ChatGPT on 13 February 2026;
-                    it now runs the GPT-5.6 family, and GPT-6 Astra (3 September 2026) is rolling out to Plus, Pro, Business and Enterprise.
+                    problems step-by-step, and even debugs code. GPT-4o was retired from ChatGPT on 13 February 2026,
+                    and since 7 October 2026 ChatGPT runs on GPT-6: GPT-6 Sol on Plus, Pro, Business and Enterprise,
+                    GPT-6 Luna on Free and Go.
                     Free tier available; Go ($8/mo in the US, ₹399/mo in India), Plus ($20/mo) and Pro (from $100/mo).
                 </p>
 
@@ -47,7 +50,10 @@ export default function Blog4() {
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">3. Gemini (Google)</h3>
                 <p className="text-gray-300 mb-4 leading-relaxed">
                     Multimodal powerhouse for summarizing PDFs/videos, generating flashcards, and personalized
-                    study plans. Integrates seamlessly with Google Docs and YouTube. Free with generous limits.
+                    study plans. Integrates seamlessly with Google Docs and YouTube. Free with generous limits, and
+                    since November 2026 Tasks in Gemini (running on Gemini 4 Hydrogen) is rolling out free in India
+                    (<Link href="/blog/gemini-tasks-india-free-kaise-use-kare" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">how to use it</Link>).
+                    The heavier Gemini 4 Neon model needs Google AI Pro or Ultra (<Link href="/blog/gemini-4-models-neon-carbon-hydrogen-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">which Gemini 4 model is which</Link>).
                 </p>
 
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">4. Grammarly</h3>
@@ -113,12 +119,13 @@ export default function Blog4() {
                             cancelled.
                         </li>
                         <li>
-                            The free Gemini app plan includes Gemini 3.6 Flash, image generation and editing, Deep
-                            Research, Gemini Live, Canvas and Gems. Google AI plans in India: Plus ₹399, Pro ₹1,950,
-                            Ultra ₹6,500 or ₹19,500 per month.
+                            The free Gemini app plan includes image generation and editing, Deep Research, Gemini
+                            Live, Canvas and Skills (Gems on personal accounts began converting to Skills on 17 November
+                            2026), plus Tasks in Gemini. Google AI plans in India: Plus ₹399, Pro ₹1,950, Ultra ₹6,500
+                            or ₹19,500 per month.
                         </li>
                         <li>Claude&apos;s free plan offers Sonnet and Haiku (no Claude Code).</li>
-                        <li>ChatGPT&apos;s free tier includes ChatGPT Images 2.5, with lower limits than paid plans.</li>
+                        <li>ChatGPT&apos;s free tier includes ChatGPT Images 2.6 (4 November 2026, adds GIF creation), with lower limits than paid plans.</li>
                     </ul>
                 </div>
             </section>
@@ -146,8 +153,9 @@ export default function Blog4() {
 
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">3. Claude (Anthropic)</h3>
                 <p className="text-gray-300 mb-4 leading-relaxed">
-                    Strong at reasoning through complex problems. The current flagship models are Claude Opus 5
-                    (July 2026) and Claude Fable 5.1 (September 2026). Claude Pro is $20/mo ($17/mo billed annually)
+                    Strong at reasoning through complex problems. The current flagship models are Claude Opus 5.5
+                    (22 September 2026), which Anthropic says performs close to Fable 5.1 on most work while costing
+                    about 40% less to run than Opus 5, and Claude Fable 5.1 (September 2026). Claude Pro is $20/mo ($17/mo billed annually)
                     and includes Claude Code plus Opus, Sonnet and Haiku; the Free plan has Sonnet and Haiku only.
                 </p>
 
@@ -173,7 +181,7 @@ export default function Blog4() {
                 <p className="text-gray-300 mb-4 leading-relaxed">
                     The open-source option that pair-programs in your terminal and commits changes to git
                     automatically. From the big labs, the terminal agents are Claude Code (included with Claude Pro)
-                    and OpenAI&apos;s Codex CLI, which added GPT-6 Astra as its default model in September 2026.
+                    and OpenAI&apos;s Codex CLI, which moved to GPT-6 models in September 2026 (run /model to see the current default).
                 </p>
 
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">8. Devin Desktop (formerly Windsurf)</h3>
@@ -205,8 +213,9 @@ export default function Blog4() {
                 <div className="bg-green-900/20 border-l-4 border-green-500/30 p-6 mb-6">
                     <h4 className="text-lg font-semibold text-green-200 mb-2">What Changed in AI Coding Tools in 2026:</h4>
                     <ul className="list-disc list-inside text-green-300 space-y-2">
-                        <li><strong>Claude:</strong> Opus 5 (24 July) is $5/$25 per million tokens on the API; Fable 5.1 (1 September) cut cache reads to $0.25 per million tokens.</li>
-                        <li><strong>OpenAI:</strong> GPT-6 Astra (3 September) is offered in Codex, which ships as a CLI, IDE extension and cloud agent.</li>
+                        <li><strong>Claude:</strong> Opus 5 (24 July) is $5/$25 per million tokens on the API; Fable 5.1 (1 September) cut cache reads to $0.25 per million tokens; Opus 5.5 (22 September) is about 40% cheaper to run than Opus 5 and over 30% faster.</li>
+                        <li><strong>OpenAI:</strong> GPT-6 Astra (3 September) is offered in Codex, which ships as a CLI, IDE extension and cloud agent, and GPT-6 became ChatGPT&apos;s default on 7 October.</li>
+                        <li><strong>Google:</strong> the Gemini 4 family (Neon, Carbon, Hydrogen) arrived, and Google Opal shut down on 17 November 2026.</li>
                         <li><strong>Renames and shutdowns:</strong> Q Developer (15 May), Windsurf (2 June) and Gemini Code Assist for individuals (18 June) all gave way to Kiro, Devin Desktop and Antigravity.</li>
                     </ul>
                 </div>
@@ -258,11 +267,11 @@ export default function Blog4() {
                     Competitive research and trend spotting with cited sources.
                 </p>
 
-                <h3 className="text-2xl font-semibold text-gray-100 mb-4">8. Midjourney / Nano Banana (Gemini image models) / ChatGPT Images 2.5</h3>
+                <h3 className="text-2xl font-semibold text-gray-100 mb-4">8. Midjourney / Nano Banana (Gemini image models) / ChatGPT Images 2.6</h3>
                 <p className="text-gray-300 mb-4 leading-relaxed">
                     Stunning visuals for ads and social: Midjourney, Google&apos;s Nano Banana models in Gemini
-                    (Imagen was shut down in August 2026), and ChatGPT Images 2.5 (released 8 September 2026), which is available on every
-                    ChatGPT plan including Free.
+                    (Imagen was shut down in August 2026), and ChatGPT Images 2.6 (released 4 November 2026, with animated GIF creation),
+                    which is available on every ChatGPT plan including Free.
                 </p>
 
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">9. Copy.ai</h3>
@@ -298,12 +307,11 @@ export default function Blog4() {
                     one your existing plan already includes.
                 </p>
                 <p className="text-gray-300 mb-6 leading-relaxed">
-                    Which tools are you adding to your stack this year? Drop a comment below—I&apos;d love to hear!
-                    This guide by <strong>Mohit Koli</strong> is designed to help you stay ahead in the
+                    Which tools are you adding to your stack this year? This guide by <strong>Mohit Koli</strong> is designed to help you stay ahead in the
                     AI-powered future.
                 </p>
                 <p className="text-sm text-gray-500 italic">
-                    Last updated: September 2026. Tools evolve fast, so always check official sites for the latest
+                    Last updated: 23 December 2026. Tools evolve fast, so always check official sites for the latest
                     pricing and features.
                 </p>
                 <p className="text-gray-300 mt-4">

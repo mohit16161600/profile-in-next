@@ -7,6 +7,7 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/how-to-transfer-domain-from-godaddy";
 const IMAGE = "https://mohitkoli.in/assets/blog/how-to-transfer-domain-from-godaddy.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
 
 export const metadata: Metadata = {
     title: "Transfer Domain From GoDaddy: 6 Steps, ₹969, No Downtime",
@@ -46,7 +47,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: "Transfer Domain From GoDaddy: 6 Steps, ₹969, No Downtime",
         description: "Six steps, 5–7 days, ₹969 at Hostinger — plus the nameserver step that keeps your site and email online.",
-        url: CANONICAL, type: "article", publishedTime: PUBLISHED, modifiedTime: PUBLISHED,
+        url: CANONICAL, type: "article", publishedTime: PUBLISHED, modifiedTime: MODIFIED,
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Transferring a domain away from GoDaddy, step by step" }],
     },
     twitter: {
@@ -60,6 +61,7 @@ const FAQ = [
     { q: "Does transferring a domain cause downtime?", a: "Only in one specific case, and it is the most common one. If your domain still uses GoDaddy's default nameservers (the nsXX.domaincontrol.com pair), those nameservers stop answering queries once the domain leaves, and the site and email go dark until you rebuild the records elsewhere. The fix takes ten minutes: build the DNS zone at your new host first, point the nameservers there, wait 24 hours, then transfer. If the domain already uses Cloudflare or your host's own nameservers, nothing breaks." },
     { q: "How long does a GoDaddy domain transfer take?", a: "Usually five to seven days. ICANN allows the losing registrar up to five days to release the domain, and GoDaddy generally uses that window. You can speed it up by approving the transfer from the GoDaddy side rather than waiting for it to time out and auto-approve." },
     { q: "Can I transfer a domain I just registered?", a: "No. ICANN rules impose a 60-day lock after registration, and also after any change to the registrant's contact details. If you have just bought or just edited the domain, you have to wait out the 60 days — there is no way around this at any registrar." },
+    { q: "Is ICANN removing the 60-day transfer lock?", a: "Eventually, but not yet. On 7 June 2026 the ICANN Board adopted the Transfer Policy Review recommendations, which replace the 60-day post-registration lock with a 30-day (720-hour) lock, drop the separate 60-day lock after a change of registrant, and turn the authorisation code into a one-time Transfer Authorization Code valid for 14 days. As of late 2026 ICANN had not published a compliance date — the GNSO proposed roughly 18 months for implementation — so the current 60-day rules still apply at GoDaddy and every other registrar." },
     { q: "How much does it cost to transfer a domain?", a: "You pay one year of registration at the new registrar's price, and that year is added to your existing expiry rather than replacing it. In India that is ₹969 for a .com at Hostinger, about ₹1,143 once 18% GST is added, against a GoDaddy renewal that typically sits between ₹1,000 and ₹1,400 before tax. Because you get the same twelve months either way, the move pays for itself immediately." },
     { q: "What is an EPP or authorisation code?", a: "A password proving you own the domain, issued by your current registrar. At GoDaddy you request it from the domain settings and it arrives by email. The new registrar asks for it to confirm the transfer is legitimate. It expires, so start the transfer promptly after requesting it." },
     { q: "Will I lose the remaining time on my registration?", a: "No. Transfer adds a year on top of whatever you had left. If your domain expires in eight months and you transfer today, the new expiry is twenty months away. This is the single most misunderstood part of transfers and the reason people wrongly delay." },
@@ -84,7 +86,7 @@ const jsonLd = [
         "@context": "https://schema.org", "@type": "BlogPosting",
         headline: "Transfer Domain From GoDaddy: 6 Steps, ₹969, No Downtime",
         description: "Point nameservers first, turn off privacy, unlock, get the auth code, transfer and approve — with Indian rupee pricing and the timing rules that matter.",
-        image: IMAGE, datePublished: PUBLISHED, dateModified: PUBLISHED,
+        image: IMAGE, datePublished: PUBLISHED, dateModified: MODIFIED,
         author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
         publisher: { "@type": "Person", name: "Mohit Koli", logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" } },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
@@ -180,7 +182,7 @@ export default function TransferDomainFromGoDaddy() {
                             online throughout, provided you do one thing first that most guides never mention.
                         </p>
                         <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-gray-400">
-                            <span>By Mohit Koli</span><span>•</span><span>August 24, 2026</span><span>•</span><span>14 min read</span>
+                            <span>By Mohit Koli</span><span>•</span><span>August 24, 2026</span><span>•</span><span>Updated 23 December 2026</span><span>•</span><span>15 min read</span>
                         </div>
                     </header>
 
@@ -451,6 +453,27 @@ export default function TransferDomainFromGoDaddy() {
                             people are simply refused. There is no coupon, no escalation and no support ticket that
                             reliably removes it. Plan around it instead: if you
                             know you are leaving, do not touch the registrant fields on your way out.
+                        </p>
+                    </section>
+
+                    <section className="mb-12">
+                        <h2 className="text-3xl font-bold text-white mb-4">The 60-day lock is getting shorter — but not yet</h2>
+                        <p className="text-gray-300 leading-8 mb-4">
+                            On <strong className="text-white">7 June 2026</strong> the ICANN Board adopted the Transfer Policy
+                            Review recommendations and told ICANN staff to implement them. When they take effect, three
+                            things in this guide change:
+                        </p>
+                        <ul className="space-y-2 text-gray-300 leading-8 list-disc list-inside mb-4">
+                            <li>The lock after a new registration (or an inbound transfer) drops from 60 days to <strong className="text-white">30 days (720 hours)</strong>.</li>
+                            <li>The separate 60-day lock after a change of registrant details is removed.</li>
+                            <li>The authorisation (EPP) code becomes a one-time <strong className="text-white">Transfer Authorization Code</strong> that expires after 14 days, so you will need to use it promptly.</li>
+                        </ul>
+                        <p className="text-gray-300 leading-8">
+                            The catch: as of late 2026 ICANN had not announced a compliance date. The GNSO proposed an
+                            implementation window of about 18 months, and registrars will roll the changes out on that
+                            schedule. Until ICANN publishes an effective date, every step and every 60-day rule on this
+                            page still applies — if a registrar or blog tells you the 60-day lock is already gone, check
+                            ICANN&apos;s Transfer Policy page first.
                         </p>
                     </section>
 

@@ -71,11 +71,11 @@ const RATINGS: [string, number, string][] = [
 const FAQ = [
     {
         q: "How much does Hostinger cost per month in India in 2026?",
-        a: "On the 48-month term the shared ladder is Single ₹69/mo, Premium ₹139/mo, Unlimited ₹199/mo and Cloud Startup ₹599/mo, all billed upfront for the whole term. KVM VPS starts at ₹599/mo. Every one of those prices is pre-tax: add 18% GST and Single actually bills at about ₹81/mo and Premium at about ₹164/mo. Renewals are far higher — ₹289, ₹449, ₹649 and ₹1,599 respectively.",
+        a: "On the 48-month term the shared ladder is Single ₹69/mo, Premium ₹149/mo, Unlimited ₹249/mo and Cloud Pro ₹599/mo, all billed upfront for the whole term. KVM VPS starts at ₹599/mo. Every one of those prices is pre-tax: add 18% GST and Single actually bills at about ₹81/mo and Premium at about ₹176/mo. Renewals are far higher — ₹289, ₹449, ₹649 and ₹1,599 respectively.",
     },
     {
         q: "Does Hostinger's India price include GST?",
-        a: "No. Every price on Hostinger's Indian pages is shown before tax, and 18% GST is added at checkout. That is why the cart total looks higher than the price you clicked: ₹69/mo becomes roughly ₹81/mo, ₹139 becomes roughly ₹164, and a ₹6,672 four-year Premium term becomes about ₹7,873. Budget with the tax included and there are no surprises at the payment screen.",
+        a: "No. Every price on Hostinger's Indian pages is shown before tax, and 18% GST is added at checkout. That is why the cart total looks higher than the price you clicked: ₹69/mo becomes roughly ₹81/mo, ₹149 becomes roughly ₹176, and a ₹7,152 four-year Premium term becomes about ₹8,439. Budget with the tax included and there are no surprises at the payment screen.",
     },
     {
         q: "Why is Hostinger so cheap?",
@@ -111,7 +111,7 @@ const FAQ = [
     },
     {
         q: "How many websites can I host on Hostinger?",
-        a: "One website on Single, three on Premium, and unlimited on Unlimited and Cloud Startup. The Agency Startup plan allows 100 websites. \"Unlimited\" means no counter in hPanel, not unlimited resources — the inode, CPU and RAM caps still apply across every site on the account, so twenty small sites are fine and three heavy stores may not be.",
+        a: "One website on Single, three on Premium, and unlimited on Unlimited and Cloud Pro. The Agency Startup plan allows 100 websites. \"Unlimited\" means no counter in hPanel, not unlimited resources — the inode, CPU and RAM caps still apply across every site on the account, so twenty small sites are fine and three heavy stores may not be.",
     },
     {
         q: "What is the biggest hidden cost with Hostinger in India?",
@@ -127,7 +127,7 @@ const FAQ = [
     },
     {
         q: "What's the biggest downside of Hostinger?",
-        a: "Renewal pricing. The first-term price is heavily discounted and renewals are much higher — Premium goes from ₹139/mo to ₹449/mo. The fix is simple: buy the longest term (48 months) at the sale price to lock the low rate for years, and set a calendar reminder well before renewal so the decision is yours, not the auto-renew's.",
+        a: "Renewal pricing. The first-term price is heavily discounted and renewals are much higher — Premium goes from ₹149/mo to ₹449/mo. The fix is simple: buy the longest term (48 months) at the sale price to lock the low rate for years, and set a calendar reminder well before renewal so the decision is yours, not the auto-renew's.",
     },
     {
         q: "Is Hostinger good for WordPress?",
@@ -214,7 +214,7 @@ const jsonLd = [
                 },
                 {
                     "@type": "Offer",
-                    name: "Hostinger Cloud Startup (48-month term)",
+                    name: "Hostinger Cloud Pro (48-month term)",
                     price: "599",
                     priceCurrency: "INR",
                     availability: "https://schema.org/InStock",
@@ -232,7 +232,7 @@ const jsonLd = [
             "Fast, genuinely cheap, and the renewal will triple your bill. An honest Hostinger review for India — speed, limits, support, and who should skip it.",
         image: "https://mohitkoli.in/assets/blog/hostinger-review-2026.png",
         datePublished: "2026-07-17T00:00:00.000Z",
-        dateModified: "2026-11-30T00:00:00.000Z",
+        dateModified: "2026-12-23T00:00:00.000Z",
         author: {
             "@type": "Person",
             name: "Mohit Koli",
@@ -287,9 +287,9 @@ const PLAN_CARDS: { name: string; price: string; withCode: string; renews: strin
         href: REFERRAL_URL_HOSTING,
     },
     {
-        name: "Premium — ₹139/mo",
+        name: "Premium — ₹149/mo",
         price: "75% off ₹599/mo, 48-month term",
-        withCode: "₹111.20/mo with the extra 20% applied",
+        withCode: "₹119.20/mo with the extra 20% applied",
         renews: "Renews ₹449/mo",
         specs: "3 websites · 20 GB SSD · weekly backups · free domain year one",
         buyIf: "Buy this if you want two or three sites on one bill — a blog plus a client site, or a business site plus a landing page.",
@@ -297,9 +297,9 @@ const PLAN_CARDS: { name: string; price: string; withCode: string; renews: strin
         href: REFERRAL_URL_HOSTING,
     },
     {
-        name: "Unlimited — ₹199/mo",
+        name: "Unlimited — ₹249/mo",
         price: "64% off ₹699/mo, 48-month term",
-        withCode: "₹159.20/mo with the extra 20% applied",
+        withCode: "₹199.20/mo with the extra 20% applied",
         renews: "Renews ₹649/mo",
         specs: "Unlimited websites · 50 GB NVMe · daily backups",
         buyIf: "Buy this if you run a WooCommerce store or client sites. NVMe and daily backups are the two upgrades that actually change your day.",
@@ -307,13 +307,13 @@ const PLAN_CARDS: { name: string; price: string; withCode: string; renews: strin
         href: REFERRAL_URL_HOSTING,
     },
     {
-        name: "Cloud Startup — ₹599/mo",
+        name: "Cloud Pro — ₹599/mo",
         price: "65% off ₹1,699/mo, 48-month term",
         withCode: "₹479.20/mo with the extra 20% applied",
         renews: "Renews ₹1,599/mo",
         specs: "Unlimited websites · 100 GB NVMe · dedicated resources",
         buyIf: "Buy this if a shared plan has already throttled you, or you are running a catalogue big enough to worry about inodes.",
-        cta: "See Cloud Startup Price →",
+        cta: "See Cloud Pro Price →",
         href: REFERRAL_URL_HOSTING,
     },
     {
@@ -355,7 +355,7 @@ export default function HostingerReview2026() {
                         </ol>
                     </nav>
 
-                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Honest Review · Updated November 30, 2026</p>
+                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Honest Review · Updated December 23, 2026</p>
                     <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
                         Hostinger Review 2026: I Ran Real Client Sites for a Year — Here&apos;s My Honest Verdict
                     </h1>
@@ -366,7 +366,7 @@ export default function HostingerReview2026() {
                     </p>
                     <p className="text-lg text-gray-300 leading-8 mb-3">
                         The short answer: Hostinger in India starts at <strong className="text-white">₹69/mo on the Single plan</strong> (83% off
-                        ₹399) and runs up to ₹599/mo for Cloud Startup, all on the 48-month term with <strong className="text-white">18% GST added
+                        ₹399) and runs up to ₹599/mo for Cloud Pro (formerly Cloud Startup), all on the 48-month term with <strong className="text-white">18% GST added
                         at checkout</strong>. It is fast, it is easy, and it renews at roughly three to four times what you first paid. Everything
                         below is the detail behind those three sentences — including the resource caps and the backup window that no pricing page mentions.
                     </p>
@@ -504,7 +504,7 @@ export default function HostingerReview2026() {
                         <h2 className="text-3xl font-bold text-white mb-4">Hostinger price in India 2026: every plan and what it renews at</h2>
                         <p className="text-gray-300 leading-8 mb-4">
                             Hostinger in India starts at <strong className="text-white">₹69/mo on the Single plan</strong> (83% off ₹399) and tops out
-                            at <strong className="text-white">₹599/mo for Cloud Startup</strong>, all on the 48-month term, with 18% GST added at
+                            at <strong className="text-white">₹599/mo for Cloud Pro</strong>, all on the 48-month term, with 18% GST added at
                             checkout. KVM VPS starts at ₹599/mo and the agency tier starts at ₹2,499/mo on a 24-month term. Every price below is per
                             month, billed upfront for the whole term — that upfront payment is the entire reason the discount exists.
                         </p>
@@ -555,20 +555,20 @@ export default function HostingerReview2026() {
                                     </tr>
                                     <tr className="border-t border-white/10">
                                         <td className="px-4 py-3 text-white font-semibold">Premium</td>
-                                        <td className="px-4 py-3">₹139/mo (₹111.20 with code)</td>
+                                        <td className="px-4 py-3">₹149/mo (₹119.20 with code)</td>
                                         <td className="px-4 py-3">₹449/mo</td>
                                         <td className="px-4 py-3">3 sites · 20 GB SSD</td>
                                         <td className="px-4 py-3">Blogs, portfolios, first sites</td>
                                     </tr>
                                     <tr className="border-t border-white/10">
                                         <td className="px-4 py-3 text-white font-semibold">Unlimited (was Business)</td>
-                                        <td className="px-4 py-3">₹199/mo (₹159.20 with code)</td>
+                                        <td className="px-4 py-3">₹249/mo (₹199.20 with code)</td>
                                         <td className="px-4 py-3">₹649/mo</td>
                                         <td className="px-4 py-3">Unlimited sites · 50 GB NVMe</td>
                                         <td className="px-4 py-3">WooCommerce, client sites (daily backups)</td>
                                     </tr>
                                     <tr className="border-t border-white/10">
-                                        <td className="px-4 py-3 text-white font-semibold">Cloud Startup</td>
+                                        <td className="px-4 py-3 text-white font-semibold">Cloud Pro</td>
                                         <td className="px-4 py-3">₹599/mo (₹479.20 with code)</td>
                                         <td className="px-4 py-3">₹1,599/mo</td>
                                         <td className="px-4 py-3">Unlimited sites · 100 GB NVMe</td>
@@ -628,11 +628,11 @@ export default function HostingerReview2026() {
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">How much does Hostinger actually cost over four years?</h2>
                         <p className="text-gray-300 leading-8 mb-4">
-                            Premium on the 48-month term is <strong className="text-white">₹6,672 before tax — about ₹7,873 once 18% GST is added</strong>
-                            {" "}— for four full years of hosting. That is the number to compare against everything else, not the ₹139 on the button.
+                            Premium on the 48-month term is <strong className="text-white">₹7,152 before tax — about ₹8,439 once 18% GST is added</strong>
+                            {" "}— for four full years of hosting. That is the number to compare against everything else, not the ₹149 on the button.
                         </p>
                         <p className="text-gray-300 leading-8 mb-4">
-                            Now the comparison that makes the decision obvious. That same ₹6,672 buys just under 15 months once Premium hits its
+                            Now the comparison that makes the decision obvious. That same ₹7,152 buys just under 16 months once Premium hits its
                             ₹449/mo renewal rate. And Single at ₹3,312 for 48 months is being sold against a ₹19,152 list price for the same period.
                             The discount is enormous precisely because you are pre-paying four years.
                         </p>
@@ -652,17 +652,17 @@ export default function HostingerReview2026() {
                                         <td className="px-4 py-3">₹13,872 + GST ≈ ₹16,369</td>
                                     </tr>
                                     <tr className="border-t border-white/10">
-                                        <td className="px-4 py-3 text-white font-semibold">Premium (₹139/mo)</td>
-                                        <td className="px-4 py-3">₹6,672 + GST ≈ ₹7,873</td>
+                                        <td className="px-4 py-3 text-white font-semibold">Premium (₹149/mo)</td>
+                                        <td className="px-4 py-3">₹7,152 + GST ≈ ₹8,439</td>
                                         <td className="px-4 py-3">₹21,552 + GST ≈ ₹25,431</td>
                                     </tr>
                                     <tr className="border-t border-white/10">
-                                        <td className="px-4 py-3 text-white font-semibold">Unlimited (₹199/mo)</td>
-                                        <td className="px-4 py-3">₹9,552 + GST ≈ ₹11,271</td>
+                                        <td className="px-4 py-3 text-white font-semibold">Unlimited (₹249/mo)</td>
+                                        <td className="px-4 py-3">₹11,952 + GST ≈ ₹14,103</td>
                                         <td className="px-4 py-3">₹31,152 + GST ≈ ₹36,759</td>
                                     </tr>
                                     <tr className="border-t border-white/10">
-                                        <td className="px-4 py-3 text-white font-semibold">Cloud Startup (₹599/mo)</td>
+                                        <td className="px-4 py-3 text-white font-semibold">Cloud Pro (₹599/mo)</td>
                                         <td className="px-4 py-3">₹28,752 + GST ≈ ₹33,927</td>
                                         <td className="px-4 py-3">₹76,752 + GST ≈ ₹90,567</td>
                                     </tr>
@@ -671,8 +671,8 @@ export default function HostingerReview2026() {
                         </div>
                         <p className="text-gray-300 leading-8 mb-4">
                             Here is the point almost no Indian review makes: <strong className="text-white">every price Hostinger shows an Indian
-                            buyer is pre-GST.</strong> The real monthly outgo on Single is roughly ₹81/mo, not ₹69/mo, and on Premium roughly ₹164/mo,
-                            not ₹139. Nothing dishonest is happening — it is how software is priced in India — but if you budgeted ₹3,312 for four
+                            buyer is pre-GST.</strong> The real monthly outgo on Single is roughly ₹81/mo, not ₹69/mo, and on Premium roughly ₹176/mo,
+                            not ₹149. Nothing dishonest is happening — it is how software is priced in India — but if you budgeted ₹3,312 for four
                             years, the card gets charged closer to ₹3,908.
                         </p>
                         <p className="text-gray-300 leading-8 mb-4">
@@ -688,7 +688,7 @@ export default function HostingerReview2026() {
                         </p>
                         <div className="rounded-2xl border border-emerald-500/25 bg-emerald-500/[0.06] p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
                             <p className="text-sm text-gray-300 leading-7 mb-4 sm:mb-0 max-w-xl">
-                                <strong className="text-white">Prices move.</strong> The ladder above was checked in September 2026 — Hostinger runs
+                                <strong className="text-white">Prices move.</strong> The ladder above was checked on 23 December 2026 — Hostinger runs
                                 seasonal sales that change the intro rate but rarely the renewal rate. Check what is live before you commit to four years.
                             </p>
                             <a
@@ -716,7 +716,7 @@ export default function HostingerReview2026() {
                             After that, two things do the real work, and neither is marketing. Hostinger runs LiteSpeed instead of Apache on its shared
                             stack, and the LiteSpeed Cache plugin is installed automatically on WordPress — a cached page is served from memory rather
                             than rebuilt by PHP on every hit. That is where most of the speed comes from. The second is storage:{" "}
-                            <strong className="text-white">Single and Premium are SSD, Unlimited and Cloud Startup are NVMe.</strong> If you are putting
+                            <strong className="text-white">Single and Premium are SSD, Unlimited and Cloud Pro are NVMe.</strong> If you are putting
                             a real store with a database on it, that difference shows up on every uncached query, so I would start a WooCommerce site
                             on Unlimited and not talk myself down to Premium to save ₹100 a month.
                         </p>
@@ -992,7 +992,7 @@ export default function HostingerReview2026() {
                                     </tr>
                                     <tr className="border-t border-white/10">
                                         <td className="px-4 py-3 text-white font-semibold">Renewal multiple</td>
-                                        <td className="px-4 py-3">Roughly 3-4x (₹139 → ₹449)</td>
+                                        <td className="px-4 py-3">Roughly 3x (₹149 → ₹449)</td>
                                         <td className="px-4 py-3">Every cheap host does this; the only question is how big the jump is and when it lands</td>
                                     </tr>
                                     <tr className="border-t border-white/10">
@@ -1026,7 +1026,7 @@ export default function HostingerReview2026() {
                         <ol className="space-y-4 text-gray-300 leading-7 mb-4 list-decimal list-inside">
                             <li>
                                 <strong className="text-white">18% GST is added on top of every price you see.</strong> ₹69/mo bills at about ₹81/mo, and
-                                a ₹6,672 four-year Premium term lands near ₹7,873. Budget with tax in.
+                                a ₹7,152 four-year Premium term lands near ₹8,439. Budget with tax in.
                             </li>
                             <li>
                                 <strong className="text-white">Choose the India (Mumbai) data centre during setup.</strong> Changing it later means

@@ -17,7 +17,7 @@ const CANONICAL = "https://mohitkoli.in/blog/hostinger-game-server-hosting-india
 const IMAGE = "https://mohitkoli.in/assets/blog/best-vps-hosting-india-2026.png";
 const TITLE = "Minecraft Server Sirf ₹519/mo: Game Panel Ka Poora Hisaab";
 const DESCRIPTION =
-    "Game Panel 1 ₹519.20/mo, Panel 4 par 66% off + extra 20%. Kitne players jhelega, renewal par bill kitna, aur kaunsa plan lena bekaar hai — Nov 2026 verified.";
+    "Game Panel 1 ₹519.20/mo, Panel 4 par 66% off + extra 20%. Kitne players jhelega, renewal par bill kitna, aur kaunsa plan lena bekaar hai — Dec 2026 verified.";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
         description: DESCRIPTION,
         url: CANONICAL,
         type: "article",
-        publishedTime: OFFERS_VERIFIED_ISO,
+        publishedTime: "2026-09-20T00:00:00.000Z",
         modifiedTime: OFFERS_VERIFIED_ISO,
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Hostinger Game Panel plans aur Minecraft server ka price India me" }],
     },
@@ -87,7 +87,7 @@ const PLANS = GAME_PLANS.map((p) => ({ ...PLAN_COPY[p.name], ...p, code: priceWi
 const FAQ = [
     {
         q: "Hostinger par Minecraft server ka price kitna hai India me?",
-        a: "Game Panel 1 ₹649/mo, Game Panel 2 ₹849/mo, Game Panel 4 ₹1,199/mo aur Game Panel 8 ₹2,399/mo hai. Ye 24-month term ka rate hai aur sirf pehli kharid par milta hai. Referral code lagane par yahi ₹519.20, ₹679.20, ₹959.20 aur ₹1,919.20 ho jaate hain. Prices 30 November 2026 ko Hostinger ke India game server page se check kiye gaye, aur GST alag lagta hai.",
+        a: "Game Panel 1 ₹649/mo, Game Panel 2 ₹849/mo, Game Panel 4 ₹1,199/mo aur Game Panel 8 ₹2,399/mo hai. Ye 24-month term ka rate hai aur sirf pehli kharid par milta hai. Referral code lagane par yahi ₹519.20, ₹679.20, ₹959.20 aur ₹1,919.20 ho jaate hain. Prices 23 December 2026 ko Hostinger ke India game server page se check kiye gaye, aur GST alag lagta hai.",
     },
     {
         q: "Kaunsa Game Panel plan kitne players jhel lega?",

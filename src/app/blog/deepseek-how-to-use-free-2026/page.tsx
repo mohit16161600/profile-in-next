@@ -86,7 +86,7 @@ export default function DeepSeekHowToUseFree2026() {
     {
       question: "What is the newest DeepSeek model?",
       answer:
-        "The newest DeepSeek model is DeepSeek-V4.1-Flash, released on 10 September 2026, a 552B-parameter mixture-of-experts model with native image understanding. It follows DeepSeek-V4 (24 April 2026), which made a 1-million-token context the default across DeepSeek's services. Free app users do not choose a model or a mode, because the app's modes were unified in September 2026.",
+        "As of December 2026, the newest DeepSeek model is still DeepSeek-V4.1-Flash, released on 10 September 2026 — DeepSeek has not announced a newer one since. It is a 552B-parameter mixture-of-experts model with native image understanding. It follows DeepSeek-V4 (24 April 2026), which made a 1-million-token context the default across DeepSeek's services. Free app users do not choose a model or a mode, because the app's modes were unified in September 2026.",
     },
   ];
 
@@ -106,7 +106,7 @@ export default function DeepSeekHowToUseFree2026() {
       "Learn how to use DeepSeek free in 2026: sign up, best uses, step-by-step reasoning and tips. A budget-friendly beginner guide to the free DeepSeek AI app.",
     image: "https://mohitkoli.in/assets/blog/deepseek-how-to-use-free-2026.png",
     datePublished: "2026-06-10",
-    dateModified: "2026-09-14",
+    dateModified: "2026-12-23",
     author: {
       "@type": "Person",
       name: "Mohit Koli",
@@ -218,7 +218,7 @@ export default function DeepSeekHowToUseFree2026() {
             <span>•</span>
             <span>June 10, 2026</span>
             <span>•</span>
-            <span>Updated September 14, 2026</span>
+            <span>Updated 23 December 2026</span>
             <span>•</span>
             <span>13 min read</span>
           </div>
@@ -301,7 +301,8 @@ export default function DeepSeekHowToUseFree2026() {
             Then on 10 September 2026 came <strong>DeepSeek-V4.1-Flash</strong>, a 552B-parameter mixture-of-experts
             model with 8B active parameters for input and 16B for output, native image understanding, a context
             window of up to 1 million tokens, and open weights on Hugging Face. DeepSeek says tests by multiple
-            parties put V4.1-Flash ahead of V4-Pro on performance, cost, speed and total runtime.
+            parties put V4.1-Flash ahead of V4-Pro on performance, cost, speed and total runtime. As of December
+            2026, DeepSeek has not announced a newer model, so V4.1-Flash is still the latest.
           </p>
           <p className="text-gray-300 mb-6">
             The good news for beginners: as a free app user you do not pick a model number, and since September
@@ -318,7 +319,8 @@ export default function DeepSeekHowToUseFree2026() {
           </p>
           <p className="text-gray-300 mb-6">
             There is a separate, paid <strong>API</strong> aimed at developers who want to plug DeepSeek into their
-            own apps and run it at scale — but that is a different product. As of September 2026, its main API model{" "}
+            own apps and run it at scale — but that is a different product. Under the pricing DeepSeek set on 10
+            September 2026 (check its pricing page for current rates), its main API model{" "}
             <code>deepseek-flash</code> (DeepSeek-V4.1-Flash) costs $0.15–$0.30 per million input tokens on a cache
             miss, $0.003–$0.006 on a cache hit and $0.60–$1.20 per million output tokens, with off-peak rates at half
             the peak rates (peak hours are 01:00–04:00 and 06:00–10:00 UTC, Monday to Friday). The old{" "}
@@ -517,7 +519,7 @@ export default function DeepSeekHowToUseFree2026() {
                   <td className="p-4 text-sky-300 font-semibold">DeepSeek</td>
                 </tr>
                 <tr>
-                  <td className="p-4 text-gray-300">A broad toolkit (unlimited everyday text chats on GPT-5.6 Luna, web search, limited image creation, voice chats and file uploads)</td>
+                  <td className="p-4 text-gray-300">A broad toolkit (unlimited everyday text chats on GPT-6 Luna, web search, limited image creation, GPT-Live voice chats and file uploads)</td>
                   <td className="p-4 text-violet-300 font-semibold">ChatGPT</td>
                 </tr>
                 <tr>
@@ -533,9 +535,10 @@ export default function DeepSeekHowToUseFree2026() {
           </div>
           <h3 className="text-2xl font-bold mt-8 mb-4">What Changed on the ChatGPT Side in 2026</h3>
           <p className="text-gray-300 mb-6">
-            Since August 2026, ChatGPT Free has given unlimited everyday text chats on GPT-5.6 Luna (the fastest,
-            lowest-cost GPT-5.6 model) plus a Think button for harder questions, along with web search, limited voice
-            chats and limited image generation, now ChatGPT Images 2.5 (launched 8 September 2026 for all tiers). File
+            Since August 2026, ChatGPT Free has given unlimited everyday text chats, and since 8 October 2026 those
+            chats run on GPT-6 Luna, along with web search, limited voice chats (on GPT-Live since Advanced Voice was
+            retired on 11 December 2026) and limited image generation with ChatGPT Images 2.5 (launched 8 September
+            2026 for all tiers). File
             uploads, image generation, deep research and other tools still have usage limits, ads may appear, and
             OpenAI may use chats for training unless you opt out in Data Controls. So DeepSeek&apos;s remaining edge is
             its free 1-million-token context and having no paid consumer tier — not that ChatGPT lacks free reasoning.

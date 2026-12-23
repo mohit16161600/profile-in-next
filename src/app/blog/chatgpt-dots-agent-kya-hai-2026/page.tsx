@@ -10,7 +10,7 @@ const VERIFIED = "4 December 2026";
 
 const TITLE = "ChatGPT Dots Agent Kya Hai — Ab Plus Par Bhi, Sirf Pro Par Nahi";
 const DESCRIPTION =
-    "Dots OpenAI ka always-on agent hai — app band karne ke baad bhi kaam karta rehta hai. 2 December se Plus par aa gaya. Kya kar sakta hai, kya abhi nahi, aur ye normal ChatGPT se kaise alag hai.";
+    "ChatGPT Dots OpenAI ka always-on agent hai — app band ho tab bhi kaam karta hai. 2 December se Plus par. Kya kar sakta hai, kya abhi nahi, ChatGPT se fark.";
 
 export const metadata: Metadata = {
     title: "ChatGPT Dots Agent Kya Hai: Ab Plus Plan Par Bhi",

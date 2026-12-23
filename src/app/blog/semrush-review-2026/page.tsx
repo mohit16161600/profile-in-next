@@ -7,12 +7,12 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/semrush-review-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/semrush-review-2026.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
-const MODIFIED = "2026-09-20T00:00:00.000Z";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
 
 export const metadata: Metadata = {
     // Retargeted to the pricing intent: every query this page earns impressions for is
     // "semrush price/pricing india", not "semrush review".
-    title: "Semrush Price in India 2026: ₹1.6 Lakh a Year After GST",
+    title: "Semrush Price in India 2026: ₹1.5 Lakh a Year After GST",
     description:
         "Nobody quotes the 18% GST or the forex markup. Every Semrush tier in ₹, the $45/user seat trap, and the cheaper tools that do the same job for Indian sites.",
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
@@ -36,24 +36,24 @@ export const metadata: Metadata = {
     ],
     alternates: { canonical: CANONICAL },
     openGraph: {
-        title: "Semrush Price in India 2026: ₹1.6 Lakh a Year After GST",
+        title: "Semrush Price in India 2026: ₹1.5 Lakh a Year After GST",
         description: "Real pricing, the per-seat trap, and whether an Indian blogger should actually buy it.",
         url: CANONICAL, type: "article", publishedTime: PUBLISHED, modifiedTime: MODIFIED,
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Semrush reviewed for Indian users in 2026" }],
     },
     twitter: {
-        card: "summary_large_image", title: "Semrush Price in India 2026: ₹1.6 Lakh a Year After GST",
+        card: "summary_large_image", title: "Semrush Price in India 2026: ₹1.5 Lakh a Year After GST",
         description: "What Semrush costs in rupees, and who should actually pay it.", images: [IMAGE],
     },
 };
 
 const FAQ = [
-    { q: "How much does Semrush cost in India?", a: "Semrush prices in US dollars, not rupees. The entry SEO plan is $139/month, dropping to roughly $117/month on annual billing. At about ₹95-96 per dollar (September 2026) that is roughly ₹13,300/month on monthly billing or ₹11,200/month on annual billing, before your card's forex markup. There is no India-specific pricing tier, and 18% GST is added on top because this is an imported digital service." },
+    { q: "How much does Semrush cost in India?", a: "Semrush prices in US dollars, not rupees. The entry SEO plan is $139/month, dropping to roughly $117/month on annual billing. At about ₹92 per dollar (mid-December 2026) that is roughly ₹12,800/month on monthly billing or ₹10,800/month on annual billing, before your card's forex markup. There is no India-specific pricing tier, and 18% GST is added on top because this is an imported digital service." },
     { q: "Is Semrush worth it for a beginner?", a: "Usually not. If you have fewer than about 20 published posts, the bottleneck is content, not research speed — and Google Search Console gives you your own performance data free. Semrush earns its price once you are publishing regularly and need to know what competitors rank for. Start with Search Console and a cheaper tool." },
     { q: "Does Semrush have a free trial?", a: "Yes. The public site typically offers a 7-day trial, and partner or referral links often carry an extended trial on the paid plans. If you intend to test it, start from a referral link — the longer window costs nothing and gives you time to form a real opinion." },
-    { q: "What is the biggest hidden cost of Semrush?", a: "Per-user seats. The advertised price covers one user; each additional user is $45/month on the entry SEO plan (up to $100/user on the top tiers), so an agency of four pays about $274/month, not $139. If more than one person needs access, price the seats before you compare Semrush against anything else." },
+    { q: "What is the biggest hidden cost of Semrush?", a: "Per-user seats. The advertised price covers one user; each additional user is $45/month on the entry SEO plan (up to $100/user on the top tiers), so an agency of four pays about $274/month (roughly ₹25,200), not $139. If more than one person needs access, price the seats before you compare Semrush against anything else." },
     { q: "Semrush or Ahrefs — which should I buy?", a: "Semrush if you want one subscription covering keyword research, site audit, rank tracking and competitor analysis. Ahrefs if backlink analysis is the main job — its link index remains the deepest. Most people need one, and Semrush covers more ground per rupee." },
-    { q: "What are the best cheaper Semrush alternatives?", a: "Mangools at about $29.90/month on annual billing ($49 monthly) covers keyword research, rank tracking and basic backlinks well enough for a solo blog. SE Ranking at around $103/month on annual billing targets agencies wanting similar features with white-label reporting. Neither matches Semrush's database size, which may or may not matter to you." },
+    { q: "What are the best cheaper Semrush alternatives?", a: "Mangools, with an entry plan listed from roughly $30/month (check mangools.com for the current price), covers keyword research, rank tracking and basic backlinks well enough for a solo blog. SE Ranking targets agencies wanting similar features with white-label reporting at a lower price than Semrush; check its pricing page for current tiers. Neither matches Semrush's database size, which may or may not matter to you." },
     { q: "Can I cancel Semrush anytime?", a: "Monthly plans can be cancelled at any time but are never refunded — Semrush's refund policy says refunds are not available for month-to-month subscriptions. Annual plans get a one-time 7-day money-back guarantee on the initial purchase (card purchases made directly on semrush.com); after that you are locked in for the full twelve months." },
     { q: "Does the $139 plan include AI visibility tracking?", a: "No. The $139 SEO plan covers keyword research, site audit, rank tracking and competitor research. AI Visibility — how your brand appears in Google AI Mode and AI Overviews, ChatGPT, Gemini and Perplexity — is a separate $99/month toolkit, or comes bundled from the $199/month Semrush One Starter plan upward." },
     { q: "Does Semrush work well for Indian keyword data?", a: "Yes for the India database, with the usual caveat that volumes for regional and Hinglish queries are less reliable than for English ones. Cross-check anything surprising against Google Search Console and Keyword Planner before building content around it." },
@@ -62,7 +62,7 @@ const FAQ = [
 const jsonLd = [
     {
         "@context": "https://schema.org", "@type": "BlogPosting",
-        headline: "Semrush Price in India 2026: ₹1.6 Lakh a Year After GST",
+        headline: "Semrush Price in India 2026: ₹1.5 Lakh a Year After GST",
         description: "What Semrush costs, what it does, the per-seat pricing trap and who should actually buy it.",
         image: IMAGE, datePublished: PUBLISHED, dateModified: MODIFIED,
         author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
@@ -107,7 +107,7 @@ export default function SemrushReview() {
                             and the specific point at which it starts paying for itself.
                         </p>
                         <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-gray-400">
-                            <span>By Mohit Koli</span><span>•</span><span>August 24, 2026</span><span>•</span><span>Updated September 13, 2026</span><span>•</span><span>12 min read</span>
+                            <span>By Mohit Koli</span><span>•</span><span>August 24, 2026</span><span>•</span><span>Updated 23 December 2026</span><span>•</span><span>12 min read</span>
                         </div>
                     </header>
 
@@ -117,7 +117,7 @@ export default function SemrushReview() {
 
                     <p className="mb-10 text-sm text-gray-500 border-l-2 border-primary-500/40 pl-4">
                         Contains affiliate links; I may earn a commission at no extra cost to you. Pricing and the
-                        exchange rate checked against Semrush&apos;s published plans in September 2026. This review is based on the product&apos;s
+                        exchange rate checked against Semrush&apos;s published plans on 23 December 2026. This review is based on the product&apos;s
                         documented features and public pricing rather than a long-term paid subscription of my own.
                     </p>
 
@@ -127,7 +127,7 @@ export default function SemrushReview() {
                             Buy Semrush if content is your main acquisition channel and you need to know what
                             competitors rank for. Do <strong className="text-white">not</strong> buy it if you have under
                             20 posts, if you are the only person who will use it and your budget is tight, or if you
-                            mainly need keyword research — Mangools does that for a fifth of the price.
+                            mainly need keyword research — Mangools does that for a fraction of the price.
                         </p>
                     </section>
 
@@ -139,19 +139,20 @@ export default function SemrushReview() {
                                     <tr><th className="p-4 font-semibold">Billing</th><th className="p-4">Price</th><th className="p-4">Approx ₹/mo</th><th className="p-4">Note</th></tr>
                                 </thead>
                                 <tbody className="text-gray-300">
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Monthly</td><td className="p-4">$139/mo</td><td className="p-4">~₹13,300</td><td className="p-4">Entry SEO plan, one seat</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Annual</td><td className="p-4">~$117/mo</td><td className="p-4">~₹11,200</td><td className="p-4">Twelve-month commitment</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Extra seats</td><td className="p-4 text-amber-300">From $45/user/mo</td><td className="p-4">~₹4,300 per user</td><td className="p-4">Up to $100/user on top tiers — the cost most comparisons ignore</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Monthly</td><td className="p-4">$139/mo</td><td className="p-4">~₹12,800</td><td className="p-4">Entry SEO plan, one seat</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Annual</td><td className="p-4">~$117/mo</td><td className="p-4">~₹10,800</td><td className="p-4">Twelve-month commitment</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Extra seats</td><td className="p-4 text-amber-300">From $45/user/mo</td><td className="p-4">~₹4,100 per user</td><td className="p-4">Up to $100/user on top tiers — the cost most comparisons ignore</td></tr>
                                 </tbody>
                             </table>
                         </div>
                         <p className="text-gray-300 leading-8">
-                            Rupee figures are conversions at about ₹95-96 per dollar (September 2026) before your card&apos;s
-                            forex markup — Semrush bills in USD with no Indian pricing tier, so the rupee&apos;s slide has
-                            raised the price by roughly a tenth in a year without Semrush changing a thing. For context,
-                            ₹13,300/month is roughly what two years of{" "}
+                            Rupee figures are conversions at about ₹92 per dollar (mid-December 2026) before your card&apos;s
+                            forex markup — Semrush bills in USD with no Indian pricing tier, so your rupee bill moves with
+                            the exchange rate: the rupee hit about ₹96.8 in late October 2026 before easing to about ₹92 in
+                            mid-December, a swing of roughly 5% in one quarter without Semrush changing a thing. For context,
+                            ₹12,800 — one month of Semrush — is more than four years of Hostinger Premium{" "}
                             <Link href="/blog/hostinger-plans-pricing-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">shared hosting</Link>{" "}
-                            costs. That framing is worth sitting with before you subscribe.
+                            at the ₹149/month 48-month intro price (₹7,152 before GST). That framing is worth sitting with before you subscribe.
                         </p>
                     </section>
 
@@ -161,7 +162,7 @@ export default function SemrushReview() {
                             Every price Semrush advertises is a US dollar price. There is no India tier and no rupee
                             billing. Two things happen on the way to your card that nobody quotes: <strong className="text-white">18% GST</strong>{" "}
                             on imported digital services, and your card&apos;s forex markup. Here is the full ladder as
-                            listed on 20 September 2026, converted at ₹96 per dollar, with the GST column most
+                            checked on 23 December 2026, converted at ₹92 per dollar, with the GST column most
                             comparisons leave out.
                         </p>
                         <div className="overflow-x-auto rounded-2xl border border-white/10 mb-4">
@@ -176,25 +177,25 @@ export default function SemrushReview() {
                                     </tr>
                                 </thead>
                                 <tbody className="text-gray-300">
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">SEO</td><td className="p-4">$139 · ~₹13,344</td><td className="p-4">$117.33 · ~₹11,264</td><td className="p-4 text-amber-300">~₹13,292/mo</td><td className="p-4">5 / 500</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Starter</td><td className="p-4">$199 · ~₹19,104</td><td className="p-4">$165.17 · ~₹15,856</td><td className="p-4 text-amber-300">~₹18,710/mo</td><td className="p-4">5 / 500 + AI visibility</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Pro+</td><td className="p-4">$299 · ~₹28,704</td><td className="p-4">$248.17 · ~₹23,824</td><td className="p-4 text-amber-300">~₹28,112/mo</td><td className="p-4">15 / 1,500</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Advanced</td><td className="p-4" colSpan={3}>No public price — Semrush quotes this tier on request</td><td className="p-4">40 / 5,000</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">SEO</td><td className="p-4">$139 · ~₹12,788</td><td className="p-4">$117.33 · ~₹10,794</td><td className="p-4 text-amber-300">~₹12,737/mo</td><td className="p-4">5 / 500</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Starter</td><td className="p-4">$199 · ~₹18,308</td><td className="p-4">$165.17 · ~₹15,196</td><td className="p-4 text-amber-300">~₹17,931/mo</td><td className="p-4">5 / 500 + AI visibility</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Pro+</td><td className="p-4">$299 · ~₹27,508</td><td className="p-4">$248.17 · ~₹22,832</td><td className="p-4 text-amber-300">~₹26,942/mo</td><td className="p-4">15 / 1,500</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">Advanced</td><td className="p-4">$549 · ~₹50,508</td><td className="p-4">$455.67 · ~₹41,922</td><td className="p-4 text-amber-300">~₹49,468/mo</td><td className="p-4">40 / 5,000</td></tr>
                                 </tbody>
                             </table>
                         </div>
                         <p className="text-gray-300 leading-8 mb-4">
                             So the honest answer to &ldquo;what does Semrush cost in India&rdquo; is not $139. The cheapest
                             real way in is the SEO plan billed annually, and that is{" "}
-                            <strong className="text-white">about ₹1.6 lakh for the first year</strong> once GST is added —
-                            paid upfront, in one go. On monthly billing the same plan runs roughly ₹15,700 a month.
+                            <strong className="text-white">about ₹1.5 lakh for the first year</strong> once GST is added —
+                            paid upfront, in one go. On monthly billing the same plan runs roughly ₹15,100 a month.
                         </p>
                         <div className="rounded-2xl border border-amber-400/30 bg-amber-400/5 p-6">
                             <h3 className="text-lg font-bold text-white mb-2">Three things that change the number</h3>
                             <ul className="space-y-2 text-gray-300 list-disc list-inside">
                                 <li><strong className="text-white">GST is not optional.</strong> Imported digital services attract 18% IGST. If you are GST-registered you can claim it back as input credit, so the effective cost drops to the pre-GST figure. If you are not registered — most solo bloggers and freelancers — you simply pay it.</li>
                                 <li><strong className="text-white">Forex markup stacks on top.</strong> Most Indian credit cards add 2-3.5% on international charges, and some also levy a flat cross-border fee. Check your card&apos;s terms; on the Pro+ annual bill that markup alone is worth several thousand rupees.</li>
-                                <li><strong className="text-white">The rupee rate moves.</strong> These figures use ₹96 per dollar. Semrush does not reprice when the rupee slides, so your bill rises even in a year when Semrush changes nothing.</li>
+                                <li><strong className="text-white">The rupee rate moves.</strong> These figures use ₹92 per dollar. Semrush does not reprice when the rupee slides, so your bill rises even in a year when Semrush changes nothing.</li>
                             </ul>
                         </div>
                     </section>
@@ -202,8 +203,7 @@ export default function SemrushReview() {
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">The plan ladder changed: &ldquo;SEO&rdquo; vs Semrush One</h2>
                         <p className="text-gray-300 leading-8 mb-4">
-                            The old Pro/Guru/Business names are gone from the public pricing page. As of September 2026 it
-                            sells one plain SEO plan and three &ldquo;Semrush One&rdquo; bundles, which Semrush&apos;s
+                            The main pricing page now leads with one plain SEO plan and three &ldquo;Semrush One&rdquo; bundles, which Semrush&apos;s
                             knowledge base describes as the SEO and AI Visibility toolkits in a single subscription:
                         </p>
                         <div className="overflow-x-auto rounded-2xl border border-white/10 mb-4">
@@ -212,10 +212,10 @@ export default function SemrushReview() {
                                     <tr><th className="p-4 font-semibold">Plan</th><th className="p-4">Monthly</th><th className="p-4">Annual (per mo)</th><th className="p-4">Approx ₹/mo</th><th className="p-4">Includes</th></tr>
                                 </thead>
                                 <tbody className="text-gray-300">
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">SEO</td><td className="p-4">$139</td><td className="p-4">$117.33</td><td className="p-4">~₹13,300</td><td className="p-4">5 sites, 500 tracked keywords, one seat, no AI visibility</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">One Starter</td><td className="p-4">$199</td><td className="p-4">$165.17</td><td className="p-4">~₹19,000</td><td className="p-4">Adds AI Visibility, 50 AI prompts tracked daily</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">One Pro+</td><td className="p-4">$299</td><td className="p-4">$248.17</td><td className="p-4">~₹28,600</td><td className="p-4">15 sites, 1,500 keywords, 100 prompts</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">One Advanced</td><td className="p-4">$549</td><td className="p-4">$455.67</td><td className="p-4">~₹52,500</td><td className="p-4">40 sites, 5,000 keywords, 200 prompts</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">SEO</td><td className="p-4">$139</td><td className="p-4">$117.33</td><td className="p-4">~₹12,800</td><td className="p-4">5 sites, 500 tracked keywords, one seat, no AI visibility</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">One Starter</td><td className="p-4">$199</td><td className="p-4">$165.17</td><td className="p-4">~₹18,300</td><td className="p-4">Adds AI Visibility, 50 AI prompts tracked daily</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">One Pro+</td><td className="p-4">$299</td><td className="p-4">$248.17</td><td className="p-4">~₹27,500</td><td className="p-4">15 sites, 1,500 keywords, 100 prompts</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-semibold text-white">One Advanced</td><td className="p-4">$549</td><td className="p-4">$455.67</td><td className="p-4">~₹50,500</td><td className="p-4">40 sites, 5,000 keywords, 200 prompts</td></tr>
                                 </tbody>
                             </table>
                         </div>
@@ -228,7 +228,7 @@ export default function SemrushReview() {
                         </p>
                         <p className="text-gray-300 leading-8">
                             For an Indian blogger the $139 SEO plan is still the one to compare. The $60 jump to Starter —
-                            about ₹19,000/month — only makes sense if AI-answer visibility is a channel you actually measure.
+                            about ₹18,300/month — only makes sense if AI-answer visibility is a channel you actually measure.
                         </p>
                     </section>
 
@@ -274,7 +274,7 @@ export default function SemrushReview() {
                                 additional team member is a paid seat — the pricing page now says it plainly: additional
                                 users start at <strong className="text-white">$45 per user per month</strong> on the entry
                                 plan, rising to $100 per user on the top tiers. An agency reading &ldquo;$139/month&rdquo; and
-                                planning for four people is actually looking at about $274/month, roughly ₹26,000. Account
+                                planning for four people is actually looking at about $274/month, roughly ₹25,200. Account
                                 sharing is against the terms, so this is not something you can quietly work around. Price
                                 the seats first.
                             </p>
@@ -294,7 +294,7 @@ export default function SemrushReview() {
                             Semrush AI-visibility data with Adobe LLM Optimizer for enterprises.
                         </p>
                         <p className="text-gray-300 leading-8">
-                            The practical read: pricing is unchanged so far, but &ldquo;at this time&rdquo; is hedged wording,
+                            The practical read: list pricing was unchanged when checked on 23 December 2026, but &ldquo;at this time&rdquo; is hedged wording,
                             so an annual lock-in carries a little more uncertainty than a year ago — and the direction of
                             travel is enterprise and AI visibility, not cheaper tiers for individuals.
                         </p>
@@ -316,7 +316,7 @@ export default function SemrushReview() {
                             <div className="rounded-2xl border border-red-500/30 bg-red-500/[0.06] p-6">
                                 <h3 className="text-lg font-bold text-white mb-3">Not so good</h3>
                                 <ul className="space-y-2 text-sm text-gray-300 leading-7 list-disc list-inside">
-                                    <li>~₹13,300/mo is a serious cost for a solo blogger</li>
+                                    <li>~₹12,800/mo is a serious cost for a solo blogger</li>
                                     <li>Per-seat pricing escalates fast for teams</li>
                                     <li>USD billing, no Indian tier, forex on every invoice</li>
                                     <li>Backlink index behind Ahrefs</li>
@@ -329,7 +329,7 @@ export default function SemrushReview() {
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">When Semrush starts paying for itself</h2>
                         <p className="text-gray-300 leading-8 mb-4">
-                            There is a reasonably clear line. Semrush is worth ₹13,000/month when:
+                            There is a reasonably clear line. Semrush is worth ₹12,800/month when:
                         </p>
                         <ul className="space-y-3 text-gray-300 leading-8 list-disc list-inside mb-5">
                             <li>Organic search is a channel you actively rely on, not something you hope happens</li>
@@ -380,7 +380,7 @@ export default function SemrushReview() {
 
                     <div className="glass rounded-xl shadow-sm p-6 border border-white/5">
                         <h2 className="text-lg font-bold text-white mb-4">Share this review</h2>
-                        <ShareButtons url={CANONICAL} title="Semrush Price in India 2026: ₹1.6 Lakh a Year After GST" />
+                        <ShareButtons url={CANONICAL} title="Semrush Price in India 2026: ₹1.5 Lakh a Year After GST" />
                     </div>
                     <RelatedPosts slug="semrush-review-2026" />
                 </article>

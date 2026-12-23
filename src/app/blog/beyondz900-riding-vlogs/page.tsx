@@ -31,6 +31,8 @@ export const metadata: Metadata = {
         "motorcycle vlogger india", "helmet camera vlogs",
     ],
     alternates: { canonical: CANONICAL },
+    // Off-topic for a hosting/SEO/AI blog (a motorcycle YouTube channel): kept live, not indexed.
+    robots: { index: false, follow: true },
     openGraph: {
         title: "BeyondZ900 Riding Vlogs: Daily Rides, Road Trips & Why This Channel Is Worth Following",
         description:

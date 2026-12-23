@@ -6,9 +6,11 @@ import RelatedPosts from "@/components/RelatedPosts";
 
 const REFERRAL_URL = "https://www.dynadot.com/?s7f7O16308s7px";
 const CANONICAL = "https://mohitkoli.in/blog/dynadot-review-2026";
-const TITLE = "Dynadot Black Friday 2026: Domains From $1.50, 363 TLDs on Sale";
+const TITLE = "Dynadot Domain Prices 2026: .xyz $2.04, .sbs $1.99 on Sale";
 const DESCRIPTION =
-  "Dynadot's Black Friday sale is live — .xyz and .biz at $1.50, .info $3.99, .tech $6.64, 363 extensions discounted. Every sale price, regular price and end date, read off Dynadot's own sales table on 24 November 2026.";
+  "Dynadot after Black Friday: .xyz $2.04 till May 2027, .tech $6.64 and a $10.99 .com transfer (COMDEC26) till 31 Dec. Renewals and paying from India.";
+const PUBLISHED = "2026-11-24T00:00:00.000Z";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -17,43 +19,67 @@ export const metadata: Metadata = {
   // one explicit PRIMARY term, which the title, H1 and intro are then written around.
   keywords: [
     // PRIMARY
-    "dynadot black friday",
+    "dynadot review",
 
     // SECONDARY — H2s and body
-    "cheapest domain name", "cheap domain registration", "dynadot coupon code",
-    "dynadot sale", "dynadot review", "domain name black friday sale",
-    "cheapest domain registrar 2026", "dynadot renewal price",
+    "dynadot domain price", "dynadot sale", "dynadot coupon code", "dynadot black friday",
+    "cheapest domain name", "cheap domain registration", "cheapest domain registrar 2026",
+    "dynadot renewal price",
 
     // LONG-TAIL — FAQ and specific sections
     "where to buy cheapest domain name",
-    "dynadot black friday coupon code 2026",
-    "is a $1 domain worth it",
+    "dynadot coupon code december 2026",
+    "is a $2 domain worth it",
     "dynadot india payment",
-    "cheapest domain for first year",
+    "is dynadot legit",
   ],
   alternates: { canonical: CANONICAL },
   openGraph: {
     title: TITLE,
     description:
-      "363 extensions discounted, some by 90%. The sale prices, the regular prices they snap back to, and the exact date each offer ends.",
+      "What Dynadot's domains cost now that Black Friday is over — current sale prices with end dates, the live transfer coupon, and the Black Friday table for the record.",
     url: CANONICAL,
     type: "article",
-    images: [{ url: "/assets/blog/dynadot-review-2026.svg", width: 1200, height: 630, alt: "Dynadot Black Friday 2026 sale table showing .xyz at $1.50, .tech at $6.64 and the regular prices they renew at" }],
+    publishedTime: PUBLISHED,
+    modifiedTime: MODIFIED,
+    images: [{ url: "/assets/blog/dynadot-review-2026.svg", width: 1200, height: 630, alt: "Dynadot domain sale prices on 23 December 2026: .sbs $1.99 until 31 March 2027, .xyz $2.04 until 31 May 2027, .tech $6.64 until 31 December 2026" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dynadot Black Friday 2026 — domains from $1.50",
-    description: "363 TLDs on sale with verified prices and end dates, plus what each one renews at afterwards.",
+    title: "Dynadot after Black Friday — .xyz $2.04, .sbs $1.99",
+    description: "Current Dynadot sale prices with end dates, checked 23 December 2026, beside the Black Friday figures.",
     images: ["/assets/blog/dynadot-review-2026.svg"],
   },
 };
 
-const CHECKED = "24 November 2026";
+const CHECKED_BF = "24 November 2026";
+const CHECKED_NOW = "23 December 2026";
 
-// Read straight off Dynadot's own Black Friday sales table (dynadot.com/domain/sales)
-// on the date above, in USD. Columns there are TLD / regular price / sale price / end
-// date. Published reviews disagree with each other and with this table — this is the
-// table, not a review.
+// Read off Dynadot's sales table (dynadot.com/domain/sales) on CHECKED_NOW, USD, first-year
+// registration price. Only the first page of that table was captured, so an extension that is
+// absent here is "not checked", not "not on sale". `bf` is the same extension's price on
+// CHECKED_BF where this page recorded one.
+const NOW = [
+  { tld: ".click", sale: 1.5, ends: "31 Dec 2026", bf: null },
+  { tld: ".lol", sale: 1.54, ends: "25 Aug 2027", bf: 1.54 },
+  { tld: ".sbs", sale: 1.99, ends: "31 Mar 2027", bf: null },
+  { tld: ".xyz", sale: 2.04, ends: "31 May 2027", bf: 1.5 },
+  { tld: ".live", sale: 2.5, ends: "31 Dec 2026", bf: 2.5 },
+  { tld: ".online", sale: 2.5, ends: "31 Dec 2026", bf: 2.5 },
+  { tld: ".blog", sale: 3.5, ends: "30 Apr 2027", bf: 2.0 },
+  { tld: ".cloud", sale: 3.99, ends: "31 Dec 2026", bf: 3.99 },
+  { tld: ".one", sale: 4.5, ends: "31 Dec 2026", bf: null },
+  { tld: ".art", sale: 4.5, ends: "31 Dec 2026", bf: null },
+  { tld: ".tech", sale: 6.64, ends: "31 Dec 2026", bf: 6.64 },
+  { tld: ".org", sale: 7.99, ends: "7 Jan 2027", bf: 7.99 },
+  { tld: ".app", sale: 8.0, ends: "31 Dec 2026", bf: 8.0 },
+  { tld: ".dev", sale: 8.0, ends: "31 Dec 2026", bf: 8.0 },
+  { tld: ".io", sale: 28.89, ends: "31 Dec 2026", bf: 21.4 },
+];
+
+// Black Friday record — read straight off Dynadot's sales table on CHECKED_BF, USD. Columns
+// there were TLD / regular price / sale price / end date. Historical: several of these offers
+// have since ended or changed price.
 const SALE = [
   { tld: ".xyz", regular: 14.45, sale: 1.5, ends: "2 Dec 2026" },
   { tld: ".club", regular: 16.27, sale: 1.5, ends: "6 Dec 2026" },
@@ -70,39 +96,39 @@ const SALE = [
   { tld: ".io", regular: 53.5, sale: 21.4, ends: "30 Nov 2026" },
 ];
 
-// Not on the Black Friday registration list — these are the standing prices, which is
-// itself the point: .com never goes on sale here because it never goes up either.
+// Standing prices on CHECKED_BF — not in the Black Friday registration list then.
 const FLAT = [
-  { tld: ".com", price: 11.62, note: "register, renew and transfer are all the same number" },
-  { tld: ".app", price: 8.0, note: "flat — no sale, no renewal jump" },
-  { tld: ".dev", price: 8.0, note: "flat — no sale, no renewal jump" },
+  { tld: ".com", price: 11.62, note: "register, renew and transfer were all the same number" },
+  { tld: ".app", price: 8.0, note: "same $8.00 in December, now listed in the sales table to 31 Dec" },
+  { tld: ".dev", price: 8.0, note: "same $8.00 in December, now listed in the sales table to 31 Dec" },
 ];
 
-const COUPON = { code: "BFCOM26", what: "domain transfer", price: 10.49, was: 11.62, ends: "1 December 2026, 00:00 UTC" };
+const COUPON = { code: "COMDEC26", what: "domain transfer", price: 10.99, was: 11.62, ends: "31 December 2026, 23:59 UTC" };
+const BF_COUPON = { code: "BFCOM26", price: 10.49, ends: "1 December 2026, 00:00 UTC" };
 
 const usd = (n: number) => "$" + n.toFixed(2);
 const off = (regular: number, sale: number) => Math.round((1 - sale / regular) * 100);
 
 const FAQ = [
   {
-    q: "What is the cheapest domain in Dynadot's Black Friday sale?",
-    a: "Three extensions tie at $1.50 for the first year — .xyz, .club and .biz — with .lol and .lat just behind at $1.54. Checked on Dynadot's own sales table on 24 November 2026. The deepest percentage discount is .xyz and .club at 90% off, and the largest absolute saving is .tech, down from $52.65 to $6.64. All of those are first-year prices; the regular price is what you pay from year two.",
+    q: "What is the cheapest domain at Dynadot right now?",
+    a: "On 23 December 2026 Dynadot's sales table had .click at $1.50 and .lol at $1.54 for the first year, then .sbs at $1.99 and .xyz at $2.04. The .click offer ends on 31 December 2026; .sbs runs to 31 March 2027, .xyz to 31 May 2027 and .lol to 25 August 2027. Those are first-year prices — the regular price applies from year two.",
   },
   {
-    q: "Is there a Dynadot Black Friday coupon code for 2026?",
-    a: "Yes, one that Dynadot features itself: BFCOM26, which brings a domain transfer down to $10.49 from $11.62. It expires on 1 December 2026 at 00:00 UTC. Most 'Dynadot coupon codes' you will find on deal aggregators are expired campaign strings recycled from previous years — this one is listed on Dynadot's own sales page with its expiry printed next to it, which is the only kind worth typing.",
+    q: "Is the Dynadot Black Friday 2026 sale still on?",
+    a: "No. The Black Friday table I read on 24 November 2026 had 363 extensions discounted, with .xyz, .club and .biz at $1.50. Several of the headline offers ended between 30 November and 6 December — .blog and .io on 30 November, .xyz on 2 December, .net on 5 December, .club and .biz on 6 December. Some prices carried on: .tech is still $6.64, .live and .online $2.50, .cloud $3.99 and .org $7.99 on 23 December. .xyz is back up to $2.04 and .blog to $3.50.",
   },
   {
-    q: "How much is a .com at Dynadot in the Black Friday sale?",
-    a: "It is not in the sale, and that is deliberate rather than an oversight. A .com is $11.62 to register, $11.62 to renew and $11.62 to transfer — the same number in all three columns, all year. Extensions that go on sale for $1.50 are the ones that snap back to $14 or $30 at renewal. The .com never drops because it never rises.",
+    q: "Is there a Dynadot coupon code for December 2026?",
+    a: "Yes, one Dynadot features itself: COMDEC26, which brings a domain transfer down to $10.99 from $11.62. It expires on 31 December 2026 at 23:59 UTC. The Black Friday code, BFCOM26, expired on 1 December 2026. Most 'Dynadot coupon codes' on deal aggregators are expired campaign strings recycled from previous years — only codes listed on Dynadot's own sales page with an expiry printed next to them are worth typing.",
   },
   {
-    q: "Is a $1.50 domain actually worth buying?",
-    a: "For a project you will abandon, yes, and it is the correct choice. For anything you intend to keep, do the five-year arithmetic first. A .xyz at $1.50 then renews at $14.45, so five years costs $59.30. A .com at a flat $11.62 costs $58.10 over the same five years — slightly less, on the extension people actually trust. The cheap sticker and the cheap domain are different things.",
+    q: "How much is a .com at Dynadot?",
+    a: "On 24 November 2026 a .com was $11.62 to register, $11.62 to renew and $11.62 to transfer — the same number in all three columns. On 23 December the COMDEC26 transfer coupon was still discounting from that same $11.62. Extensions that go on sale for under $2 are the ones that snap back to $14 or $30 at renewal; the .com does not drop much because it does not rise.",
   },
   {
-    q: "When does the Dynadot Black Friday sale end?",
-    a: "There is no single end date, which is the detail most roundups get wrong. Each extension has its own expiry printed in Dynadot's table: .blog and .io end on 30 November 2026, .xyz on 2 December, .net on 5 December, .club and .biz on 6 December, while .tech, .online, .live, .cloud and .vip run to 31 December 2026 and .org to 7 January 2027. Check the date against the extension you actually want.",
+    q: "Is a $2 domain actually worth buying?",
+    a: "For a project you will abandon, yes, and it is the correct choice. For anything you intend to keep, do the five-year arithmetic first. A .xyz at today's $2.04, renewing at the $14.45 regular price Dynadot listed on 24 November, costs $59.84 over five years. A .com at a flat $11.62 costs $58.10 over the same five years — slightly less, on the extension people actually trust.",
   },
   {
     q: "Can I buy a domain from Dynadot in India?",
@@ -110,11 +136,11 @@ const FAQ = [
   },
   {
     q: "Is Dynadot legit and safe to buy domains from?",
-    a: "Dynadot is an ICANN-accredited registrar and has been operating since 2002. Accreditation means it sells domains directly rather than reselling. The things genuinely worth checking before moving a portfolio anywhere are whether registrar lock and two-factor authentication are available on your account, and what the restore fee is if a domain lapses — Dynadot lists that at $100.92 on .com, which is an expensive way to learn about auto-renew.",
+    a: "Dynadot is an ICANN-accredited registrar and has been operating since 2002. Accreditation means it sells domains directly rather than reselling. The things genuinely worth checking before moving a portfolio anywhere are whether registrar lock and two-factor authentication are available on your account, and what the restore fee is if a domain lapses — on 24 November 2026 Dynadot listed that at $100.92 on .com, which is an expensive way to learn about auto-renew.",
   },
   {
     q: "Does Dynadot put renewals on sale too, or only new registrations?",
-    a: "Both, and this is unusual enough to be worth knowing. The sales page carries three separate tabs — Registration Sales, Transfer Sales and Renewal Sales — so some extensions are discounted on renewal as well as on first registration. Most registrars discount only the first year, because the renewal is where the margin lives. Check the Renewal Sales tab for the extension you already own before you assume there is nothing there.",
+    a: "Both, and this is unusual enough to be worth knowing. The sales page carries separate Registration, Transfer and Renewal sales, so some extensions are discounted on renewal as well as on first registration. Most registrars discount only the first year, because the renewal is where the margin lives. Check the renewal sales for the extension you already own before you assume there is nothing there.",
   },
 ];
 
@@ -125,8 +151,8 @@ const jsonLd = [
     headline: TITLE,
     description: DESCRIPTION,
     image: "https://mohitkoli.in/assets/blog/dynadot-review-2026.svg",
-    datePublished: "2026-11-24T00:00:00.000Z",
-    dateModified: "2026-11-24T00:00:00.000Z",
+    datePublished: PUBLISHED,
+    dateModified: MODIFIED,
     author: {
       "@type": "Person",
       name: "Mohit Koli",
@@ -144,7 +170,7 @@ const jsonLd = [
       logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" },
     },
     mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
-    keywords: "dynadot black friday, cheapest domain name, dynadot coupon code, dynadot sale, dynadot review",
+    keywords: "dynadot review, dynadot domain price, dynadot sale, dynadot coupon code, dynadot black friday, cheapest domain name",
     articleSection: "Domains",
     inLanguage: "en-IN",
   },
@@ -163,7 +189,7 @@ const jsonLd = [
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://mohitkoli.in/" },
       { "@type": "ListItem", position: 2, name: "Blog", item: "https://mohitkoli.in/blog" },
-      { "@type": "ListItem", position: 3, name: "Dynadot Black Friday 2026", item: CANONICAL },
+      { "@type": "ListItem", position: 3, name: "Dynadot Review 2026", item: CANONICAL },
     ],
   },
 ];
@@ -182,11 +208,14 @@ function DealButton({ label }: { label: string }) {
 }
 
 export default function DynadotBlackFriday2026() {
-  const cheapest = SALE.reduce((a, b) => (a.sale <= b.sale ? a : b));
-  const deepest = SALE.reduce((a, b) => (off(a.regular, a.sale) >= off(b.regular, b.sale) ? a : b));
+  const xyzNow = NOW.find((t) => t.tld === ".xyz")!;
+  const techNow = NOW.find((t) => t.tld === ".tech")!;
+  const sbsNow = NOW.find((t) => t.tld === ".sbs")!;
+  const xyzBf = SALE[0];
   const biggestSaving = SALE.reduce((a, b) => (a.regular - a.sale >= b.regular - b.sale ? a : b));
   const com = FLAT[0];
-  const fiveYearXyz = cheapest.sale + cheapest.regular * 4;
+  // Today's first-year price + the regular price recorded on CHECKED_BF (not re-read on CHECKED_NOW).
+  const fiveYearXyz = xyzNow.sale + xyzBf.regular * 4;
   const fiveYearCom = com.price * 5;
 
   return (
@@ -201,28 +230,29 @@ export default function DynadotBlackFriday2026() {
               <li>/</li>
               <li><Link href="/blog" className="hover:text-primary-400">Blog</Link></li>
               <li>/</li>
-              <li className="text-gray-300">Dynadot Black Friday 2026</li>
+              <li className="text-gray-300">Dynadot Review 2026</li>
             </ol>
           </nav>
 
           <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">
-            Domains · Checked {CHECKED}
+            Domains · Updated {CHECKED_NOW}
           </p>
           <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-4">
-            Dynadot Black Friday 2026 — Domains From {usd(cheapest.sale)}, and What Each One Costs Afterwards
+            Dynadot in 2026 — What Domains Cost After Black Friday, and What They Renew At
           </h1>
 
           <p className="text-lg text-gray-300 leading-8 mb-3">
-            If you want a domain name at the lowest price it will be all year, this is the window.
-            Dynadot&apos;s Black Friday and Cyber Monday sale is live with{" "}
-            <strong className="text-white">363 extensions discounted</strong> — {cheapest.tld} and {SALE[1].tld} at{" "}
-            {usd(cheapest.sale)}, {biggestSaving.tld} down from {usd(biggestSaving.regular)} to{" "}
-            {usd(biggestSaving.sale)}. I read every figure on this page off Dynadot&apos;s own sales table on {CHECKED}.
+            Dynadot&apos;s Black Friday sale is over. On {CHECKED_BF} it had{" "}
+            <strong className="text-white">363 extensions discounted</strong>, with .xyz, .club and .biz at{" "}
+            {usd(1.5)}. On {CHECKED_NOW} I went back to the same sales table: {xyzNow.tld} is now{" "}
+            <strong className="text-white">{usd(xyzNow.sale)}</strong> until {xyzNow.ends}, {sbsNow.tld} is{" "}
+            {usd(sbsNow.sale)} until {sbsNow.ends}, and {techNow.tld} is still {usd(techNow.sale)} — but only
+            until {techNow.ends}.
           </p>
           <p className="text-lg text-gray-300 leading-8 mb-3">
-            I have also put the <strong className="text-white">regular price next to every sale price</strong>, plus
-            the exact date each offer expires. No other roundup does that, and it is the difference between a cheap
-            domain and a cheap first year. Both are worth having — they are just not the same purchase.
+            This page shows today&apos;s prices first, each with its own end date, then the Black Friday table as a
+            dated record with the <strong className="text-white">regular price next to every sale price</strong>.
+            That second number is the difference between a cheap domain and a cheap first year.
           </p>
           <p className="text-xs text-gray-500 mb-8 border-l-2 border-white/10 pl-3">
             Disclosure: links to Dynadot on this page are referral links — I earn a commission at no extra cost to
@@ -234,7 +264,7 @@ export default function DynadotBlackFriday2026() {
           <div className="relative w-full aspect-[1200/630] mb-10 rounded-2xl overflow-hidden border border-white/10">
             <Image
               src="/assets/blog/dynadot-review-2026.svg"
-              alt="Dynadot Black Friday 2026 sale: .xyz at $1.50 against a $14.45 regular price, .tech at $6.64 against $52.65"
+              alt="Dynadot domain sale prices on 23 December 2026: .sbs $1.99 until 31 March 2027, .xyz $2.04 until 31 May 2027, .tech $6.64 until 31 December 2026"
               fill
               className="object-contain"
               priority
@@ -245,12 +275,13 @@ export default function DynadotBlackFriday2026() {
           <section className="p-8 bg-primary-500/5 rounded-2xl border border-primary-500/20 mb-12">
             <h2 className="text-2xl font-bold text-white mb-4">The short answer</h2>
             <p className="text-gray-300 leading-8 mb-4">
-              <strong className="text-white">Cheapest first year:</strong> {cheapest.tld}, {SALE[1].tld} and{" "}
-              {SALE[2].tld} at {usd(cheapest.sale)} — {off(deepest.regular, deepest.sale)}% off.{" "}
-              <strong className="text-white">Biggest absolute saving:</strong> {biggestSaving.tld}, down{" "}
-              {usd(biggestSaving.regular - biggestSaving.sale)} to {usd(biggestSaving.sale)}.{" "}
-              <strong className="text-white">Best long-term value:</strong> {com.tld} at a flat {usd(com.price)},
-              which is not in the sale because it never moves.
+              <strong className="text-white">Cheapest long-running offers:</strong> .lol at {usd(1.54)} (to 25 Aug
+              2027), {sbsNow.tld} at {usd(sbsNow.sale)} (to {sbsNow.ends}) and {xyzNow.tld} at {usd(xyzNow.sale)} (to{" "}
+              {xyzNow.ends}).{" "}
+              <strong className="text-white">Ending soonest:</strong> {techNow.tld} at {usd(techNow.sale)}, plus .live,
+              .online and .cloud, all on {techNow.ends}.{" "}
+              <strong className="text-white">Best long-term value:</strong> {com.tld} at a flat {usd(com.price)}, the
+              same to register, renew and transfer.
             </p>
             <p className="text-gray-300 leading-8">
               There is also a live coupon Dynadot publishes itself — <strong className="text-white">{COUPON.code}</strong>,
@@ -258,42 +289,42 @@ export default function DynadotBlackFriday2026() {
             </p>
           </section>
 
-          {/* The sale table */}
+          {/* Current table */}
           <h2 className="text-3xl font-bold text-white mt-16 mb-4">
-            Dynadot Black Friday sale prices — what is actually cheap
+            Dynadot sale prices now ({CHECKED_NOW})
           </h2>
           <p className="text-gray-300 leading-8 mb-6">
-            Sorted by sale price, cheapest first. The regular column is what you pay from year two. The end date is
-            per extension, not per sale — they genuinely differ, and several expire before the others.
+            First-year registration prices from Dynadot&apos;s sales table, sorted cheapest first, with the end date
+            each offer carries. The last column is the same extension&apos;s price on {CHECKED_BF}, where I had one.
+            These are first-year prices; renewal is at the regular rate.
           </p>
           <div className="overflow-x-auto rounded-2xl border border-white/10 mb-4">
             <table className="w-full text-left text-sm">
-              <caption className="sr-only">Dynadot Black Friday 2026 sale prices, regular prices and end dates by extension, checked 24 November 2026</caption>
+              <caption className="sr-only">Dynadot domain sale prices and end dates by extension, checked {CHECKED_NOW}</caption>
               <thead className="bg-white/5 text-gray-300">
                 <tr>
                   <th scope="col" className="p-4 font-semibold">Extension</th>
-                  <th scope="col" className="p-4 font-semibold">Sale price</th>
-                  <th scope="col" className="p-4 font-semibold">Regular</th>
-                  <th scope="col" className="p-4 font-semibold">Off</th>
+                  <th scope="col" className="p-4 font-semibold">Price now</th>
                   <th scope="col" className="p-4 font-semibold">Offer ends</th>
+                  <th scope="col" className="p-4 font-semibold">Black Friday (24 Nov)</th>
                 </tr>
               </thead>
               <tbody className="text-gray-300">
-                {SALE.map((t) => (
+                {NOW.map((t) => (
                   <tr key={t.tld} className="border-t border-white/5">
                     <th scope="row" className="p-4 font-medium text-white">{t.tld}</th>
                     <td className="p-4 text-green-400 font-semibold">{usd(t.sale)}</td>
-                    <td className="p-4">{usd(t.regular)}</td>
-                    <td className="p-4 text-amber-300">{off(t.regular, t.sale)}%</td>
                     <td className="p-4 text-gray-400">{t.ends}</td>
+                    <td className="p-4 text-gray-400">{t.bf === null ? "—" : usd(t.bf)}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
           <p className="text-sm text-gray-500 mb-10">
-            These are the headline extensions from a list of 363. If the one you want is not here, it is almost
-            certainly on Dynadot&apos;s full sales table with its own price and expiry.
+            I captured only the first page of Dynadot&apos;s sales table, so an extension missing here — .biz, .club,
+            .net, .vip — is not checked rather than not on sale. Its current price is on Dynadot&apos;s full sales
+            list with its own expiry.
           </p>
 
           <div className="text-center my-12">
@@ -305,7 +336,7 @@ export default function DynadotBlackFriday2026() {
 
           {/* Coupon */}
           <h2 className="text-3xl font-bold text-white mt-16 mb-4">
-            The one Dynadot coupon code that is actually live
+            The Dynadot coupon code that is actually live
           </h2>
           <div className="p-6 rounded-2xl border border-green-500/25 bg-green-500/[0.06] mb-6">
             <p className="text-gray-300 leading-8">
@@ -315,11 +346,54 @@ export default function DynadotBlackFriday2026() {
             </p>
           </div>
           <p className="text-gray-300 leading-8 mb-12">
-            That one is published by Dynadot on its own sales page with the expiry printed beside it. Almost every
-            other &ldquo;Dynadot coupon&rdquo; you will find is a dead campaign string that a deal aggregator
-            scraped years ago and relabelled for the current year. Those pages do not need the code to work — the
-            click sets their affiliate cookie either way. The test takes five seconds: if the order total does not
-            move when you apply a code, the code is dead.
+            It replaced the Black Friday code, {BF_COUPON.code} ({usd(BF_COUPON.price)} transfers), which expired on{" "}
+            {BF_COUPON.ends}. Both were published by Dynadot on its own sales page with the expiry printed beside
+            them. Almost every other &ldquo;Dynadot coupon&rdquo; you will find is a dead campaign string that a deal
+            aggregator scraped years ago and relabelled for the current year. The test takes five seconds: if the
+            order total does not move when you apply a code, the code is dead.
+          </p>
+
+          {/* Black Friday record */}
+          <h2 className="text-3xl font-bold text-white mt-16 mb-4">
+            Dynadot Black Friday 2026 prices — the record ({CHECKED_BF})
+          </h2>
+          <p className="text-gray-300 leading-8 mb-6">
+            These are the Black Friday prices as I read them. <strong className="text-white">They are not
+            today&apos;s prices</strong> — several offers have ended or changed, so use the table above for what is
+            on today. They are kept here because the regular
+            column is the useful part: it is what each extension costs from year two, and it gives next
+            November&apos;s sale a dated baseline.
+          </p>
+          <div className="overflow-x-auto rounded-2xl border border-white/10 mb-4">
+            <table className="w-full text-left text-sm">
+              <caption className="sr-only">Dynadot Black Friday 2026 sale prices, regular prices and end dates by extension, checked {CHECKED_BF}</caption>
+              <thead className="bg-white/5 text-gray-300">
+                <tr>
+                  <th scope="col" className="p-4 font-semibold">Extension</th>
+                  <th scope="col" className="p-4 font-semibold">Black Friday price</th>
+                  <th scope="col" className="p-4 font-semibold">Regular</th>
+                  <th scope="col" className="p-4 font-semibold">Off</th>
+                  <th scope="col" className="p-4 font-semibold">Offer end date</th>
+                </tr>
+              </thead>
+              <tbody className="text-gray-300">
+                {SALE.map((t) => (
+                  <tr key={t.tld} className="border-t border-white/5">
+                    <th scope="row" className="p-4 font-medium text-white">{t.tld}</th>
+                    <td className="p-4">{usd(t.sale)}</td>
+                    <td className="p-4">{usd(t.regular)}</td>
+                    <td className="p-4 text-amber-300">{off(t.regular, t.sale)}%</td>
+                    <td className="p-4 text-gray-400">{t.ends}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-gray-500 mb-10">
+            For .biz, .club, .net and .vip I have no December figure — what they cost on 24 November is all this
+            page can say. The biggest absolute saving in the Black Friday table was {biggestSaving.tld}, down from{" "}
+            {usd(biggestSaving.regular)} to {usd(biggestSaving.sale)} — a price that is still on until{" "}
+            {techNow.ends}.
           </p>
 
           {/* The honest part */}
@@ -327,16 +401,17 @@ export default function DynadotBlackFriday2026() {
             The part a cheap-domain roundup should tell you
           </h2>
           <p className="text-gray-300 leading-8 mb-4">
-            A {usd(cheapest.sale)} domain is a real price for exactly twelve months. After that {cheapest.tld} renews
-            at {usd(cheapest.regular)} every year, forever. That is not Dynadot doing something to you — the renewal
-            rates on new extensions are set by the registries behind them and look similar wherever you buy.
+            A {usd(xyzNow.sale)} domain is a real price for exactly twelve months. After that {xyzNow.tld} renews at
+            its regular rate — {usd(xyzBf.regular)} a year as Dynadot listed it on {CHECKED_BF}. That is not Dynadot
+            doing something to you — the renewal rates on new extensions are set by the registries behind them and
+            look similar wherever you buy.
           </p>
           <p className="text-gray-300 leading-8 mb-4">
             Run it over five years and the ranking inverts:
           </p>
           <div className="p-6 bg-white/5 rounded-2xl border border-white/10 mb-6">
             <p className="text-gray-300 leading-8 mb-2">
-              {cheapest.tld} — {usd(cheapest.sale)} + four years at {usd(cheapest.regular)} ={" "}
+              {xyzNow.tld} — {usd(xyzNow.sale)} + four years at {usd(xyzBf.regular)} ={" "}
               <strong className="text-white">{usd(fiveYearXyz)}</strong>
             </p>
             <p className="text-gray-300 leading-8">
@@ -345,29 +420,29 @@ export default function DynadotBlackFriday2026() {
             </p>
           </div>
           <p className="text-gray-300 leading-8 mb-12">
-            The {usd(cheapest.sale)} domain is the more expensive one, on the extension people trust less. So the
-            honest advice is split, not single: <strong className="text-white">take the {usd(cheapest.sale)} domain
-            for anything experimental</strong> — a side project, a campaign page, a name you are parking — and
+            The {usd(xyzNow.sale)} domain is the more expensive one, on the extension people trust less. So the
+            honest advice is split, not single: <strong className="text-white">take the cheap extension for anything
+            experimental</strong> — a side project, a campaign page, a name you are parking — and
             <strong className="text-white"> take the flat-priced {com.tld} for anything with your name or your
             business on it.</strong> Both decisions are correct. Mixing them up is what costs money.
           </p>
 
           {/* Flat priced */}
           <h2 className="text-3xl font-bold text-white mt-16 mb-4">
-            The extensions that never go on sale — and why that is good
+            The extensions that were not in the Black Friday sale — and why that is fine
           </h2>
           <p className="text-gray-300 leading-8 mb-6">
-            Three of the most useful extensions are absent from the Black Friday list entirely, because the price is
-            the same every day of the year:
+            Three of the most useful extensions were absent from the Black Friday registration list on {CHECKED_BF},
+            because their price barely moves:
           </p>
           <div className="overflow-x-auto rounded-2xl border border-white/10 mb-6">
             <table className="w-full text-left text-sm">
-              <caption className="sr-only">Dynadot flat-priced extensions, checked 24 November 2026</caption>
+              <caption className="sr-only">Dynadot flat-priced extensions, checked {CHECKED_BF}</caption>
               <thead className="bg-white/5 text-gray-300">
                 <tr>
                   <th scope="col" className="p-4 font-semibold">Extension</th>
-                  <th scope="col" className="p-4 font-semibold">Price, every year</th>
-                  <th scope="col" className="p-4 font-semibold">Why it matters</th>
+                  <th scope="col" className="p-4 font-semibold">Price ({CHECKED_BF})</th>
+                  <th scope="col" className="p-4 font-semibold">Note</th>
                 </tr>
               </thead>
               <tbody className="text-gray-300">
@@ -382,10 +457,11 @@ export default function DynadotBlackFriday2026() {
             </table>
           </div>
           <p className="text-gray-300 leading-8 mb-12">
-            On .com, register, renew and transfer are all {usd(com.price)} — the same number in all three columns.
-            Moving a .com in therefore costs a year of renewal you were going to pay anyway, and adds that year to
-            the existing expiry rather than resetting it. For a domain attached to a business, the renewal price
-            <em> is</em> the price, and the first year is a rounding error. I compared that across registrars in{" "}
+            On .com, register, renew and transfer were all {usd(com.price)} — the same number in all three columns.
+            Moving a .com in therefore costs a year of renewal you were going to pay anyway (less with{" "}
+            {COUPON.code} until {COUPON.ends}), and adds that year to the existing expiry rather than resetting it.
+            For a domain attached to a business, the renewal price <em>is</em> the price, and the first year is a
+            rounding error. I compared that across registrars in{" "}
             <Link href="/blog/best-domain-registrars-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
               five-year cost for the major domain registrars
             </Link>.
@@ -409,14 +485,14 @@ export default function DynadotBlackFriday2026() {
 
           {/* Who for */}
           <h2 className="text-3xl font-bold text-white mt-16 mb-4">
-            Buy in this sale if — and skip it if
+            Buy now if — and skip it if
           </h2>
           <div className="grid gap-4 sm:grid-cols-2 mb-12">
             <div className="p-6 rounded-2xl border border-green-500/25 bg-green-500/[0.06]">
               <h3 className="font-bold text-green-300 mb-3">Worth buying now</h3>
               <ul className="list-disc pl-5 space-y-2 text-gray-300 text-sm">
-                <li>A side project or campaign name — {usd(cheapest.sale)} is as cheap as it gets</li>
-                <li>A .tech or .online you were going to buy anyway, at {off(biggestSaving.regular, biggestSaving.sale)}% off</li>
+                <li>A side project or campaign name — {xyzNow.tld} at {usd(xyzNow.sale)} runs to {xyzNow.ends}</li>
+                <li>A {techNow.tld} you were going to buy anyway, at {usd(techNow.sale)} — before {techNow.ends}</li>
                 <li>A transfer you have been putting off — {COUPON.code} until {COUPON.ends}</li>
                 <li>Multi-year registration, which locks the sale price for longer</li>
               </ul>
@@ -425,15 +501,15 @@ export default function DynadotBlackFriday2026() {
               <h3 className="font-bold text-red-300 mb-3">Skip it</h3>
               <ul className="list-disc pl-5 space-y-2 text-gray-300 text-sm">
                 <li>A business domain — buy the flat {usd(com.price)} .com instead</li>
-                <li>Anything you will keep 5+ years on a {usd(cheapest.sale)} extension</li>
+                <li>Anything you will keep 5+ years on a sub-$3 extension</li>
                 <li>If you need to pay in rupees with zero forex exposure</li>
-                <li>If you cannot name the project yet — the sale repeats every year</li>
+                <li>If you cannot name the project yet — Dynadot&apos;s sale list keeps rotating</li>
               </ul>
             </div>
           </div>
 
           {/* FAQ */}
-          <h2 className="text-3xl font-bold text-white mt-16 mb-6">Dynadot Black Friday 2026 — questions people actually ask</h2>
+          <h2 className="text-3xl font-bold text-white mt-16 mb-6">Dynadot — questions people actually ask</h2>
           <div className="space-y-6 mb-12">
             {FAQ.map((f) => (
               <div key={f.q} className="p-6 bg-white/5 rounded-2xl border border-white/10">
@@ -468,14 +544,16 @@ export default function DynadotBlackFriday2026() {
           <section className="p-8 bg-primary-500/5 rounded-2xl border border-primary-500/20 mb-12">
             <h2 className="text-2xl font-bold text-white mb-4">The verdict</h2>
             <p className="text-gray-300 leading-8 mb-4">
-              This is a genuinely good sale, and Dynadot is unusually honest about it — the regular price sits in
-              the column next to the sale price on its own table, with an expiry date beside each one. Most
-              registrars make you discover the second number a year later, on an invoice.
+              Dynadot is unusually honest about its pricing — the regular price sat in the column next to the sale
+              price on its own Black Friday table, with an expiry date beside each one, and the December table still
+              prints an end date on every offer. Most registrars make you discover the second number a year later, on
+              an invoice.
             </p>
             <p className="text-gray-300 leading-8">
-              So buy the {usd(cheapest.sale)} name for the idea you want to test this weekend. Buy the flat{" "}
+              So buy the {usd(xyzNow.sale)} name for the idea you want to test this weekend. Buy the flat{" "}
               {usd(com.price)} .com for the thing you are building for real. And whatever you buy, turn auto-renew
-              on — the restore fee after a lapse is {usd(100.92)}, which is more than a decade of renewals.
+              on — the restore fee after a lapse was {usd(100.92)} on .com when I checked, which is more than a
+              decade of renewals.
             </p>
           </section>
 

@@ -12,10 +12,12 @@ export default function Blog1() {
                     efficient, and accessible to developers of all skill levels.
                 </p>
                 <p className="text-gray-300 mb-6 leading-relaxed">
-                    The Stack Overflow 2025 Developer Survey (the latest published edition) found that 84% of
-                    developers use or plan to use AI tools, up from 76% in 2024, and 51% of professional
-                    developers use them daily. Yet 46% distrust the accuracy of AI output versus 33% who trust
-                    it, and 14.1% use AI agents daily. On productivity, METR&apos;s randomised trial (10 July
+                    The Stack Overflow 2025 Developer Survey found that 84% of developers use or plan to use AI
+                    tools, up from 76% in 2024, and 51% of professional developers use them daily. Yet 46%
+                    distrust the accuracy of AI output versus 33% who trust it, and 14.1% use AI agents daily.
+                    The 2026 edition (published 6 October 2026, over 30,000 respondents) shows how quickly agents
+                    caught on: 66% use coding assistants or agents, 26% run automated agent workflows, and only
+                    17% use no AI tools at all. On productivity, METR&apos;s randomised trial (10 July
                     2025) found experienced open-source developers took 19% longer with early-2025 AI tools,
                     even though they believed they were 20% faster. Its 24 February 2026 update estimated an 18%
                     speedup for returning developers and 4% for new ones, but with confidence intervals that
@@ -31,7 +33,7 @@ export default function Blog1() {
                 <h2 className="text-3xl font-bold text-gray-100 mb-6">Top AI Coding Tools Revolutionizing
                     Development in 2026</h2>
                 <p className="text-gray-300 mb-4 leading-relaxed">
-                    The AI coding tools developers actually use in September 2026 are GitHub Copilot, OpenAI
+                    The AI coding tools developers actually use in December 2026 are GitHub Copilot, OpenAI
                     Codex, Claude Code, Cursor and Google Antigravity.
                 </p>
 
@@ -52,7 +54,8 @@ export default function Blog1() {
                 <p className="text-gray-300 mb-4 leading-relaxed">
                     OpenAI Codex is now an AI coding agent rather than the original code-completion API. It runs
                     in the terminal through the open-source Codex CLI, in IDE extensions, in the ChatGPT desktop
-                    app and in the cloud, uses the GPT-5.6 model family, and is included with ChatGPT Free, Go,
+                    app and in the cloud, has run on OpenAI&apos;s GPT-6 models since September 2026 (the default
+                    has changed more than once, so run /model in the CLI to see yours), and is included with ChatGPT Free, Go,
                     Plus, Pro, Business, Edu and Enterprise plans, with Free limited to quick coding tasks.
                 </p>
 
@@ -62,7 +65,8 @@ export default function Blog1() {
                     terminal, VS Code, JetBrains, a desktop app, the web (claude.ai/code), GitHub Actions,
                     GitLab CI/CD, Slack and Chrome. It is configured with CLAUDE.md, skills, hooks and MCP,
                     requires a Claude subscription or Anthropic Console account, and runs on Sonnet 5 ($2/$10
-                    per MTok), Opus 5 ($5/$25) and Fable 5.1 ($10/$50), all with 1M-token context.
+                    per MTok), Opus 5.5 ($4/$20, released 22 September 2026 at a 20% lower price than Opus 5)
+                    and Fable 5.1 ($10/$50), all with 1M-token context.
                 </p>
 
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">4. Cursor</h3>
@@ -187,6 +191,15 @@ export default function Blog1() {
                     <li>14 August: SpaceX completed its acquisition of Cursor, which says it gains access to &quot;the largest fleet of GPUs in the world&quot;.</li>
                     <li>10 September: OpenAI launched the Agents API in public beta, with a managed Codex harness, durable sessions, MCP server support and OpenAI-hosted or self-provided sandboxes.</li>
                     <li>10 September: Cursor began rolling out Projects in beta, where a coordinator agent plans and delegates long-running work to subagents.</li>
+                </ul>
+
+                <h3 className="text-2xl font-semibold text-gray-100 mb-4">What Changed in Late 2026</h3>
+                <ul className="list-disc list-inside text-gray-300 space-y-2 mb-6">
+                    <li>22 September: Anthropic released Claude Opus 5.5 at $4/$20 per million tokens, which it says performs close to Fable 5.1 on most work.</li>
+                    <li>6 October: Stack Overflow published its 2026 Developer Survey, with 26% of respondents already running automated agent workflows.</li>
+                    <li>7 October: GPT-6 became the default model across ChatGPT (Sol on paid plans, Luna on Free and Go).</li>
+                    <li>30 November: OpenAI shut down its no-code Agent Builder, pointing developers to the Agents SDK and Agents API.</li>
+                    <li>Google&apos;s Gemini 4 Carbon arrived with a /swarm preview in Google Antigravity that coordinates a team of agents from one prompt.</li>
                 </ul>
 
                 <h3 className="text-2xl font-semibold text-gray-100 mb-4">Emerging Trends to Watch:</h3>

@@ -2,15 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import HostingerCta from "@/components/HostingerCta";
-import { VPS_PLANS } from "@/data/hostinger-vps";
+import { VPS_PLANS, VM_PLANS, VM_VERIFIED, VPS_REFERRAL_URL } from "@/data/hostinger-vps";
 import { REF, inr, offWithCode, priceWithCode } from "@/data/hostinger-offers";
 import RelatedPosts from "@/components/RelatedPosts";
 
 const CANONICAL = "https://mohitkoli.in/blog/hostinger-n8n-hosting-india-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/best-vps-hosting-india-2026.png";
-const TITLE = "Hostinger n8n Hosting India: VPS Price aur Setup Guide";
+const TITLE = "Hostinger n8n Price India: ₹499 Mein Unlimited Workflows";
 const DESCRIPTION =
-    "Hostinger VPS par n8n kaise host karein? KVM 1 aur KVM 2 ka kharcha, template selection, webhook test aur backup ki checklist Hinglish mein.";
+    "Hostinger n8n ab VM 1 ₹499/mo se (renewal ₹799), ya KVM 1 ₹599 par. Dono ka 24 mahine ka bill, template, webhook test aur kaunsa plan lein.";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -24,7 +24,8 @@ export const metadata: Metadata = {
         // SECONDARY — H2s and body
         "n8n self hosted vps", "n8n kaise host kare", "n8n hosting price india", "sasta n8n hosting",
         "self hosted n8n india", "n8n vps india 2026", "ai automation hosting india",
-        "n8n queue mode hosting",
+        "n8n queue mode hosting", "hostinger vps n8n pricing", "hostinger n8n vps plan",
+        "hostinger vps n8n coupon code", "hostinger vps n8n tutorial",
 
         // LONG-TAIL — FAQ and specific sections
         "n8n vs make vs zapier",
@@ -39,7 +40,7 @@ export const metadata: Metadata = {
         url: CANONICAL,
         type: "article",
         publishedTime: "2026-09-20T00:00:00.000Z",
-        modifiedTime: "2026-12-18T00:00:00.000Z",
+        modifiedTime: "2026-12-23T00:00:00.000Z",
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Hostinger VPS par self-hosted n8n ka price India me" }],
     },
     twitter: {
@@ -78,7 +79,15 @@ const PLANS = VPS_PLANS.map((p) => ({ ...PLAN_COPY[p.name], ...p, code: priceWit
 const FAQ = [
     {
         q: "Hostinger par n8n host karne ka kitna kharcha aata hai?",
-        a: "n8n ke liye alag se koi paisa nahi lagta — Hostinger ke har KVM VPS plan me self-hosted n8n included hai. Aap sirf VPS ka paisa dete hain: KVM 1 ₹599/mo, KVM 2 ₹799/mo, KVM 4 ₹1,099/mo aur KVM 8 ₹2,199/mo. Referral code lagane par KVM 1 ₹479.20/mo par aa jaata hai. VPS prices 18 December 2026 ko verify kiye gaye, GST alag hai.",
+        a: "n8n ke liye alag se koi paisa nahi lagta — aap sirf server ka paisa dete hain, aur Hostinger ab do raaste deta hai. Self-hosted n8n page par VM plans: VM 1 ₹499/mo, VM 2 ₹649, VM 3 ₹849, VM 4 ₹999 (23 December 2026). Ya general KVM VPS par n8n template: KVM 1 ₹599/mo, KVM 2 ₹799, KVM 4 ₹1,099, KVM 8 ₹2,199 — referral code se KVM 1 ₹479.20/mo. Sab 24 mahine ke term par, GST alag.",
+    },
+    {
+        q: "Hostinger n8n VM plan aur KVM VPS mein kya fark hai?",
+        a: "VM 1 (₹499) aur KVM 1 (₹599) dono mein 1 vCPU aur 4 GB RAM hai; KVM mein disk 50 GB hai, VM mein 40 GB. VM 2 mein 6 GB RAM hai, KVM 2 mein 8 GB. Renewal VM par kam hai (VM 1 ₹799 vs KVM 1 ₹999). Sirf n8n chalana hai to VM sasta padta hai; n8n ke saath website ya database bhi chalana hai to KVM.",
+    },
+    {
+        q: "Hostinger n8n coupon code kya hai?",
+        a: "Hostinger ka koi alag n8n coupon nahi hai. MOHITKOLI referral code KVM VPS par sale price par extra 20% deta hai. VM plans par ye lagta hai ya nahi, 23 December 2026 tak main confirm nahi kar paaya — checkout par code daal kar dekh lein. Renewal par koi code kaam nahi karta.",
     },
     {
         q: "Self-hosted n8n me execution ke hisaab se paisa lagta hai?",
@@ -86,7 +95,7 @@ const FAQ = [
     },
     {
         q: "Kaunsa VPS plan n8n ke liye lena chahiye?",
-        a: "Seekhne aur chhote workflows ke liye KVM 1 kaafi hai. Client ka kaam ya 20-40 workflows chalane hain to KVM 2 lein — Hostinger khud isko small-to-medium business ke liye ideal batata hai (2 vCPU, 8 GB RAM, 100 GB NVMe). Queue mode chalana hai jahan worker alag process me chalte hain, to KVM 4 se shuru karein.",
+        a: "Sirf n8n chalana hai to sabse sasta VM 1 (₹499/mo, 4 GB RAM) hai, aur 24x7 kaam ke liye VM 2 (₹649/mo, 6 GB RAM). KVM chahiye to: seekhne aur chhote workflows ke liye KVM 1 kaafi hai. Client ka kaam ya 20-40 workflows chalane hain to KVM 2 lein — Hostinger khud isko small-to-medium business ke liye ideal batata hai (2 vCPU, 8 GB RAM, 100 GB NVMe). Queue mode chalana hai jahan worker alag process me chalte hain, to KVM 4 se shuru karein.",
     },
     {
         q: "Install karna mushkil hai kya?",
@@ -102,11 +111,11 @@ const FAQ = [
     },
     {
         q: "Server maintain kaun karega?",
-        a: "Aap. Ye unmanaged VPS hai — OS updates, n8n version upgrade, backup verify karna sab aapki zimmedari hai. Hostinger malware scanner, firewall management, weekly backups aur snapshots deta hai, jisse kaam aasan ho jaata hai, par server ki sehat aapke haath me hai. Ye seedha bol dena zaroori hai: agar Linux bilkul nahi aata to pehle thoda seekh lein.",
+        a: "KVM VPS par aap. Ye unmanaged VPS hai — OS updates, n8n version upgrade, backup verify karna sab aapki zimmedari hai. Hostinger malware scanner, firewall management, weekly backups aur snapshots deta hai, jisse kaam aasan ho jaata hai, par server ki sehat aapke haath me hai. Ye seedha bol dena zaroori hai: agar Linux bilkul nahi aata to pehle thoda seekh lein.",
     },
     {
         q: "Renewal par kitna badhega?",
-        a: "KVM 1 ₹599 se ₹999/mo, KVM 2 ₹799 se ₹1,199, KVM 4 ₹1,099 se ₹2,399 aur KVM 8 ₹2,199 se ₹4,399. KVM 4 ka bill doguna se bhi zyada ho jaata hai. Renewal par koi coupon ya referral discount nahi chalta.",
+        a: "VM plans: VM 1 ₹499 se ₹799/mo, VM 2 ₹649 se ₹1,099, VM 3 ₹849 se ₹1,399, VM 4 ₹999 se ₹1,699. KVM plans: KVM 1 ₹599 se ₹999/mo, KVM 2 ₹799 se ₹1,199, KVM 4 ₹1,099 se ₹2,399 aur KVM 8 ₹2,199 se ₹4,399. Renewal par koi coupon ya referral discount nahi chalta.",
     },
     {
         q: "Data India me rahega?",
@@ -128,7 +137,7 @@ const jsonLd = [
         // Real publish date. It must not track the offers constant — re-checking a price
         // is not republishing, and bumping it told Google this was a 30 November post.
         datePublished: "2026-09-20T00:00:00.000Z",
-        dateModified: "2026-12-18T00:00:00.000Z",
+        dateModified: "2026-12-23T00:00:00.000Z",
         author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
         publisher: { "@type": "Person", name: "Mohit Koli", logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" } },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
@@ -149,6 +158,7 @@ const jsonLd = [
 
 export default function HostingerN8n() {
     const entry = PLANS[0];
+    const vm1 = VM_PLANS[0];
 
     return (
         <>
@@ -165,7 +175,7 @@ export default function HostingerN8n() {
 
                     <header className="mb-10">
                         <p className="text-sm font-semibold uppercase tracking-wider text-primary-400 mb-3">
-                            AI Automation · India · Updated 18 December 2026
+                            AI Automation · India · Updated 23 December 2026
                         </p>
                         <h1 className="text-4xl sm:text-5xl font-bold text-white leading-tight mb-4">{TITLE}</h1>
                         <p className="text-lg text-gray-300 leading-8">
@@ -178,12 +188,15 @@ export default function HostingerN8n() {
                     <section className="mb-12 rounded-2xl border border-white/10 bg-white/5 p-6">
                         <h2 className="text-2xl font-bold text-white mb-4">30 second ka jawab</h2>
                         <p className="mb-4 text-gray-300 leading-8">
+                            Hostinger ke self-hosted n8n page par ab <strong className="text-white">{vm1.name} {inr(vm1.sale)}/mo</strong> se plan
+                            shuru hote hain — 24 mahine ka bill {inr(vm1.termTotal)}, renewal {inr(vm1.renewal)}/mo.{" "}
                             <a className="underline" href="https://www.hostinger.com/in/vps-hosting">KVM 1 ka 24 mahine ka bill</a> ₹14,376 hai,
-                            renewal ₹23,976. KVM 2 ke liye pehla bill ₹19,176 hai. Ye GST aur optional discount se pehle ke totals hain.
+                            renewal ₹23,976. Ye GST aur optional discount se pehle ke totals hain ({VM_VERIFIED}).
                         </p>
                         <ul className="space-y-3 text-gray-300 list-disc list-inside leading-8">
-                            <li><strong className="text-white">n8n ka alag paisa nahi lagta</strong> — Hostinger ke har KVM VPS plan me included hai.</li>
-                            <li><strong className="text-white">Sabse sasta shuruaat:</strong> {entry.name} — {inr(entry.sale)}/mo, code ke saath <strong className="text-white">{entry.code}/mo</strong> ({entry.codeOff}% off regular {inr(entry.regular)} se).</li>
+                            <li><strong className="text-white">n8n ka alag paisa nahi lagta</strong> — VM plans aur har KVM VPS plan dono par chalta hai.</li>
+                            <li><strong className="text-white">Sabse sasta:</strong> {vm1.name} — {inr(vm1.sale)}/mo ({vm1.off}% off {inr(vm1.regular)} se), 1 vCPU, 4 GB RAM, 40 GB NVMe.</li>
+                            <li><strong className="text-white">KVM ka raasta:</strong> {entry.name} — {inr(entry.sale)}/mo, code ke saath <strong className="text-white">{entry.code}/mo</strong> ({entry.codeOff}% off regular {inr(entry.regular)} se).</li>
                             <li><strong className="text-white">Serious kaam ke liye:</strong> KVM 2 — 2 vCPU, 8 GB RAM, Hostinger khud isko small-to-medium business ke liye ideal kehta hai.</li>
                             <li><strong className="text-white">Install ready hai:</strong> teen template milte hain — simple n8n, queue mode wala, aur 100+ ready workflows wala.</li>
                             <li><strong className="text-amber-300">Catch:</strong> server unmanaged hai. Updates aur backups aapko dekhne padenge.</li>
@@ -191,7 +204,36 @@ export default function HostingerN8n() {
                     </section>
 
                     <section className="mb-12">
-                        <h2 className="text-3xl font-bold text-white mb-6">Kaunsa plan — n8n ke hisaab se</h2>
+                        <h2 className="text-3xl font-bold text-white mb-3">Hostinger n8n VM plans — ₹499 se</h2>
+                        <p className="text-gray-400 mb-6">hostinger.com/in/self-hosted-n8n, {VM_VERIFIED}. 24 mahine ka term, bina GST.</p>
+                        <div className="overflow-x-auto rounded-2xl border border-white/10">
+                            <table className="w-full text-left text-sm text-gray-300">
+                                <thead className="bg-white/5 text-white">
+                                    <tr><th className="p-4">Plan</th><th className="p-4">Price /mo</th><th className="p-4">24 mahine ka bill</th><th className="p-4">Renewal /mo</th><th className="p-4">vCPU / RAM / disk</th></tr>
+                                </thead>
+                                <tbody>
+                                    {VM_PLANS.map((p) => (
+                                        <tr key={p.name} className="border-t border-white/10">
+                                            <td className="p-4 font-semibold text-white">{p.name}</td>
+                                            <td className="p-4">{inr(p.sale)} <span className="text-gray-500 line-through">{inr(p.regular)}</span></td>
+                                            <td className="p-4">{inr(p.termTotal)}</td>
+                                            <td className="p-4 text-amber-300/90">{inr(p.renewal)}</td>
+                                            <td className="p-4">{p.vcpu} / {p.ramGb} GB / {p.diskGb} GB</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                        <p className="mt-4 text-gray-300 leading-8">
+                            Hostinger in plans ko “microVM” kehta hai aur unlimited workflows, unlimited concurrent executions aur community
+                            nodes likhta hai. Wahi plan OpenClaw aur Hermes Agent ke liye bhi bikta hai —{" "}
+                            <Link href="/blog/hostinger-openclaw-hermes-agent-price-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">OpenClaw aur Hermes Agent ka price</Link>.
+                            Sirf n8n chalana hai to VM 1 ya VM 2 kaafi hai. n8n ke saath website ya database bhi chahiye to neeche ke KVM plans dekhein.
+                        </p>
+                    </section>
+
+                    <section className="mb-12">
+                        <h2 className="text-3xl font-bold text-white mb-6">KVM VPS plan — n8n ke hisaab se</h2>
                         <div className="grid gap-5 sm:grid-cols-2">
                             {PLANS.map((p) => (
                                 <div
@@ -230,9 +272,13 @@ export default function HostingerN8n() {
                     <HostingerCta
                         href={REF.n8n}
                         heading="n8n wale VPS par extra 20%"
-                        sub="Checkout par code daalne se sale price par aur 20% kat jaata hai. KVM 1 ₹599 se ₹479.20, KVM 4 ₹1,099 se ₹879.20 — n8n dono me included."
-                        buttonLabel="n8n VPS plans dekhein"
+                        sub="Ye link Hostinger ke self-hosted n8n page par khulta hai (VM 1 ₹499/mo se). KVM VPS par code se sale price par aur 20% kat jaata hai — KVM 1 ₹599 se ₹479.20. VM plans par code checkout par try karein."
+                        buttonLabel="n8n plans dekhein"
                     />
+                    <p className="-mt-8 mb-12 text-center text-sm text-gray-400">
+                        KVM VPS chahiye?{" "}
+                        <a href={VPS_REFERRAL_URL} target="_blank" rel="nofollow sponsored noopener" className="underline">KVM plans yahan dekhein</a>.
+                    </p>
 
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">Teen template — kaunsa chunein</h2>
@@ -318,6 +364,7 @@ export default function HostingerN8n() {
                     <section className="mb-12">
                         <h2 className="text-2xl font-bold text-white mb-4">Related reading</h2>
                         <ul className="space-y-2 text-gray-300 list-disc list-inside">
+                            <li><Link href="/blog/hostinger-openclaw-hermes-agent-price-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger OpenClaw aur Hermes Agent price</Link> — wahi VM plans, AI agent ke liye.</li>
                             <li><Link href="/blog/hostinger-kvm-vps-plans-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger KVM VPS plans</Link> — wahi plans, poori specs aur renewal ka hisaab.</li>
                             <li><Link href="/blog/hostinger-vps-review-hindi-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger VPS ki poori kundali</Link> — Hinglish me, kaunsa plan lein aur kaunsa nahi.</li>
                             <li><Link href="/blog/hostinger-game-server-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Game server plans</Link> — wahi hardware, game panel ke saath.</li>

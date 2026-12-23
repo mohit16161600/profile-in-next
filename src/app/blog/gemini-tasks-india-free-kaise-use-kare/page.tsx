@@ -10,7 +10,7 @@ const VERIFIED = "4 December 2026";
 
 const TITLE = "Gemini Tasks India Me Free Ho Gaya — Roz Ke Kaam Ab Gemini Ko De Dijiye";
 const DESCRIPTION =
-    "Google ne 17 November 2026 ko Tasks in Gemini India me bina kisi shulk ke khol diya. Ye kya hai, India me kya milta hai, aur US me jo do cheezein extra hain wo yahan kyun nahi.";
+    "Google ne 17 November 2026 ko Tasks in Gemini India me free khol diya. Ye kya hai, India me kya milta hai, aur US ki do extra cheezein yahan kyun nahi hain.";
 
 export const metadata: Metadata = {
     title: "Gemini Tasks India Me Free: Kaise Use Kare",

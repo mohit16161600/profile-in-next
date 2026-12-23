@@ -12,7 +12,7 @@ const REFERRAL_URL = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
 
 const TITLE = "Hostinger Ke 8 AI Agent Products — Kaunsa Kis Kaam Ka, Saaf Saaf";
 const DESCRIPTION =
-    "Hostinger Agent, Hermes Agent, OpenClaw, Agentic Mail, n8n, Paperclip — naam itne hain ki kuch samajh nahi aata. Aathon ka asli kaam, aur kaunsa aapko lena hi nahi chahiye.";
+    "Hostinger ke 8 AI agent products — Hostinger Agent, Hermes, OpenClaw, Agentic Mail, n8n, Paperclip. Aathon ka asli kaam aur kaunsa aapko lena hi nahi chahiye.";
 
 export const metadata: Metadata = {
     title: "Hostinger Ke 8 AI Agent Products: Kaunsa Kis Kaam Ka",

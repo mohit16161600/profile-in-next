@@ -11,7 +11,7 @@ const baseUrl = 'https://mohitkoli.in';
 // learned to distrust our lastmod signal. Accurate, stable dates fix that.
 const SECTION_PAGES_UPDATED = '2026-10-16'; // profile, services, projects
 const LEGAL_PAGES_UPDATED = '2026-01-21';   // privacy-policy, terms — rarely change
-const TOOLS_UPDATED = '2026-09-03';          // /tools/* — bump when a tool's data or logic changes
+const TOOLS_UPDATED = '2026-12-23';         // /tools/* — bump when a tool's data or logic changes
 
 const DAY_MS = 1000 * 60 * 60 * 24;
 const toDay = (value: number | Date) => new Date(value).toISOString().split('T')[0];
@@ -25,7 +25,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     );
     const feedLastMod = toDay(newestPostTime);
 
-    const blogPosts: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => {
+    // Noindexed in its route file (off-topic); keep it out of the sitemap too.
+    const NOINDEX_SLUGS = new Set(['beyondz900-riding-vlogs']);
+
+    const blogPosts: MetadataRoute.Sitemap = BLOG_POSTS.filter((post) => !NOINDEX_SLUGS.has(post.slug)).map((post) => {
         const published = postDateUtc(post.date);
         const ageInDays = Math.max(0, (Date.now() - published.getTime()) / DAY_MS);
         const changeFrequency = ageInDays < 30 ? 'weekly' : ageInDays < 180 ? 'monthly' : 'yearly';
@@ -42,11 +45,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     const staticRoutes: MetadataRoute.Sitemap = [
         { url: baseUrl, lastModified: feedLastMod, changeFrequency: 'weekly', priority: 1.0 },
-        { url: `${baseUrl}/profile`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.9 },
+        { url: `${baseUrl}/profile`, lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.9 },
         { url: `${baseUrl}/services`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.9 },
-        { url: `${baseUrl}/services/app-deployment`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
         { url: `${baseUrl}/blog`, lastModified: feedLastMod, changeFrequency: 'weekly', priority: 0.9 },
-        { url: `${baseUrl}/projects/sheopals-crm`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.6 },
         { url: `${baseUrl}/tools/hosting-cost-calculator`, lastModified: TOOLS_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
         { url: `${baseUrl}/privacy-policy`, lastModified: LEGAL_PAGES_UPDATED, changeFrequency: 'yearly', priority: 0.3 },
         { url: `${baseUrl}/affiliate-disclosure`, lastModified: '2026-12-14', changeFrequency: 'yearly', priority: 0.3 },
@@ -57,5 +58,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // /lander/* (11 templated service pages) and /developer-in/* (10 city pages that are
     // 47% identical to each other). AdSense rejected the site for "low value content", and
     // these 23 URLs were 20% of the sitemap. The routes still render for direct visitors.
+    // Also dropped and noindexed on 23 Dec 2026: /services/app-deployment and
+    // /projects/sheopals-crm (under 200 words each) and the off-topic beyondz900 post.
     return [...staticRoutes, ...blogPosts];
 }

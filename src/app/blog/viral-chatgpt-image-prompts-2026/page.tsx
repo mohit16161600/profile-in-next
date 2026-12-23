@@ -99,6 +99,11 @@ export default function ViralChatGPTImagePrompts2026() {
         "Because polished AI output has become instantly recognisable, and recognisable means scroll-past. The anti-AI look deliberately adds film grain, flash blowout, slight motion blur and imperfect framing so an image reads as a real photo someone took. It is the fastest-growing prompt style of 2026 for exactly that reason.",
     },
     {
+      question: "Is there a newer ChatGPT image model than Images 2.5?",
+      answer:
+        "Not as of December 2026. ChatGPT Images 2.5, released on 8 September 2026, is still the current image model on every plan, including free. Custom GPTs were retired on 11 December 2026, so run these prompts in a normal ChatGPT chat rather than through an image-generator GPT.",
+    },
+    {
       question: "How many images can I generate per day?",
       answer:
         "OpenAI does not publish a fixed public number and the caps move with demand, so treat any specific figure you read as unverified. Free accounts hit limits fastest, and paid tiers get more headroom. If generations start failing or queueing, you have reached your cap — waiting for the window to reset is the only fix.",
@@ -124,7 +129,7 @@ export default function ViralChatGPTImagePrompts2026() {
       "Copy 50 viral ChatGPT image prompts for 2026 — memory caricature, pet-to-human, anti-AI film look and double-exposure edits. Free copy-paste list. Beginner-friendly formula + free prompt list.",
     image: "https://mohitkoli.in/assets/blog/viral-chatgpt-image-prompts-2026.png",
     datePublished: "2026-06-16",
-    dateModified: "2026-06-16",
+    dateModified: "2026-12-23",
     author: {
       "@type": "Person",
       name: "Mohit Koli",
@@ -235,6 +240,8 @@ export default function ViralChatGPTImagePrompts2026() {
             <span>By Mohit Koli</span>
             <span>•</span>
             <span>June 16, 2026</span>
+            <span>•</span>
+            <span>Updated 23 December 2026</span>
             <span>•</span>
             <span>14 min read</span>
           </div>
@@ -840,6 +847,15 @@ export default function ViralChatGPTImagePrompts2026() {
             the person in your reference photo looking like themselves more reliably, and it holds
             onto earlier instructions when you refine an image over several turns. OpenAI also says
             generation is up to 50% faster than Images 2.0.
+          </p>
+          <p className="text-gray-300 mb-4">
+            <strong className="text-white">Status, December 2026:</strong> Images 2.5 is still the
+            current ChatGPT image model — OpenAI has not released a newer one since September. Two
+            Images 2.5 extras help with the prompts on this page: ready-made Templates (Images &gt;
+            Templates) and, on mobile, a Sketch tool (type @ and select Sketch) that turns a rough
+            drawing into an image. One more change: custom GPTs were retired on 11 December 2026, so
+            if you used an &quot;image generator&quot; GPT, paste these prompts into a normal chat instead
+            — they work the same there.
           </p>
           <div className="bg-cyan-500/10 border border-cyan-400/30 rounded-2xl p-5 mb-10">
             <p className="text-cyan-300 font-bold mb-2">Quick tip</p>

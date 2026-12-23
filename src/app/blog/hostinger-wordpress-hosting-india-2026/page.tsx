@@ -14,7 +14,7 @@ const CART_UNLIMITED_48 = "https://www.hostinger.com/in/cart?product=hosting%3Ah
 const CART_CLOUD_48 = "https://www.hostinger.com/in/cart?product=hosting%3Ahostinger_cloud_startup&period=48&referral_type=cart_link&REFERRALCODE=mohitkoli&referral_id=01a06612-907a-715a-826c-c2ae423f3289";
 const CANONICAL = "https://mohitkoli.in/blog/hostinger-wordpress-hosting-india-2026";
 
-const TITLE = "Hostinger WordPress India: ₹111/mo, Renews at ₹449";
+const TITLE = "Hostinger WordPress India: ₹119/mo, Renews at ₹449";
 const DESCRIPTION =
     "Premium handles a normal blog; WooCommerce it does not. Hostinger WordPress hosting India — PHP-worker limits per plan, real renewals, free migration.";
 
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         // SUPPORTING / semantic
         "hostinger object cache wordpress", "hostinger wordpress staging", "hostinger wordpress ttfb india",
         "hostinger yearly plan price", "hostinger monthly plan wordpress",
-        "hostinger cloud startup wordpress", "hostinger wordpress multisite",
+        "hostinger cloud pro wordpress", "hostinger wordpress multisite",
     ],
     alternates: { canonical: CANONICAL },
     openGraph: {
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     },
 };
 
-// Sale prices verified on hostinger.com/in/wordpress-hosting, 7 September 2026.
+// Sale prices verified on hostinger.com/in/wordpress-hosting, 23 December 2026.
 // Resource limits from Hostinger's own "Parameters and limits of hosting plans" support doc.
 const PLANS = [
     {
@@ -73,7 +73,7 @@ const PLANS = [
         off: "83% off ₹399",
         renew: "₹289/mo",
         verdict: "Runs one WordPress blog properly — and deliberately nothing more.",
-        specs: ["1 website", "10 GB SSD", "1 free mailbox", "Weekly backups", "20 PHP workers · 1 GB RAM · 1 core"],
+        specs: ["1 website", "10 GB SSD", "Free domain · no free mailbox", "Weekly backups", "20 PHP workers · 1 GB RAM · 1 core"],
         body: "The cheapest real WordPress plan Hostinger sells in India. One site, 10 GB of SSD and 20 PHP workers is genuinely enough for a text-and-images blog that is still finding its audience. What you give up matters though: no object cache, no staging, daily backups are not an option, and the one-website cap is hard — the moment you want a second project you are paying to upgrade, not paying to add.",
         cta: "Check Single Price",
         href: CART_SINGLE_48,
@@ -81,7 +81,7 @@ const PLANS = [
     },
     {
         name: "Premium",
-        price: "₹139/mo",
+        price: "₹149/mo",
         off: "75% off ₹599",
         renew: "₹449/mo",
         verdict: "The default blog pick, and the plan most readers of this page should buy.",
@@ -93,25 +93,25 @@ const PLANS = [
     },
     {
         name: "Unlimited",
-        price: "₹199/mo",
+        price: "₹249/mo",
         off: "64% off ₹699",
         renew: "₹649/mo",
         verdict: "The one to buy the moment the site earns money — this is the plan Hostinger renamed from Business in July 2026.",
         specs: ["Unlimited websites", "50 GB NVMe", "Unlimited mailboxes per site", "Daily + on-demand backups", "60 PHP workers · 3 GB RAM · 2 cores"],
-        body: "If you searched for the Hostinger Business plan and could not find it, this is it — same tier, new name since July 2026, and half the internet still calls it Business. The ₹60/mo over Premium buys four specific things: NVMe instead of SSD, daily instead of weekly backups, one-click staging, and object cache. It also doubles the CPU cores and raises the MySQL query timeout from 60 to 120 seconds, which is the limit that actually kills slow WooCommerce reports.",
+        body: "If you searched for the Hostinger Business plan and could not find it, this is it — same tier, new name since July 2026, and half the internet still calls it Business. The ₹100/mo over Premium buys four specific things: NVMe instead of SSD, daily instead of weekly backups, one-click staging, and object cache. It also doubles the CPU cores and raises the MySQL query timeout from 60 to 120 seconds, which is the limit that actually kills slow WooCommerce reports.",
         cta: "Check Unlimited Price",
         href: CART_UNLIMITED_48,
         tone: "border-emerald-500/30 bg-emerald-500/[0.06]",
     },
     {
-        name: "Cloud Startup",
+        name: "Cloud Pro",
         price: "₹599/mo",
         off: "65% off ₹1,699",
         renew: "₹1,599/mo",
         verdict: "For WooCommerce with steady daily orders, or any site where the shared tiers keep hitting their ceiling.",
         specs: ["Unlimited websites", "100 GB NVMe", "Unlimited mailboxes per site", "Daily + on-demand backups", "100 PHP workers · 4 GB RAM · 4 cores"],
         body: "The jump from Unlimited is not marketing: 100 PHP workers instead of 60, four cores instead of two, 2,000,000 inodes instead of 600,000, and a MySQL query timeout of 1,800 seconds instead of 120. That last number is why big stores and LMS sites live here — long-running admin queries simply stop being killed mid-flight. It is also the point where you should genuinely compare a VPS instead of assuming shared is cheaper.",
-        cta: "Check Cloud Startup Price",
+        cta: "Check Cloud Pro Price",
         href: CART_CLOUD_48,
         tone: "border-white/10 bg-white/[0.03]",
     },
@@ -124,15 +124,15 @@ const FAQ = [
     },
     {
         q: "Which Hostinger plan should I buy for WordPress?",
-        a: "For a normal blog, Premium (₹139/mo on the 48-month term) is enough: 3 websites, 20 GB SSD, 40 PHP workers, free domain year one and weekly backups. Buy Unlimited — the plan formerly called Business — at ₹199/mo once the site earns money, because NVMe storage, daily backups, object cache and staging are cheap insurance. WooCommerce stores should treat Unlimited as the floor, not the upgrade.",
+        a: "For a normal blog, Premium (₹149/mo on the 48-month term) is enough: 3 websites, 20 GB SSD, 40 PHP workers, free domain year one and weekly backups. Buy Unlimited — the plan formerly called Business — at ₹249/mo once the site earns money, because NVMe storage, daily backups, object cache and staging are cheap insurance. WooCommerce stores should treat Unlimited as the floor, not the upgrade.",
     },
     {
         q: "How much does Hostinger WordPress hosting cost in India?",
-        a: "On the current sale it runs ₹69/mo (Single), ₹139/mo (Premium), ₹199/mo (Unlimited) and ₹599/mo (Cloud Startup) on the 48-month term. Those are per-month figures on a term billed in one upfront payment, so Premium is about ₹6,672 before tax and roughly ₹7,873 after 18% GST. Renewals are the real cost: ₹289, ₹449, ₹649 and ₹1,599 per month respectively.",
+        a: "On the current sale it runs ₹69/mo (Single), ₹149/mo (Premium), ₹249/mo (Unlimited) and ₹599/mo (Cloud Pro, formerly Cloud Startup) on the 48-month term. Those are per-month figures on a term billed in one upfront payment, so Premium is about ₹7,152 before tax and roughly ₹8,439 after 18% GST. Renewals are the real cost: ₹289, ₹449, ₹649 and ₹1,599 per month respectively.",
     },
     {
-        q: "Is 18% GST included in Hostinger's ₹139/mo price?",
-        a: "No. The advertised ₹139/mo is the pre-tax price; 18% GST is added once you enter an Indian billing address at checkout, so the four-year Premium term goes from ₹6,672 to roughly ₹7,873. Budget about 1.18x whatever the cart first shows you. If you enter a GSTIN, Hostinger issues a tax invoice — talk to your accountant about claiming that GST back as input credit.",
+        q: "Is 18% GST included in Hostinger's ₹149/mo price?",
+        a: "No. The advertised ₹149/mo is the pre-tax price; 18% GST is added once you enter an Indian billing address at checkout, so the four-year Premium term goes from ₹7,152 to roughly ₹8,439. Budget about 1.18x whatever the cart first shows you. If you enter a GSTIN, Hostinger issues a tax invoice — talk to your accountant about claiming that GST back as input credit.",
     },
     {
         q: "Can the ₹69/mo Hostinger Single plan run a WordPress blog?",
@@ -148,7 +148,7 @@ const FAQ = [
     },
     {
         q: "Is Hostinger's managed WordPress hosting different from its shared hosting?",
-        a: "They are the same product. The web hosting and WordPress hosting pages sell identical Single, Premium, Unlimited and Cloud Startup plans at identical prices — there is no separate WordPress tier and no WordPress price premium. What the WordPress label adds is automation on top of shared hosting: auto-updates with version pinning, LiteSpeed and LSCache pre-wired, auto-renewing SSL and a malware scanner.",
+        a: "They are the same product. The web hosting and WordPress hosting pages sell identical Single, Premium, Unlimited and Cloud Pro plans at identical prices — there is no separate WordPress tier and no WordPress price premium. What the WordPress label adds is automation on top of shared hosting: auto-updates with version pinning, LiteSpeed and LSCache pre-wired, auto-renewing SSL and a malware scanner.",
     },
     {
         q: "How long does Hostinger's free WordPress migration take?",
@@ -160,7 +160,7 @@ const FAQ = [
     },
     {
         q: "Which Hostinger plan should a WooCommerce store use?",
-        a: "Unlimited (formerly Business) is the floor. Cart and checkout pages bypass page cache by design, so every shopper consumes a PHP worker and writes to the database — Unlimited's 60 workers, NVMe disks, daily backups and 120-second MySQL query limit all matter there. For steady daily orders move to Cloud Startup, which raises that to 100 workers, four cores and a 1,800-second query limit.",
+        a: "Unlimited (formerly Business) is the floor. Cart and checkout pages bypass page cache by design, so every shopper consumes a PHP worker and writes to the database — Unlimited's 60 workers, NVMe disks, daily backups and 120-second MySQL query limit all matter there. For steady daily orders move to Cloud Pro, which raises that to 100 workers, four cores and a 1,800-second query limit.",
     },
     {
         q: "Does Hostinger include object caching (LSMCD) for WordPress?",
@@ -188,7 +188,7 @@ const FAQ = [
     },
     {
         q: "What are the real limitations of Hostinger for WordPress?",
-        a: "Four honest ones: renewal pricing roughly triples after your term, support is general hosting support rather than WordPress specialists and there is no phone line, daily backups on Unlimited are only retained for seven days, and shared PHP-worker limits mean membership sites, LMS platforms and busy stores outgrow these plans. The upgrade path — Cloud Startup, then KVM VPS — lives in the same hPanel account.",
+        a: "Four honest ones: renewal pricing roughly triples after your term, support is general hosting support rather than WordPress specialists and there is no phone line, daily backups on Unlimited are only retained for seven days, and shared PHP-worker limits mean membership sites, LMS platforms and busy stores outgrow these plans. The upgrade path — Cloud Pro, then KVM VPS — lives in the same hPanel account.",
     },
 ];
 
@@ -200,7 +200,7 @@ const jsonLd = [
         description: DESCRIPTION,
         image: "https://mohitkoli.in/assets/blog/hostinger-wordpress-hosting-india-2026.png",
         datePublished: "2026-08-09T00:00:00.000Z",
-        dateModified: "2026-11-30T00:00:00.000Z",
+        dateModified: "2026-12-23T00:00:00.000Z",
         author: {
             "@type": "Person",
             name: "Mohit Koli",
@@ -236,7 +236,7 @@ const jsonLd = [
         "@type": "Product",
         name: "Hostinger WordPress Hosting (India)",
         description:
-            "Hostinger shared WordPress hosting sold in India — Single, Premium, Unlimited and Cloud Startup — priced per month on the 48-month term, before 18% GST.",
+            "Hostinger shared WordPress hosting sold in India — Single, Premium, Unlimited and Cloud Pro — priced per month on the 48-month term, before 18% GST.",
         image: "https://mohitkoli.in/assets/blog/hostinger-wordpress-hosting-india-2026.png",
         brand: { "@type": "Brand", name: "Hostinger" },
         category: "WordPress Hosting",
@@ -282,7 +282,7 @@ const jsonLd = [
                 },
                 {
                     "@type": "Offer",
-                    name: "Hostinger Cloud Startup — WordPress hosting India",
+                    name: "Hostinger Cloud Pro — WordPress hosting India",
                     price: "599",
                     priceCurrency: "INR",
                     priceValidUntil: "2026-12-31",
@@ -297,7 +297,7 @@ const jsonLd = [
             name: "Hostinger WordPress hosting in India — a developer's review",
             datePublished: "2026-09-07",
             reviewBody:
-                "Hostinger is shared hosting with genuine WordPress automation layered on top, priced far below dedicated managed WordPress hosts. LiteSpeed with LSCache, a Mumbai data centre, free unlimited migrations and WP-CLI, SSH and Git make it a strong pick for blogs and small WooCommerce stores. The trade-offs are real: renewal prices roughly triple, support is general hosting support with no phone line, daily backups are retained for only seven days, and shared PHP-worker limits mean membership, LMS and busy stores need Cloud Startup or a KVM VPS.",
+                "Hostinger is shared hosting with genuine WordPress automation layered on top, priced far below dedicated managed WordPress hosts. LiteSpeed with LSCache, a Mumbai data centre, free unlimited migrations and WP-CLI, SSH and Git make it a strong pick for blogs and small WooCommerce stores. The trade-offs are real: renewal prices roughly triple, support is general hosting support with no phone line, daily backups are retained for only seven days, and shared PHP-worker limits mean membership, LMS and busy stores need Cloud Pro or a KVM VPS.",
             author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile" },
             reviewRating: { "@type": "Rating", ratingValue: "4.5", bestRating: "5", worstRating: "1" },
         },
@@ -330,7 +330,7 @@ export default function HostingerWordpressHosting() {
                         </ol>
                     </nav>
 
-                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">WordPress Guide · Updated November 30, 2026</p>
+                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">WordPress Guide · Updated December 23, 2026</p>
                     <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
                         Hostinger WordPress Hosting in India (2026): A Developer&apos;s Real Review
                     </h1>
@@ -344,14 +344,14 @@ export default function HostingerWordpressHosting() {
                     </p>
                     <p className="text-xs text-gray-500 mb-8 border-l-2 border-white/10 pl-3">
                         Disclosure: links use my referral code — you get an extra discount, I earn a small commission at no extra cost to you.
-                        Prices checked September 7, 2026 on Hostinger&apos;s India site; sales rotate, verify at checkout.
+                        Prices checked December 23, 2026 on Hostinger&apos;s India site; sales rotate, verify at checkout.
                     </p>
 
                     {/* Early CTA — the first affiliate link used to sit most of the way down
                         the page, which is no use to a reader who already knows what they want. */}
                     <div className="mb-10 rounded-2xl border border-emerald-500/25 bg-emerald-500/[0.06] p-5 sm:flex sm:items-center sm:justify-between sm:gap-6">
                         <div className="mb-4 sm:mb-0">
-                            <p className="font-semibold text-white leading-6">Just want the answer? Premium at ₹111.20/mo runs WordPress fine</p>
+                            <p className="font-semibold text-white leading-6">Just want the answer? Premium at ₹119.20/mo runs WordPress fine</p>
                             <p className="mt-1 text-sm text-gray-400 leading-6">Free domain for a year · free SSL · free migration if you are moving a site across · GST added at checkout</p>
                         </div>
                         <a
@@ -360,7 +360,7 @@ export default function HostingerWordpressHosting() {
                             rel="nofollow sponsored noopener"
                             className="inline-block shrink-0 bg-gradient-to-r from-purple-600 to-indigo-500 hover:from-purple-500 hover:to-indigo-400 text-white font-bold px-6 py-3 rounded-xl transition-all shadow-lg shadow-purple-900/30 hover:scale-[1.02] whitespace-nowrap"
                         >
-                            Get Premium — ₹111.20/mo →
+                            Get Premium — ₹119.20/mo →
                         </a>
                     </div>
 
@@ -379,20 +379,20 @@ export default function HostingerWordpressHosting() {
                         <h2 className="text-2xl font-bold text-white mb-3">The 30-second answer</h2>
                         <ul className="space-y-2 text-gray-300 leading-7">
                             <li>✅ <strong className="text-white">Yes for:</strong> blogs, portfolios, business sites, small WooCommerce — best value WP hosting in the Indian budget band, and there is now a Mumbai data centre.</li>
-                            <li>💰 <strong className="text-white">Prices:</strong> Single ₹69/mo · Premium ₹139/mo · Unlimited ₹199/mo · Cloud Startup ₹599/mo, all on the 48-month term and all <em>before</em> 18% GST.</li>
+                            <li>💰 <strong className="text-white">Prices:</strong> Single ₹69/mo · Premium ₹149/mo · Unlimited ₹249/mo · Cloud Pro (formerly Cloud Startup) ₹599/mo, all on the 48-month term and all <em>before</em> 18% GST.</li>
                             <li>⚡ <strong className="text-white">Speed:</strong> EXPERTE&apos;s six-week test measured 0.305s TTFB and a 0.46s Largest Contentful Paint — the fastest LCP of the 14 hosts it tested.</li>
-                            <li>📊 <strong className="text-white">Plan pick:</strong> blog → Premium · money site or store → Unlimited (the plan formerly called Business) · steady daily orders → Cloud Startup.</li>
+                            <li>📊 <strong className="text-white">Plan pick:</strong> blog → Premium · money site or store → Unlimited (the plan formerly called Business) · steady daily orders → Cloud Pro.</li>
                             <li>⚠️ <strong className="text-white">Not for:</strong> membership sites, LMS platforms and anything where logged-in users bypass page cache — those burn PHP workers and belong on Cloud or a VPS.</li>
                         </ul>
                     </section>
 
                     {/* Every plan, priced */}
                     <section className="mb-12">
-                        <h2 className="text-3xl font-bold text-white mb-4">Every Hostinger WordPress plan in India, priced (September 2026)</h2>
+                        <h2 className="text-3xl font-bold text-white mb-4">Every Hostinger WordPress plan in India, priced (December 2026)</h2>
                         <p className="text-gray-300 leading-8 mb-6">
                             There is no separate &ldquo;WordPress plan&rdquo; to buy — these four shared plans are what Hostinger
                             sells on both its web hosting and WordPress hosting pages, at the same prices. Every figure below is
-                            the sale price on the 48-month term, checked on Hostinger&apos;s India site on 7 September 2026, and
+                            the sale price on the 48-month term, checked on Hostinger&apos;s India site on 23 December 2026, and
                             every one of them is before GST. The renewal number matters more than the sale number, so it is on
                             every card.
                         </p>
@@ -423,7 +423,7 @@ export default function HostingerWordpressHosting() {
                             ))}
                         </div>
                         <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.03] p-5">
-                            <h3 className="font-semibold text-white mb-2">Past Cloud Startup? The VPS line is the next rung</h3>
+                            <h3 className="font-semibold text-white mb-2">Past Cloud Pro? The VPS line is the next rung</h3>
                             <p className="text-sm text-gray-300 leading-7">
                                 When a store outgrows shared hosting entirely, Hostinger&apos;s KVM VPS plans run on AMD EPYC
                                 hardware with NVMe storage on every tier: KVM 1 at ₹599/mo (1 vCPU, 4 GB RAM, 50 GB NVMe),
@@ -450,7 +450,7 @@ export default function HostingerWordpressHosting() {
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">What you actually pay at checkout: 48 months upfront plus 18% GST</h2>
                         <p className="text-gray-300 leading-8 mb-4">
-                            The ₹139/mo on the pricing page is not what leaves your bank account. Hostinger bills the entire
+                            The ₹149/mo on the pricing page is not what leaves your bank account. Hostinger bills the entire
                             48-month term in a single upfront payment, and 18% GST is added once you enter an Indian billing
                             address — so the real number is roughly 1.18× the term total. Almost nobody writing about Hostinger
                             in India lays this out, and it is the single most common checkout surprise I get asked about.
@@ -469,9 +469,9 @@ export default function HostingerWordpressHosting() {
                                 <tbody className="text-gray-300">
                                     {[
                                         ["Single", "₹69/mo", "₹3,312", "~₹3,908", "₹289/mo"],
-                                        ["Premium", "₹139/mo", "₹6,672", "~₹7,873", "₹449/mo"],
-                                        ["Unlimited (was Business)", "₹199/mo", "₹9,552", "~₹11,271", "₹649/mo"],
-                                        ["Cloud Startup", "₹599/mo", "₹28,752", "~₹33,927", "₹1,599/mo"],
+                                        ["Premium", "₹149/mo", "₹7,152", "~₹8,439", "₹449/mo"],
+                                        ["Unlimited (was Business)", "₹249/mo", "₹11,952", "~₹14,103", "₹649/mo"],
+                                        ["Cloud Pro", "₹599/mo", "₹28,752", "~₹33,927", "₹1,599/mo"],
                                     ].map(([plan, price, total, gst, renew], i) => (
                                         <tr key={plan} className={`border-t border-white/5 ${i % 2 === 0 ? "bg-white/[0.02]" : ""}`}>
                                             <td className="p-4 font-medium text-white">{plan}</td>
@@ -485,11 +485,11 @@ export default function HostingerWordpressHosting() {
                             </table>
                         </div>
                         <p className="text-gray-300 leading-8 mb-4">
-                            Run the referral discount on the same basis and Premium comes down to about ₹111.20/mo — roughly
-                            ₹5,722 for the term, or about ₹6,752 once GST is on it. Two things to be clear about: that extra
+                            Run the referral discount on the same basis and Premium comes down to about ₹119.20/mo — roughly
+                            ₹5,722 for the term, or about ₹6,751 once GST is on it. Two things to be clear about: that extra
                             20% applies to new purchases only, and it never applies to a renewal. Renewal is where budget
                             hosting stops being cheap — Premium roughly triples to ₹449/mo, Unlimited goes to ₹649/mo and Cloud
-                            Startup to ₹1,599/mo. That is the entire argument for the long term, and I have put every tier&apos;s
+                            Pro to ₹1,599/mo. That is the entire argument for the long term, and I have put every tier&apos;s
                             numbers side by side in the{" "}
                             <Link href="/blog/hostinger-renewal-price-india-2026" className="text-primary-400 underline underline-offset-4 hover:text-primary-300">Hostinger renewal price in India</Link>{" "}
                             breakdown.
@@ -525,11 +525,11 @@ export default function HostingerWordpressHosting() {
                                 <tbody className="text-gray-300">
                                     {[
                                         ["First blog, one site, tight budget", "Single (₹69/mo)", "10 GB SSD and 20 PHP workers carry a cached blog fine. The cap that bites is one website, not performance."],
-                                        ["Personal blog / portfolio", "Premium (₹139/mo)", "40 PHP workers, 2 GB RAM, three sites and the free year-one domain. The default answer for most readers."],
-                                        ["Income blog / business site", "Unlimited (₹199/mo)", "NVMe, daily backups, staging and object cache — ₹60/mo of insurance once the site earns."],
-                                        ["Small WooCommerce store", "Unlimited (₹199/mo)", "Cart pages bypass cache and write to the DB constantly; 60 workers and a 120s query limit absorb that."],
-                                        ["Store with steady daily orders", "Cloud Startup (₹599/mo)", "100 PHP workers, 4 cores, 2,000,000 inodes and a 1,800s MySQL query limit for long admin reports."],
-                                        ["Membership, LMS or heavy multilingual", "Cloud Startup or KVM VPS", "Logged-in traffic skips page cache entirely, so every visitor costs a PHP worker. Shared tiers stall here."],
+                                        ["Personal blog / portfolio", "Premium (₹149/mo)", "40 PHP workers, 2 GB RAM, three sites and the free year-one domain. The default answer for most readers."],
+                                        ["Income blog / business site", "Unlimited (₹249/mo)", "NVMe, daily backups, staging and object cache — ₹100/mo of insurance once the site earns."],
+                                        ["Small WooCommerce store", "Unlimited (₹249/mo)", "Cart pages bypass cache and write to the DB constantly; 60 workers and a 120s query limit absorb that."],
+                                        ["Store with steady daily orders", "Cloud Pro (₹599/mo)", "100 PHP workers, 4 cores, 2,000,000 inodes and a 1,800s MySQL query limit for long admin reports."],
+                                        ["Membership, LMS or heavy multilingual", "Cloud Pro or KVM VPS", "Logged-in traffic skips page cache entirely, so every visitor costs a PHP worker. Shared tiers stall here."],
                                     ].map(([site, plan, why], i) => (
                                         <tr key={site} className={`border-t border-white/5 ${i % 2 === 0 ? "bg-white/[0.02]" : ""}`}>
                                             <td className="p-4 font-medium text-white">{site}</td>
@@ -541,7 +541,7 @@ export default function HostingerWordpressHosting() {
                             </table>
                         </div>
                         <p className="text-gray-300 leading-8">
-                            The ₹60/mo gap between Premium and Unlimited buys four things a money site actually uses: NVMe
+                            The ₹100/mo gap between Premium and Unlimited buys four things a money site actually uses: NVMe
                             instead of SSD, daily instead of weekly backups, one-click staging, and object cache. A hobby blog can
                             skip all four. If you&apos;re still comparing hosts rather than plans, my{" "}
                             <Link href="/blog/best-web-hosting-india-2026" className="text-primary-400 underline underline-offset-4 hover:text-primary-300">best web hosting in India 2026</Link>{" "}
@@ -571,7 +571,7 @@ export default function HostingerWordpressHosting() {
                                         <th className="p-4">Single</th>
                                         <th className="p-4">Premium</th>
                                         <th className="p-4">Unlimited</th>
-                                        <th className="p-4">Cloud Startup</th>
+                                        <th className="p-4">Cloud Pro</th>
                                     </tr>
                                 </thead>
                                 <tbody className="text-gray-300">
@@ -610,7 +610,7 @@ export default function HostingerWordpressHosting() {
                             &ldquo;Error establishing a database connection&rdquo; under load usually means you have hit the
                             MySQL connection ceiling. And an admin report or a bulk import that dies silently on Single or Premium
                             is very often the 60-second MySQL query limit killing it — that limit doubles to 120 seconds on
-                            Unlimited and goes to 1,800 seconds on Cloud Startup, which is the real reason big stores end up
+                            Unlimited and goes to 1,800 seconds on Cloud Pro, which is the real reason big stores end up
                             there. Inodes are the quiet one: they count files, not gigabytes, so a site with tens of thousands of
                             cached thumbnails can exhaust 200,000 inodes on Single while using barely 3 GB of disk.
                         </p>
@@ -655,7 +655,7 @@ export default function HostingerWordpressHosting() {
                         </h2>
                         <p className="text-gray-300 leading-8 mb-4">
                             On Hostinger they are the same product. The web hosting page and the WordPress hosting page sell
-                            identical Single, Premium, Unlimited and Cloud Startup plans at identical prices — there is no
+                            identical Single, Premium, Unlimited and Cloud Pro plans at identical prices — there is no
                             separate WordPress tier to buy and no WordPress price premium to pay. Anyone telling you to
                             &ldquo;get the WordPress version instead of the normal one&rdquo; is describing a product that does
                             not exist.
@@ -689,8 +689,8 @@ export default function HostingerWordpressHosting() {
                                     <tr>
                                         <th className="p-4 font-semibold">Feature</th>
                                         <th className="p-4">Single ₹69</th>
-                                        <th className="p-4">Premium ₹139</th>
-                                        <th className="p-4">Unlimited ₹199</th>
+                                        <th className="p-4">Premium ₹149</th>
+                                        <th className="p-4">Unlimited ₹249</th>
                                         <th className="p-4">Cloud ₹599</th>
                                     </tr>
                                 </thead>
@@ -702,7 +702,7 @@ export default function HostingerWordpressHosting() {
                                         ["Managed auto-updates", "✅", "✅", "✅", "✅"],
                                         ["LiteSpeed + LSCache plugin", "✅", "✅", "✅", "✅"],
                                         ["Free SSL, auto-renewing", "✅", "✅", "✅", "✅"],
-                                        ["Free mailboxes (year 1)", "1", "2 per site", "Unlimited per site", "Unlimited per site"],
+                                        ["Free mailboxes (year 1)", "None", "2 per site", "Unlimited per site", "Unlimited per site"],
                                         ["Backups", "Weekly", "Weekly", "Daily + on demand", "Daily + on demand"],
                                         ["Object cache (LSMCD)", "—", "—", "✅", "✅"],
                                         ["One-click staging", "—", "—", "✅", "✅"],
@@ -737,7 +737,7 @@ export default function HostingerWordpressHosting() {
                             you can run <code className="text-primary-300">wp plugin update --all</code> or a{" "}
                             <code className="text-primary-300">wp search-replace</code> over SSH instead of clicking through
                             wp-admin, deploy a theme from a repository, and set the PHP version per site. That is a genuinely
-                            developer-grade setup at ₹139/mo, and it is the part of the product that budget-host reviews almost
+                            developer-grade setup at ₹149/mo, and it is the part of the product that budget-host reviews almost
                             never mention.
                         </p>
                         <h3 className="text-xl font-semibold text-white mt-6 mb-2">Backups: read the retention, not the frequency</h3>
@@ -806,7 +806,7 @@ export default function HostingerWordpressHosting() {
                         <h2 className="text-3xl font-bold text-white mb-6">Setting up WordPress on Hostinger (5 minutes, start to finish)</h2>
                         <ol className="space-y-4">
                             {[
-                                ["Buy a plan and claim the free domain", "Premium or above on a 12+ month term includes the domain free for year one. Claim it in the post-purchase wizard — and check the renewal price, because a .com typically renews at roughly ₹1,000–1,400 a year."],
+                                ["Buy a plan and claim the free domain", "Premium or above on a 12+ month term includes the domain free for year one, and Single's plan card also shows a free domain included (per Hostinger's plan card, 23 Dec 2026). Claim it in the post-purchase wizard — and check the renewal price, because a .com typically renews at roughly ₹1,000–1,400 a year."],
                                 ["Choose the Mumbai data centre at setup", "This screen is easy to click past and expensive to get wrong. If your readers are in India, pick India. You can change it later from hPanel, but that means a migration you did not need."],
                                 ["hPanel → Websites → Add website → WordPress", "Fill site title, admin email, strong password. The installer handles database creation, config and SSL automatically."],
                                 ["Pick a lightweight theme", "Astra, Blocksy or GeneratePress — not a 40MB multipurpose theme. Theme choice affects speed more than any plugin tweak."],
@@ -919,7 +919,7 @@ export default function HostingerWordpressHosting() {
                                 </thead>
                                 <tbody className="text-gray-300">
                                     {[
-                                        ["Entry price", "₹69/mo (Single), ₹139/mo (Premium)", "Check current India pricing — both bundle add-ons at checkout"],
+                                        ["Entry price", "₹69/mo (Single), ₹149/mo (Premium)", "Check current India pricing — both bundle add-ons at checkout"],
                                         ["Renewal transparency", "Published: ₹289 / ₹449 / ₹649 / ₹1,599 per month", "Verify before you buy; renewal jumps are the industry norm"],
                                         ["Server near Indian users", "Tier-3 Mumbai data centre, selectable at setup", "Confirm each host's current India presence yourself"],
                                         ["Storage type", "NVMe from Unlimited upwards", "Varies by tier — check SSD vs NVMe explicitly"],
@@ -976,8 +976,8 @@ export default function HostingerWordpressHosting() {
                             ))}
                         </div>
                         <p className="text-gray-300 leading-8 mb-4">
-                            The upgrade ladder, with real prices rather than hand-waving: Unlimited at ₹199/mo (60 workers, 2
-                            cores) → Cloud Startup at ₹599/mo (100 workers, 4 cores, 100 GB NVMe, a 1,800-second MySQL query
+                            The upgrade ladder, with real prices rather than hand-waving: Unlimited at ₹249/mo (60 workers, 2
+                            cores) → Cloud Pro at ₹599/mo (100 workers, 4 cores, 100 GB NVMe, a 1,800-second MySQL query
                             limit) → KVM 2 at ₹779/mo (2 vCPU, 8 GB RAM, 100 GB NVMe) or KVM 4 at ₹1,099/mo (4 vCPU, 16 GB RAM,
                             200 GB NVMe) on AMD EPYC hardware. All of it lives in the same hPanel account, so moving up is an
                             upgrade rather than a re-migration. If you are weighing the shared-to-cloud step specifically, the{" "}
@@ -1006,7 +1006,7 @@ export default function HostingerWordpressHosting() {
                         <div className="rounded-3xl border border-primary-500/40 bg-gradient-to-br from-primary-900/40 to-indigo-900/30 p-8 text-center">
                             <h2 className="text-3xl font-bold text-white mb-3">Start your WordPress site today</h2>
                             <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
-                                Premium from ~₹111.20/mo with the discount stacked — free domain, SSL, LiteSpeed, managed
+                                Premium from ~₹119.20/mo with the discount stacked — free domain, SSL, LiteSpeed, managed
                                 WordPress and free migration. 18% GST is added at checkout, and there is a 30-day money-back
                                 guarantee, so trying it is genuinely low-risk.
                             </p>
@@ -1051,8 +1051,9 @@ export default function HostingerWordpressHosting() {
                     <section className="mb-12 rounded-2xl border border-white/10 bg-white/[0.02] p-5">
                         <h2 className="text-lg font-bold text-white mb-2">Where these numbers come from</h2>
                         <p className="text-sm text-gray-400 leading-7">
-                            Plan prices, mailbox counts, migration claims, the AI-tool figures and llms.txt generation are from
-                            Hostinger&apos;s own India WordPress hosting page, checked 7 September 2026. PHP workers, inodes, RAM,
+                            Plan prices are from Hostinger&apos;s own India WordPress hosting page, re-checked 23 December 2026;
+                            mailbox counts, migration claims, the AI-tool figures and llms.txt generation are from the same
+                            page, checked 7 September 2026. PHP workers, inodes, RAM,
                             CPU cores, database counts and MySQL query limits are from Hostinger&apos;s published
                             parameters-and-limits documentation. Backup retention and data-centre locations are from
                             Hostinger&apos;s support articles. The TTFB, LCP and uptime figures are EXPERTE&apos;s six-week test of
@@ -1088,7 +1089,7 @@ export default function HostingerWordpressHosting() {
 
 
                         items={[
-                            { name: "Hostinger WordPress hosting", score: "4.5", body: "Hostinger is shared hosting with genuine WordPress automation layered on top, priced far below dedicated managed WordPress hosts. LiteSpeed with LSCache, a Mumbai data centre, free unlimited migrations and WP-CLI, SSH and Git make it a strong pick for blogs and small WooCommerce stores. The trade-offs are real: renewal prices roughly triple, support is general hosting support with no phone line, daily backups are retained for only seven days, and shared PHP-worker limits mean membership, LMS and busy stores need Cloud Startup or a KVM VPS." },
+                            { name: "Hostinger WordPress hosting", score: "4.5", body: "Hostinger is shared hosting with genuine WordPress automation layered on top, priced far below dedicated managed WordPress hosts. LiteSpeed with LSCache, a Mumbai data centre, free unlimited migrations and WP-CLI, SSH and Git make it a strong pick for blogs and small WooCommerce stores. The trade-offs are real: renewal prices roughly triple, support is general hosting support with no phone line, daily backups are retained for only seven days, and shared PHP-worker limits mean membership, LMS and busy stores need Cloud Pro or a KVM VPS." },
 
 
                         ]}

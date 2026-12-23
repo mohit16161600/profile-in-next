@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     twitter: {
         card: "summary_large_image",
         title: "Cheap Web Hosting India: Under ₹200/mo, From ₹69: 5 Real Picks",
-        description: "₹99 vs ₹139 vs ₹199 hosting compared honestly — renewal traps, free-domain math, and the smartest budget pick for 2026.",
+        description: "₹99 vs ₹149 vs ₹249 hosting compared honestly — renewal traps, free-domain math, and the smartest budget pick for 2026.",
         images: ["/assets/blog/cheap-web-hosting-under-200-india.png"],
     },
 };
@@ -47,19 +47,19 @@ export const metadata: Metadata = {
 const FAQ = [
     {
         q: "Which is the best web hosting under ₹200 per month in India?",
-        a: "For most people, Hostinger Premium (₹139/mo on the 48-month sale term) is the strongest under-₹200 option in India: 3 websites, 20 GB SSD, free domain for year one, free SSL, weekly backups and managed WordPress. Nothing else in this price band bundles a free domain plus email.",
+        a: "For most people, Hostinger Premium (₹149/mo on the 48-month sale term) is the strongest under-₹200 option in India: 3 websites, 20 GB SSD, free domain for year one, free SSL, weekly backups and managed WordPress. Nothing else in this price band bundles a free domain plus email.",
     },
     {
         q: "Which is the cheapest web hosting in India?",
-        a: "From a serious host, the floor is a Single-type plan at roughly ₹99/mo on a long-term term. But count the domain: a .com alone costs ~₹1,199/year at renewal rates, so Hostinger Premium at ₹139/mo — with the domain free for year one — usually works out cheapest overall. The ₹49 'unlimited' offers that renew at ₹399 are marketing, not the cheapest hosting.",
+        a: "From a serious host, the floor is Hostinger Single at ₹69/mo on the 48-month term, and its plan card now shows a free domain included (per Hostinger's plan card, 23 Dec 2026). Other Single-type plans around ₹99/mo often leave the domain out — and a .com alone costs ~₹1,199/year at renewal rates — so against those, a ₹149 plan with the domain free for year one usually works out cheaper overall. The ₹49 'unlimited' offers that renew at ₹399 are marketing, not the cheapest hosting.",
     },
     {
         q: "Can I get hosting under ₹200 per month with a free domain?",
-        a: "Yes — that is exactly what the ₹139/mo Premium tier is: free domain for year one, free SSL, email and 3 websites, all under ₹200. Sub-₹100 plans normally exclude the free domain, so if you need a domain anyway, paying ₹139 instead of ₹99 is usually the cheaper total.",
+        a: "Yes. Hostinger Single at ₹69/mo shows a free domain on its plan card (no free mailbox, though), and the ₹149/mo Premium tier gives a free domain for year one, free SSL, 2 mailboxes per website for year one and 3 websites — both under ₹200. Many other sub-₹100 plans exclude the free domain, so if you need a domain anyway, check that line before comparing headline prices.",
     },
     {
         q: "Can I get reliable hosting for ₹99 per month in India?",
-        a: "Yes, but with real trade-offs. Sub-₹100 'Single'-type plans usually mean one website, slower storage, no free domain, and tighter resource limits. They are fine for a personal project or a first blog — just don't run a business site or store on them.",
+        a: "Yes, but with real trade-offs. Sub-₹100 'Single'-type plans usually mean one website, slower storage, no free email (and often no free domain — Hostinger's Single is an exception, its card shows one), and tighter resource limits. They are fine for a personal project or a first blog — just don't run a business site or store on them.",
     },
     {
         q: "What do budget hosts cut to hit low prices?",
@@ -67,15 +67,15 @@ const FAQ = [
     },
     {
         q: "Is free hosting better than ₹200/month hosting?",
-        a: "For anything you care about, no. Free hosts show ads, sleep your site, block custom domains or die without notice. If ₹139–₹199/mo is genuinely out of budget, a better free path is GitHub Pages or Vercel for static sites — not classic 'free hosting' companies.",
+        a: "For anything you care about, no. Free hosts show ads, sleep your site, block custom domains or die without notice. If ₹149/mo is genuinely out of budget, a better free path is GitHub Pages or Vercel for static sites — not classic 'free hosting' companies.",
     },
     {
         q: "Do cheap hosting plans stay cheap at renewal?",
-        a: "Usually not — this is the biggest budget-hosting trap. A ₹99–₹199 intro price typically renews at 2–3× that. Always read the renewal line at checkout, and lock the longest term you can afford at the sale price. I break the exact renewal numbers down in my Hostinger renewal price guide.",
+        a: "Usually not — this is the biggest budget-hosting trap. Hostinger's own intro prices renew at roughly 2.6–4.2× (₹69 → ₹289, ₹149 → ₹449, ₹249 → ₹649 per month). Always read the renewal line at checkout, and lock the longest term you can afford at the sale price. I break the exact renewal numbers down in my Hostinger renewal price guide.",
     },
     {
         q: "Is cheap hosting good enough for WordPress?",
-        a: "For a typical blog or business site, yes — a well-configured shared plan with LiteSpeed caching comfortably handles tens of thousands of monthly visits, and the ₹139 tier includes managed WordPress with a one-click installer. Upgrade to a higher tier or VPS only when you're consistently pushing serious traffic or running heavy WooCommerce.",
+        a: "For a typical blog or business site, yes — a well-configured shared plan with LiteSpeed caching comfortably handles tens of thousands of monthly visits, and the ₹149 tier includes managed WordPress with a one-click installer. Upgrade to a higher tier or VPS only when you're consistently pushing serious traffic or running heavy WooCommerce.",
     },
 ];
 
@@ -85,10 +85,10 @@ const jsonLd = [
         "@type": "BlogPosting",
         headline: "Cheap Web Hosting India: Under ₹200/mo, From ₹69: 5 Real Picks",
         description:
-            "Cheap web hosting under ₹200/month in India, price-checked Nov 2026 — 5 real picks: what ₹99, ₹139 & ₹199 buy, who gives a free domain, and the renewal trap.",
+            "Cheap web hosting under ₹200/month in India, price-checked Dec 2026 — 5 real picks: what ₹99, ₹149 & ₹249 buy, who gives a free domain, and the renewal trap.",
         image: "https://mohitkoli.in/assets/blog/cheap-web-hosting-under-200-india.png",
         datePublished: "2026-08-09T00:00:00.000Z",
-        dateModified: "2026-11-30T00:00:00.000Z",
+        dateModified: "2026-12-23T00:00:00.000Z",
         author: {
             "@type": "Person",
             name: "Mohit Koli",
@@ -147,7 +147,7 @@ export default function CheapHostingUnder200() {
                         </ol>
                     </nav>
 
-                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Budget Guide · Updated November 30, 2026</p>
+                    <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Budget Guide · Updated 23 December 2026</p>
                     <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
                         Cheap Web Hosting Under ₹200/Month in India: 5 Real Picks (and What&apos;s a Trap)
                     </h1>
@@ -161,7 +161,7 @@ export default function CheapHostingUnder200() {
                     </p>
                     <p className="text-xs text-gray-500 mb-4 border-l-2 border-white/10 pl-3">
                         Disclosure: some links use my referral code — you get an extra discount, I earn a small commission at no extra cost to you.
-                        Prices checked August 20, 2026; sale prices rotate, verify at checkout.
+                        Prices checked 23 December 2026; sale prices rotate, verify at checkout.
                     </p>
 
                     {/* Early CTA — the first affiliate link used to sit most of the way down
@@ -181,9 +181,11 @@ export default function CheapHostingUnder200() {
                         </a>
                     </div>
                     <div className="mb-8 rounded-2xl border border-primary-500/30 bg-primary-500/[0.06] p-4 text-sm text-gray-300 leading-6">
-                        <strong className="text-white">November 2026 price check:</strong> I re-verified on 30 November that the
-                        figures below still hold — the ~₹99 Single-type tier, ₹139/mo Premium (48-month term) and ₹199 Unlimited
-                        are all live at these sale prices. If your checkout shows higher, that sale has rotated — my{" "}
+                        <strong className="text-white">December 2026 price check:</strong> Hostinger raised prices. On 23 December
+                        I re-verified: Single is still ₹69/mo, Premium is now ₹149/mo (was ₹139) and Unlimited is now ₹249/mo
+                        (48-month term). That puts Unlimited <strong className="text-white">above ₹200</strong> — only the
+                        referral code&apos;s extra 20% brings it to ₹199.20/mo, just under the line. If your checkout shows
+                        higher, that sale has rotated — my{" "}
                         <Link href="/blog/hostinger-discount-code-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
                             Hostinger discount code guide
                         </Link>{" "}
@@ -204,7 +206,7 @@ export default function CheapHostingUnder200() {
                     <section className="mb-12 rounded-2xl border border-primary-500/30 bg-primary-500/[0.06] p-6">
                         <h2 className="text-2xl font-bold text-white mb-3">The 30-second answer</h2>
                         <ul className="space-y-2 text-gray-300 leading-7">
-                            <li>🏆 <strong className="text-white">Best overall under ₹200:</strong> Hostinger Premium — ₹139/mo (48-mo term) with free domain, SSL, email and 3 websites.</li>
+                            <li>🏆 <strong className="text-white">Best overall under ₹200:</strong> Hostinger Premium — ₹149/mo (48-mo term) with free domain, SSL, email and 3 websites.</li>
                             <li>🎓 <strong className="text-white">Tightest budget (student/personal):</strong> a &quot;Single&quot;-type plan at ₹99 or less — fine for one small site, know the limits.</li>
                             <li>⚡ <strong className="text-white">Free alternative for static sites:</strong> GitHub Pages / Vercel free tier — genuinely free, but static only.</li>
                             <li>🚩 <strong className="text-white">Skip:</strong> any &quot;unlimited everything at ₹49&quot; host that hides its renewal price.</li>
@@ -213,7 +215,7 @@ export default function CheapHostingUnder200() {
 
                     {/* All 5 options compared */}
                     <section className="mb-12">
-                        <h2 className="text-3xl font-bold text-white mb-4">All 5 under-₹200 hosting options compared (August 2026)</h2>
+                        <h2 className="text-3xl font-bold text-white mb-4">All 5 under-₹200 hosting options compared (December 2026)</h2>
                         <div className="overflow-x-auto rounded-2xl border border-white/10">
                             <table className="w-full text-left text-sm">
                                 <thead className="bg-white/5 text-gray-200">
@@ -228,9 +230,9 @@ export default function CheapHostingUnder200() {
                                 </thead>
                                 <tbody className="text-gray-300">
                                     {[
-                                        ["Hostinger Single", "₹69/mo (48-mo term)", "~₹289/mo — check checkout", "10 GB SSD", "❌", "First blog, student project"],
-                                        ["Hostinger Premium", "₹139/mo (48-mo term)", "~2–3× intro — lock the long term", "20 GB SSD", "✅ year 1", "Blogs, portfolios, small business"],
-                                        ["Hostinger Unlimited (was Business)", "₹199/mo (~₹159 with code)", "~₹649/mo — check checkout", "50 GB NVMe", "✅ year 1", "Business sites, WooCommerce"],
+                                        ["Hostinger Single", "₹69/mo (48-mo term)", "~₹289/mo — check checkout", "10 GB SSD", "✅ (term not stated)", "First blog, student project"],
+                                        ["Hostinger Premium", "₹149/mo (48-mo term)", "~₹449/mo — lock the long term", "20 GB SSD", "✅ year 1", "Blogs, portfolios, small business"],
+                                        ["Hostinger Unlimited (was Business)", "₹249/mo — over ₹200; ₹199.20 with code", "~₹649/mo — check checkout", "50 GB NVMe", "✅ year 1", "Business sites, WooCommerce"],
                                         ["GitHub Pages", "₹0", "Stays free", "Enough for static sites", "❌ bring your own", "Static portfolio, docs"],
                                         ["Vercel / Netlify (free tier)", "₹0", "Stays free", "Generous for static sites", "❌ bring your own", "Static and frontend projects"],
                                     ].map(([option, price, renewal, storage, domain, bestFor], i) => (
@@ -247,7 +249,7 @@ export default function CheapHostingUnder200() {
                             </table>
                         </div>
                         <p className="text-sm text-gray-500 mt-3">
-                            Renewal jumps are the whole game in this price band — a ₹99–₹199 intro typically renews at 2–3× that,
+                            Renewal jumps are the whole game in this price band — Hostinger&apos;s ₹69–₹249 intros renew at roughly 2.6–4.2× that,
                             so lock the longest term you can afford at the sale price. For the plan-by-plan detail behind rows 1–3, see my{" "}
                             <Link href="/blog/hostinger-plans-pricing-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
                                 Hostinger plans &amp; pricing in India (2026) breakdown
@@ -257,24 +259,24 @@ export default function CheapHostingUnder200() {
 
                     {/* What 200 buys */}
                     <section className="mb-12">
-                        <h2 className="text-3xl font-bold text-white mb-4">What ₹99 vs ₹139 vs ₹199 actually buys in India</h2>
+                        <h2 className="text-3xl font-bold text-white mb-4">What ₹99 vs ₹149 vs ₹249 actually buys in India</h2>
                         <div className="overflow-x-auto rounded-2xl border border-white/10">
                             <table className="w-full text-left text-sm">
                                 <thead className="bg-white/5 text-gray-200">
                                     <tr>
                                         <th className="p-4 font-semibold">What you get</th>
                                         <th className="p-4">~₹99/mo tier</th>
-                                        <th className="p-4">~₹139/mo tier</th>
-                                        <th className="p-4">~₹199/mo tier</th>
+                                        <th className="p-4">~₹149/mo tier</th>
+                                        <th className="p-4">~₹249/mo tier (₹199.20 with code)</th>
                                     </tr>
                                 </thead>
                                 <tbody className="text-gray-300">
                                     {[
-                                        ["Websites", "1", "3", "25–50"],
-                                        ["Storage", "~30 GB SSD", "20 GB SSD", "50 GB NVMe (faster)"],
-                                        ["Free domain (year 1)", "❌ usually not", "✅", "✅"],
+                                        ["Websites", "1", "3", "Unlimited"],
+                                        ["Storage", "10 GB SSD (Hostinger Single)", "20 GB SSD", "50 GB NVMe (faster)"],
+                                        ["Free domain", "Varies — ✅ on Hostinger Single's card", "✅ year 1", "✅ year 1"],
                                         ["Free SSL", "✅", "✅", "✅"],
-                                        ["Email mailboxes", "1", "2–3 (free year 1)", "5+ (free year 1)"],
+                                        ["Free email mailboxes", "None on Hostinger Single", "2 per website (year 1)", "Unlimited per website (year 1)"],
                                         ["Backups", "Weekly", "Weekly", "Daily"],
                                         ["Traffic comfort zone", "~10k visits/mo", "~25k visits/mo", "~100k visits/mo"],
                                         ["Good for", "First blog, project", "Blog, portfolio, small business", "Business, WooCommerce, client sites"],
@@ -290,7 +292,7 @@ export default function CheapHostingUnder200() {
                             </table>
                         </div>
                         <p className="text-sm text-gray-500 mt-3">
-                            Tiers based on Hostinger&apos;s Single/Premium/Business lineup on long-term sale pricing — the reference
+                            Tiers based on Hostinger&apos;s Single/Premium/Unlimited (formerly Business) lineup on long-term sale pricing — the reference
                             point for Indian budget hosting. Traffic figures are comfortable estimates for cached WordPress sites, not hard caps.
                         </p>
                     </section>
@@ -306,12 +308,14 @@ export default function CheapHostingUnder200() {
                         </p>
                         <ul className="space-y-2 text-gray-300 leading-7 mb-4">
                             <li>💸 <strong className="text-white">~₹99 Single-type plan</strong> + domain bought separately → effectively ~₹199/mo in year one.</li>
-                            <li>🏆 <strong className="text-white">₹139 Premium</strong> with the domain free for year one → ₹139/mo, everything included.</li>
+                            <li>🏆 <strong className="text-white">₹149 Premium</strong> with the domain free for year one → ₹149/mo, everything included.</li>
                             <li>🚩 <strong className="text-white">₹49 &quot;unlimited&quot; offers</strong> that renew at ₹399 → the two-year average beats neither of the above.</li>
                         </ul>
                         <p className="text-gray-300 leading-8">
-                            So if you need a domain — and almost everyone starting a site does — the ₹139 tier is the genuinely
-                            cheaper buy, not the sub-₹100 plans. And whichever you pick, check what year two costs{" "}
+                            So if you need a domain — and almost everyone starting a site does — a sub-₹100 plan that leaves it
+                            out is not the cheap buy it looks like. The exception is Hostinger&apos;s own ₹69 Single, whose plan card
+                            now shows a free domain included (checked 23 December 2026), so the domain penalty above does not apply
+                            to it. And whichever you pick, check what year two costs{" "}
                             <em>before</em> paying: my{" "}
                             <Link href="/blog/hostinger-renewal-price-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
                                 Hostinger renewal price in India guide
@@ -323,7 +327,7 @@ export default function CheapHostingUnder200() {
                     {/* Mid-article CTA */}
                     <aside className="mb-12 rounded-2xl border border-primary-500/30 bg-primary-500/[0.06] p-6 sm:flex sm:items-center sm:justify-between sm:gap-6">
                         <p className="text-gray-300 leading-7 mb-4 sm:mb-0">
-                            Numbers looking sensible? The ₹139 Premium tier is the one I put most client sites on —
+                            Numbers looking sensible? The ₹149 Premium tier is the one I put most client sites on —
                             sale pricing rotates, so a quick look at the live checkout beats any table (an extra
                             referral discount usually applies on top). Work out the full multi-year total with my{" "}
                             <Link href="/tools/hosting-cost-calculator" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">hosting cost calculator</Link>.
@@ -334,7 +338,7 @@ export default function CheapHostingUnder200() {
                             rel="nofollow sponsored noopener"
                             className="inline-block flex-shrink-0 bg-gradient-to-r from-purple-600 to-indigo-500 hover:from-purple-500 hover:to-indigo-400 text-white font-semibold px-6 py-3 rounded-xl transition-all shadow shadow-purple-900/40"
                         >
-                            Check the ₹139 plan today →
+                            Check the ₹149 plan today →
                         </a>
                     </aside>
 
@@ -345,9 +349,9 @@ export default function CheapHostingUnder200() {
                             {[
                                 ["Renewal price hidden below the fold", "A ₹99 intro that renews at ₹299+ triples your bill from year two. The renewal line is always on the checkout page somewhere — scroll and find it before you type your card number."],
                                 ["No free domain", "A .com costs ~₹1,199/year at renewal rates. A plan that bundles the domain free for year one is effectively ₹100/mo cheaper than one that doesn't."],
-                                ["Slow storage on the cheapest tier", "Entry plans ship SATA SSD; the ₹199 tier gets NVMe (roughly 2× disk speed). For an image-heavy WordPress site, that difference is visible in load times."],
+                                ["Slow storage on the cheapest tier", "Entry plans ship SATA SSD; the ₹249 Unlimited tier gets NVMe (roughly 2× disk speed). For an image-heavy WordPress site, that difference is visible in load times."],
                                 ["Inode / database / resource caps", "Budget plans limit file counts (inodes), concurrent processes and DB size. Normal blogs never hit these — but a site builder importing 50 plugins can. Read the limits page once."],
-                                ["Support quality drops at the bottom", "Sub-₹100 plans often get slower chat queues. If your site earns money, the ₹139–₹199 band is where support becomes dependable."],
+                                ["Support quality drops at the bottom", "Sub-₹100 plans often get slower chat queues. If your site earns money, the ₹149–₹249 band is where support becomes dependable."],
                             ].map(([title, body], i) => (
                                 <li key={title} className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 flex gap-4">
                                     <span className="flex-shrink-0 w-8 h-8 rounded-full bg-yellow-500/20 text-yellow-400 font-bold flex items-center justify-center">{i + 1}</span>
@@ -366,9 +370,9 @@ export default function CheapHostingUnder200() {
                         <div className="grid sm:grid-cols-2 gap-4">
                             {[
                                 ["🎓 Student building a first site", "₹99 Single-type plan", "One site, learn WordPress or upload HTML, upgrade later. Or use GitHub Pages free if the site is static."],
-                                ["📝 Blogger starting seriously", "₹139 Premium tier", "Free domain + SSL + email + 3 sites. The free domain alone recovers ~₹800 of year-one cost."],
-                                ["💼 Small business site", "₹199 Unlimited tier", "NVMe speed, daily backups, room for 25–50 sites. Your site is your storefront — the extra ₹60/mo is insurance."],
-                                ["🛒 Small WooCommerce store", "₹199 Unlimited tier", "Daily backups protect orders; NVMe keeps product pages fast. Below this tier, stores feel sluggish."],
+                                ["📝 Blogger starting seriously", "₹149 Premium tier", "Free domain + SSL + email + 3 sites. The free domain alone recovers ~₹800 of year-one cost."],
+                                ["💼 Small business site", "₹249 Unlimited tier", "Over ₹200 now (₹199.20 with the code). NVMe speed, daily backups, room for 25–50 sites. Your site is your storefront — the extra ₹100/mo is insurance."],
+                                ["🛒 Small WooCommerce store", "₹249 Unlimited tier", "Daily backups protect orders; NVMe keeps product pages fast. Below this tier, stores feel sluggish."],
                             ].map(([who, plan, why]) => (
                                 <div key={who} className="rounded-2xl border border-white/10 bg-white/[0.03] p-6">
                                     <h3 className="text-lg font-semibold text-white mb-1">{who}</h3>
@@ -381,8 +385,8 @@ export default function CheapHostingUnder200() {
                         <ul className="space-y-2 text-gray-300 leading-7">
                             <li><strong className="text-white">Site is fully static</strong> (portfolio, docs, landing page) → GitHub Pages or Vercel. Spend ₹0.</li>
                             <li><strong className="text-white">One small site, hard ₹100 ceiling</strong> → the ~₹99 Single-type plan. Accept the limits, upgrade later.</li>
-                            <li><strong className="text-white">You need a domain anyway</strong> (most people) → ₹139 Premium. The free year-one domain effectively pays back the difference.</li>
-                            <li><strong className="text-white">The site earns money or takes orders</strong> → ₹199 Unlimited for NVMe speed and daily backups.</li>
+                            <li><strong className="text-white">You need a domain anyway</strong> (most people) → ₹149 Premium. The free year-one domain effectively pays back the difference.</li>
+                            <li><strong className="text-white">The site earns money or takes orders</strong> → ₹249 Unlimited (₹199.20/mo with the code) for NVMe speed and daily backups.</li>
                             <li>
                                 <strong className="text-white">Building a Node.js/Next.js app with a backend?</strong> Shared hosting won&apos;t run it — see my guide to{" "}
                                 <Link href="/blog/nodejs-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
@@ -413,7 +417,7 @@ export default function CheapHostingUnder200() {
                             The exception: static sites (portfolio, docs, landing page) on <strong className="text-white">GitHub Pages, Vercel or
                             Netlify free tiers</strong>. Those are genuinely free and reliable — but there&apos;s no PHP/WordPress, no
                             database, no email. The moment you need WordPress or dynamic features, you&apos;re back to needing a
-                            ₹139–₹199 plan.
+                            ₹149–₹249 plan.
                         </p>
                     </section>
 
@@ -423,13 +427,13 @@ export default function CheapHostingUnder200() {
                         <p className="text-gray-300 leading-8 mb-4">
                             For a typical blog or business site — yes. Every paid tier here runs WordPress with a one-click
                             installer, and with LiteSpeed caching enabled a shared plan comfortably serves tens of thousands of
-                            visits a month. The <strong className="text-white">₹139 Premium tier is the sweet spot for cheap WordPress
+                            visits a month. The <strong className="text-white">₹149 Premium tier is the sweet spot for cheap WordPress
                             hosting in India</strong>: managed WordPress, free domain, email and 3 sites. The ~₹99 tier runs
                             WordPress too — just one site, with tighter resource limits.
                         </p>
                         <p className="text-gray-300 leading-8">
                             Where under-₹200 stops being enough: heavy WooCommerce stores, page-builder sites stacking dozens of
-                            plugins, or anything consistently past the ~100k visits/month band — that&apos;s ₹199 Unlimited or VPS
+                            plugins, or anything consistently past the ~100k visits/month band — that&apos;s ₹249 Unlimited (₹199.20 with the code) or VPS
                             territory. I&apos;ve broken down the WordPress-specific features, speed tests and limits in my{" "}
                             <Link href="/blog/hostinger-wordpress-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
                                 Hostinger WordPress hosting India (2026) guide
@@ -442,7 +446,7 @@ export default function CheapHostingUnder200() {
                         <div className="rounded-3xl border border-primary-500/40 bg-gradient-to-br from-primary-900/40 to-indigo-900/30 p-8 text-center">
                             <h2 className="text-3xl font-bold text-white mb-3">The best under-₹200 deal right now</h2>
                             <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
-                                Hostinger Premium at ₹139/mo (48-month term) — free domain, SSL, email, 3 websites.
+                                Hostinger Premium at ₹149/mo (48-month term) — free domain, SSL, email, 3 websites.
                                 The referral link stacks an extra ~20% off the sale price. 30-day money-back guarantee.
                                 Want every discount stacked properly? Follow my{" "}
                                 <Link href="/blog/how-to-get-hostinger-90-off-2026" className="text-primary-300 hover:text-primary-200 underline underline-offset-4">

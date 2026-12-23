@@ -60,6 +60,14 @@ const faqSchema = {
         text: "Start by setting up a WhatsApp Business number or API connection, choose an approved automation platform, create FAQ and lead-routing flows, add AI replies for common questions, test human handoff, and then monitor results.",
       },
     },
+    {
+      "@type": "Question",
+      name: "How much does WhatsApp Business automation cost in 2026?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "You pay two things: the tool's subscription (for example Interakt Growth at Rs.2,799/month plus taxes, or respond.io Growth at $159/month billed yearly) and Meta's per-message fees. Since 1 October 2026 Meta also bills service replies inside the 24-hour window, so cost now grows with every message your bot sends. Conversations that start from a Click-to-WhatsApp ad get a free entry point window of up to 7 days.",
+      },
+    },
   ],
 };
 
@@ -67,7 +75,7 @@ const tools = [
   {
     name: "WATI",
     bestFor: "Support + sales teams",
-    pricing: "Prices vary by region. In India: Growth Rs.2,199/month billed annually (Rs.2,999 month-to-month), Pro Rs.4,899/month billed annually (Rs.6,499 monthly), Business Rs.14,799/month billed annually (Rs.18,499 monthly), plus a Rs.999 one-time Single User plan with no subscription that returns Rs.999 as message credits (up to about 500 messages). 7-day free trial, zero setup fees; message charges are billed on top.",
+    pricing: "Prices vary by region and billing period. In India the Growth plan is listed from roughly Rs.2,199 to Rs.2,999 a month depending on whether you pay annually, quarterly or monthly, with Pro and Business tiers above it (third-party trackers disagree on the exact current figures, so confirm on wati.io/pricing). In USD, Growth starts around $59/month. 7-day free trial, no free plan; WhatsApp message charges, extra numbers and add-ons are billed on top.",
     features: "No-code bots, AI agents, team inbox, campaigns",
     overview:
       "WATI is one of the most visible platforms in the WhatsApp automation space. It is built around business messaging, support, sales, and automation, making it a practical choice for small and mid-sized teams that want results quickly.",
@@ -152,7 +160,7 @@ const tools = [
   {
     name: "Landbot",
     bestFor: "No-code lead capture",
-    pricing: "Free-forever plan (100 chats a month, 1 seat, no AI chats, WhatsApp test number only) and a 14-day trial on paid plans. Starter EUR32/month billed annually (EUR40 monthly), Professional EUR80/month annually (EUR100 monthly), Professional WA EUR160/month annually with one WhatsApp number included, Business from EUR400/month. WhatsApp on Professional costs an extra EUR100/month; extra AI chats cost EUR0.10 each.",
+    pricing: "Free-forever plan (100 chats a month, 1 seat, no AI chats, WhatsApp test number only) and a 14-day trial on paid plans. Starter EUR32/month billed annually (EUR40 monthly), Professional EUR80/month annually (EUR100 monthly), Professional WA EUR160/month annually with one WhatsApp number included, Business from EUR400/month. WhatsApp on Professional costs an extra EUR100/month; extra AI chats cost EUR0.10 each. Landbot changes prices often (its USD Professional WA price moved in late November 2026), so check landbot.io/pricing before you buy.",
     features: "No-code builder, team inbox, analytics, notifications",
     overview:
       "Landbot focuses heavily on conversational flow building. It is especially useful for lead capture, qualification, support, and marketing journeys where message design matters a lot.",
@@ -186,7 +194,7 @@ const tools = [
   {
     name: "Tidio",
     bestFor: "Support-focused small businesses",
-    pricing: "Free plan (50 one-off Lyro AI Agent conversations and 100 Flows visitors a month), Starter $24.17/month and Growth from $49.17/month when billed annually, Plus from $300/month plus usage, and custom-priced Premium. 7-day free trial with no card; WhatsApp integration on every plan including Free; stand-alone Lyro AI Agent from $32.50/month for 50 AI conversations.",
+    pricing: "Free plan (50 one-off Lyro AI Agent conversations and 100 Flows visitors a month), Starter $24.17/month and Growth from $49.17/month when billed annually, then higher Plus and custom-priced Premium tiers (sources disagree on the current Plus price, so check tidio.com/pricing). 7-day free trial with no card; WhatsApp integration on every plan including Free; stand-alone Lyro AI Agent from $32.50/month for 50 AI conversations.",
     features: "WhatsApp inbox, Flows, Lyro AI Agent, ticketing",
     overview:
       "Tidio is known more as a support and live chat platform, but its WhatsApp integration can still be useful for businesses that want to automate replies and centralize conversations inside one helpdesk environment.",
@@ -203,16 +211,16 @@ const tools = [
   {
     name: "WhatsApp Business Platform",
     bestFor: "Official foundation",
-    pricing: "Since 1 July 2025, Meta charges per delivered template message, priced by category (marketing, utility or authentication) and the recipient's country. Free-form service replies and utility templates sent inside the 24-hour customer service window are free until 30 September 2026 and billed per message from 1 October 2026 at the market's utility/authentication rate. Provider costs are extra.",
+    pricing: "Since 1 July 2025, Meta charges per delivered template message, priced by category (marketing, utility or authentication) and the recipient's country. Since 1 October 2026, free-form service replies and utility templates sent inside the 24-hour customer service window are also billed per message at the market's utility/authentication rate (they used to be free). Provider costs are extra.",
     features: "Official API, templates, notifications, structured automation",
     overview:
-      "This is not a plug-and-play AI tool by itself, but it is the official base layer that most serious WhatsApp automation tools depend on. If you want compliant, scalable WhatsApp business automation, you need to understand this platform. Meta also offers its own AI layer, Meta Business Agent, which it expanded to businesses of all sizes on 3 June 2026 with free sign-up; on the Platform, Business Agent messages have cost $2 per million tokens (about 4-5 US cents a message) since 1 August 2026. From 1 October 2026, service replies and utility templates sent inside the 24-hour window are also billed per message.",
+      "This is not a plug-and-play AI tool by itself, but it is the official base layer that most serious WhatsApp automation tools depend on. If you want compliant, scalable WhatsApp business automation, you need to understand this platform. Meta also offers its own AI layer, Meta Business Agent, which it expanded to businesses of all sizes on 3 June 2026 with free sign-up; on the Platform, Business Agent messages have cost $2 per million tokens (about 4-5 US cents a message) since 1 August 2026. Since 1 October 2026, service replies and utility templates sent inside the 24-hour window are also billed per message.",
     bullets: [
       "Official business messaging infrastructure",
       "Template-based outbound communication",
       "Structured conversations for support and sales",
       "Foundation for advanced automation tools",
-      "72-hour free entry point window after a Click-to-WhatsApp ad keeps message delivery free (Business Agent token charges still apply)",
+      "Free entry point window after a Click-to-WhatsApp ad keeps message delivery free, extended from 72 hours to up to 7 days in late September 2026 (Business Agent token charges still apply)",
     ],
     pros: ["Official", "Scalable", "Most reliable route for serious business messaging"],
     cons: ["Not beginner-simple on its own", "Usually works best through a provider or platform"],
@@ -290,11 +298,15 @@ export default function Blog11() {
         </p>
         <h3 className="text-2xl font-semibold text-white mb-3">2. Meta now has its own AI agent</h3>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          Meta announced Meta Business Agent on 3 June 2026 for WhatsApp, Messenger and now Instagram. Getting started is free, paid subscriptions are promised &quot;in the coming months&quot;, and Meta says over one million businesses already use it. The Meta Business Agent Platform, which connects to systems like Shopify and Zendesk, launched on 1 July 2026. Since 1 August 2026, Business Agent messages cost $2.00 per 1M tokens, about 4-5 US cents per message. It is a free front door for small businesses, but the tools in this list still matter for team inboxes, broadcasts, CRM sync and custom flows.
+          Meta announced Meta Business Agent on 3 June 2026 for WhatsApp, Messenger and now Instagram. Getting started is free, paid subscriptions are promised &quot;in the coming months&quot; (Meta has said smaller businesses will get it through select tiers of the WhatsApp Business Premium subscription), and Meta says over one million businesses already use it. In India, Meta showcased Meta Business Agent on WhatsApp at its Business Summit in Mumbai on 7 July 2026, with businesses joining through a waitlist. The Meta Business Agent Platform, which connects to systems like Shopify and Zendesk, launched on 1 July 2026. Since 1 August 2026, Business Agent messages cost $2.00 per 1M tokens, about 4-5 US cents per message. It is a free front door for small businesses, but the tools in this list still matter for team inboxes, broadcasts, CRM sync and custom flows.
         </p>
-        <h3 className="text-2xl font-semibold text-white mb-3">3. In-window replies stop being free on 1 October 2026</h3>
+        <h3 className="text-2xl font-semibold text-white mb-3">3. In-window replies are no longer free (since 1 October 2026)</h3>
+        <p className="text-gray-300 mb-4 leading-relaxed">
+          Per-message pricing has applied since 1 July 2025. Since 1 October 2026 Meta also charges per message for service replies and utility messages sent inside the 24-hour customer service window, at each market&apos;s utility and authentication rate. Budget per reply and keep bots concise: a chatty bot that sends three messages where one would do now costs three times as much.
+        </p>
+        <h3 className="text-2xl font-semibold text-white mb-3">4. Click-to-WhatsApp ads now buy up to 7 free days</h3>
         <p className="text-gray-300 leading-relaxed">
-          Per-message pricing has applied since 1 July 2025. From 1 October 2026 Meta will also charge per message for service replies and utility messages sent inside the 24-hour customer service window, at each market&apos;s utility and authentication rate. Messages in the 72-hour free entry point window from Click to WhatsApp ads or Facebook call-to-action buttons stay free for message delivery, though Business Agent token charges still apply. Budget per reply, keep bots concise, and use those entry points where you can.
+          From late September 2026 the free entry point window for conversations that start from a Click-to-WhatsApp ad was extended from 72 hours to up to 7 days; the window opens when your business replies within 24 hours of the customer&apos;s first message. Chats that start from a website button, QR code or wa.me link do not qualify and are priced normally, and Business Agent token charges still apply. Meta can change rates at the start of each quarter, so check its current rate card before you budget.
         </p>
       </section>
 
@@ -319,7 +331,7 @@ export default function Blog11() {
               <tr className="border-t border-slate-800">
                 <td className="px-4 py-3">🟢 WATI</td>
                 <td className="px-4 py-3">Support and sales teams</td>
-                <td className="px-4 py-3">From Rs.2,199/month billed annually in India; Rs.999 one-time single-user plan; 7-day trial</td>
+                <td className="px-4 py-3">Growth from about Rs.2,199-2,999/month in India depending on billing period; 7-day trial</td>
                 <td className="px-4 py-3">AI agents, no-code bots, inbox, campaigns</td>
               </tr>
               <tr className="border-t border-slate-800 bg-slate-900/60">
@@ -367,7 +379,7 @@ export default function Blog11() {
               <tr className="border-t border-slate-800">
                 <td className="px-4 py-3">✅ WhatsApp Business Platform</td>
                 <td className="px-4 py-3">Official infrastructure</td>
-                <td className="px-4 py-3">Per message (category × country); in-window replies billed from 1 October 2026</td>
+                <td className="px-4 py-3">Per message (category × country); in-window replies billed since 1 October 2026</td>
                 <td className="px-4 py-3">Templates, business messaging, API foundation</td>
               </tr>
             </tbody>
@@ -474,7 +486,7 @@ export default function Blog11() {
 
       <section id="pro-tips" className="mb-12">
         <h2 className="text-3xl font-bold text-white mb-6">
-          Pro Tips to Rank Better and Convert Better
+          Pro Tips to Get More Replies and Conversions
         </h2>
         <ul className="list-disc list-inside text-gray-300 space-y-3 mb-6">
           <li><strong>Use structured flows, not open-ended chaos.</strong> WhatsApp business automation works best when the bot has a clear job.</li>
@@ -501,64 +513,70 @@ export default function Blog11() {
           <li><strong>No fallback to a human.</strong> This creates frustration during edge cases.</li>
           <li><strong>Choosing a tool only by hype.</strong> Pick based on your use case: support, marketing, or custom AI.</li>
           <li><strong>Building a general-purpose AI assistant on the WhatsApp Business API.</strong> Meta&apos;s terms have prohibited this since 15 January 2026 outside the EEA and Brazil; keep the bot scoped to your own business&apos;s support and sales tasks.</li>
-          <li><strong>Assuming replies inside the 24-hour window stay free.</strong> From 1 October 2026 Meta charges per message for service replies and in-window utility templates, so track cost per resolved conversation, not just template spend.</li>
+          <li><strong>Assuming replies inside the 24-hour window are free.</strong> Since 1 October 2026 Meta charges per message for service replies and in-window utility templates, so track cost per resolved conversation, not just template spend.</li>
         </ul>
       </section>
 
       <section id="internal-links" className="mb-12">
         <h2 className="text-3xl font-bold text-white mb-6">
-          Internal Linking Suggestions
+          Related Guides
         </h2>
         <ul className="list-disc list-inside text-gray-300 space-y-3">
           <li>
-            Link to{" "}
+            <Link href="/blog/how-to-build-ai-agent-no-code-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">
+              How to Build an AI Agent Without Coding
+            </Link>{" "}
+            walks through building a Botpress support bot and connecting it to a WhatsApp Business number.
+          </li>
+          <li>
+            <Link href="/blog/what-are-ai-agents-2026-guide" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">
+              What Are AI Agents?
+            </Link>{" "}
+            explains the difference between a scripted WhatsApp bot and an AI agent that takes actions.
+          </li>
+          <li>
             <Link href="/blog/best-ai-tools-to-make-money-online-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">
               Best AI Tools to Make Money Online in 2026
             </Link>{" "}
             for readers exploring AI-driven business growth.
           </li>
           <li>
-            Link to{" "}
-            <Link href="/blog/best-ai-productivity-tools-2025" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">
-              Best AI Tools for Students, Developers, and Digital Marketers
-            </Link>{" "}
-            for readers comparing broader AI workflows.
-          </li>
-          <li>
-            Link to{" "}
             <Link href="/blog/build-website-with-ai-step-by-step" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">
               How to Use AI to Build a Full Website in 30 Minutes
             </Link>{" "}
-            for businesses pairing WhatsApp automation with website funnels.
+            for businesses pairing WhatsApp automation with a website funnel.
           </li>
         </ul>
       </section>
 
       <section id="external-links" className="mb-12">
         <h2 className="text-3xl font-bold text-white mb-6">
-          External Linking Suggestions
+          Official Resources
         </h2>
         <ul className="list-disc list-inside text-gray-300 space-y-3">
           <li>
-            Link to{" "}
             <a href="https://www.whatsapp.com/business/" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">
               WhatsApp Business
             </a>{" "}
             for the official product overview.
           </li>
           <li>
-            Link to{" "}
+            <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">
+              WhatsApp Business Platform pricing
+            </a>{" "}
+            for Meta&apos;s current per-message rate cards.
+          </li>
+          <li>
             <a href="https://www.twilio.com/docs/whatsapp" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">
               Twilio WhatsApp docs
             </a>{" "}
             for developer-level WhatsApp API details.
           </li>
           <li>
-            Link to{" "}
             <a href="https://botpress.com/en/integrations/whatsapp" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">
               Botpress WhatsApp integration
             </a>{" "}
-            or vendor pages like WATI and Interakt for implementation examples.
+            for a no-code setup walkthrough.
           </li>
         </ul>
       </section>
@@ -618,6 +636,13 @@ export default function Blog11() {
         </p>
 
         <h3 className="text-2xl font-semibold text-white mb-3">
+          How much does WhatsApp Business automation cost in 2026?
+        </h3>
+        <p className="text-gray-300 mb-4 leading-relaxed">
+          You pay two things: the tool&apos;s subscription (for example Interakt Growth at Rs.2,799/month plus taxes, or respond.io Growth at $159/month billed yearly) and Meta&apos;s per-message fees. Since 1 October 2026 Meta also bills service replies inside the 24-hour window, so cost now grows with every message your bot sends. Conversations that start from a Click-to-WhatsApp ad get a free entry point window of up to 7 days.
+        </p>
+
+        <h3 className="text-2xl font-semibold text-white mb-3">
           Is Meta Business Agent free, and do I still need a third-party tool?
         </h3>
         <p className="text-gray-300 leading-relaxed">
@@ -636,7 +661,7 @@ export default function Blog11() {
           If you are a beginner, do not overcomplicate it. Pick one tool, pick one use case, and launch your first automation. Once you see how much time and revenue it can unlock, expanding becomes much easier.
         </p>
         <p className="text-gray-300 leading-relaxed">
-          <strong>Strong CTA:</strong> Choose one tool from this list today, connect your WhatsApp business setup, and join the WhatsApp automation trend before your competitors make faster response times their unfair advantage.
+          <strong>Your next step:</strong> Choose one tool from this list today, connect your WhatsApp business setup, and launch one automation before your competitors make faster response times their unfair advantage.
         </p>
       </section>
     </>

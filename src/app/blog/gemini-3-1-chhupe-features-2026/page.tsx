@@ -6,11 +6,13 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/gemini-3-1-chhupe-features-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/chatgpt-hidden-features-hacks.png";
 const PUBLISHED = "2026-10-04T00:00:00.000Z";
-const VERIFIED = "4 October 2026";
+// Separate from PUBLISHED on purpose — a later edit should never rewrite the publish date.
+const MODIFIED = "2026-12-23T00:00:00.000Z";
+const VERIFIED = "23 December 2026";
 
 const TITLE = "Gemini 3.1 Pro Ke 7 Chhupe Feature: Thinking Max Aur Vision";
 const DESCRIPTION =
-    "Gemini 3.1 Pro me Canvas, Gems, Agentic Vision aur thinking_level max — wo feature jo 90% log kholte hi nahi. Copy-paste prompts ke saath, Oct 2026 verified.";
+    "Gemini 3.1 Pro ke Canvas, Gems, Agentic Vision aur thinking_level — aur Gemini 4 Neon aane ke baad app me kya badla. Copy-paste prompts, Dec 2026 verified.";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -35,7 +37,7 @@ export const metadata: Metadata = {
         url: CANONICAL,
         type: "article",
         publishedTime: PUBLISHED,
-        modifiedTime: PUBLISHED,
+        modifiedTime: MODIFIED,
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Gemini 3.1 Pro ke chhupe features 2026" }],
     },
     twitter: {
@@ -48,6 +50,9 @@ export const metadata: Metadata = {
 
 /**
  * Har fact 4 October 2026 ko Gemini 3.1 Pro ki public coverage se check kiya gaya.
+ * 23 December 2026: Gemini 4 Neon (18 November 2026) ne Gemini app me 3.1 Pro ki jagah li —
+ * ye update section aur FAQ me joda gaya. API me gemini-3.1-pro ki shutdown date nahi mili,
+ * isliye wo claim nahi likha.
  * Jaan-boojh kar nahi likha: koi benchmark score jo maine khud verify na kiya ho,
  * aur koi aisa feature jo sirf announcement me ho, shipped na ho.
  */
@@ -105,6 +110,10 @@ const FEATURES = [
 
 const FAQ = [
     {
+        q: "Gemini app me 3.1 Pro ab kyun nahi dikh raha?",
+        a: "Kyunki 18 November 2026 ko Gemini 4 Neon aaya aur Gemini app me Google AI Pro aur Ultra members ke liye 3.1 Pro ki jagah le li. Ab model picker me Auto, Hydrogen, Neon aur Carbon dikhte hain. Canvas, Gems aur 'Files in this chat' app ke feature hain, isliye wo Neon ke saath bhi waise hi kaam karte hain.",
+    },
+    {
         q: "Gemini 3.1 Pro kab aaya?",
         a: "19 February 2026 ko. Tab se ismein kaafi kuch juda hai jo zyadatar log abhi tak nahi jaante — Agentic Vision, badi output limit, aur API me naya thinking_level parameter.",
     },
@@ -114,7 +123,7 @@ const FAQ = [
     },
     {
         q: "thinking_level app me kahan milega?",
-        a: "App me nahi milega. Ye API ka parameter hai, matlab developers ke liye hai. Agar aap Gemini app use karte hain to ye switch aapko nahi dikhega — Gemini 3.1 Pro waise bhi default high par chalta hai, jo zyadatar kaam ke liye theek hai.",
+        a: "App me nahi milega. Ye API ka parameter hai, matlab developers ke liye hai. Agar aap Gemini app use karte hain to ye switch aapko nahi dikhega — app me ab waise bhi Gemini 4 model chalte hain. Gemini 4 par switch karne wale developers dhyaan dein: Gemini 3 ka 'minimal' level Gemini 4 me support nahi hota, isliye Google ke docs me current levels dekh kar hi code badliye.",
     },
     {
         q: "Canvas aur Gems me kya fark hai?",
@@ -142,7 +151,7 @@ const jsonLd = [
         description: DESCRIPTION,
         image: IMAGE,
         datePublished: PUBLISHED,
-        dateModified: PUBLISHED,
+        dateModified: MODIFIED,
         author: { "@id": "https://mohitkoli.in/#person" },
         publisher: { "@id": "https://mohitkoli.in/#person" },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
@@ -189,6 +198,26 @@ export default function Gemini31HiddenFeatures() {
                             karte. Neeche saat hain, har ek ke saath ye ki use kab kholna hai.
                         </p>
                     </header>
+
+                    <section className="mb-12 rounded-2xl border border-primary-500/25 bg-primary-500/5 p-6">
+                        <h2 className="text-2xl font-bold text-white mb-3">December 2026 update: app me ab Gemini 4 hai</h2>
+                        <p className="text-gray-300 leading-8 mb-3">
+                            18 November 2026 ko <strong className="text-white">Gemini 4 Neon</strong> aaya aur Gemini app me
+                            Google AI Pro aur Ultra members ke liye Gemini 3.1 Pro ki jagah le li. Ab model picker me Auto,
+                            Hydrogen, Neon aur Carbon dikhte hain. Is page ke features ka hisaab aise samjhiye:
+                        </p>
+                        <ul className="space-y-2 text-gray-300 list-disc list-inside leading-8 mb-3">
+                            <li><strong className="text-white">Canvas, Gems, Files in this chat</strong> — app ke feature hain, Gemini 4 ke saath bhi chalte hain.</li>
+                            <li><strong className="text-white">Agentic Vision, 65,536 token output, thinking_level</strong> — ye Gemini 3.1 Pro model aur API ki baatein hain. Gemini 4 par jaane se pehle Google ke docs me current limits dekh lijiye.</li>
+                        </ul>
+                        <p className="text-gray-300 leading-8">
+                            Chaaron Gemini 4 model kis kaam ke hain, ye{" "}
+                            <Link href="/blog/gemini-4-models-neon-carbon-hydrogen-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Gemini 4 Neon vs Carbon vs Hydrogen</Link>{" "}
+                            me saaf kiya hai. Aur India me free milne wala naya feature{" "}
+                            <Link href="/blog/gemini-tasks-india-free-kaise-use-kare" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Gemini Tasks</Link>{" "}
+                            bhi dekh lijiye — 17 November 2026 se bina paise ke roll out ho raha hai.
+                        </p>
+                    </section>
 
                     <section className="mb-12 rounded-2xl border border-white/10 bg-white/5 p-6">
                         <h2 className="text-2xl font-bold text-white mb-4">Jaldi me hain? Ye teen kholiye</h2>

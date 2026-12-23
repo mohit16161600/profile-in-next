@@ -19,6 +19,14 @@ export default function Blog2() {
                     time-consuming.
                 </p>
                 <p className="text-gray-300 mb-4 leading-relaxed">
+                    The 2026 Developer Survey (results published 6 October 2026, over 30,000 respondents from
+                    169 countries) shows how fast the shift to agents went: 66% use coding assistants or agents,
+                    63% use general-purpose chat tools, 26% already run automated agent workflows, and only 17%
+                    use no AI tools at all. Trust has not caught up. According to coverage of the results, nearly
+                    half of developers trust AI output only when they can easily verify it themselves, which is
+                    exactly the skill this article argues you must not lose.
+                </p>
+                <p className="text-gray-300 mb-4 leading-relaxed">
                     Speed is murkier than the hype suggests. METR&apos;s early-2025 study found experienced
                     open-source developers took 19% longer with AI tools while believing AI had sped them up by
                     20%; its February 2026 update with late-2025 tools pointed the other way, but METR calls that
@@ -33,6 +41,7 @@ export default function Blog2() {
                         <li>Anthropic, January 2026: juniors who learned a new library with AI scored 17 points
                             lower on comprehension.</li>
                         <li>Stack Overflow 2025 survey: only about 3% highly trust AI output.</li>
+                        <li>Stack Overflow 2026 survey: 26% of developers already run automated agent workflows.</li>
                     </ul>
                 </div>
             </section>

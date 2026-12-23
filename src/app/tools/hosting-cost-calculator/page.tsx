@@ -42,11 +42,11 @@ const FAQ = [
     },
     {
         q: "Why is the hosting renewal price higher than what I paid?",
-        a: "Intro pricing is a first-purchase discount, not a permanent rate. When your term expires the plan reverts to its standard price — commonly three to four times the intro rate. No coupon or referral discount applies to a renewal, which is why the longest first term saves the most money overall.",
+        a: "Intro pricing is a first-purchase discount, not a permanent rate. When your term expires the plan reverts to its standard price — commonly about two and a half to four times the intro rate. No coupon or referral discount applies to a renewal, which is why the longest first term saves the most money overall.",
     },
     {
         q: "Is hosting billed monthly or upfront in India?",
-        a: "The advertised per-month rate is a division, not a billing cycle. A 48-month term at ₹139/mo is billed as a single upfront invoice of roughly ₹6,672, plus 18% GST at checkout. True month-to-month billing is available on some plans but carries no discount at all.",
+        a: "The advertised per-month rate is a division, not a billing cycle. A 48-month term at ₹149/mo is billed as a single upfront invoice of ₹7,152, plus 18% GST at checkout. True month-to-month billing is available on some plans but carries no discount at all.",
     },
     {
         q: "Does GST apply to web hosting in India?",

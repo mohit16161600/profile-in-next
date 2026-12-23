@@ -10,7 +10,7 @@ const VERIFIED = "4 December 2026";
 
 const TITLE = "ChatGPT Me GIF Kaise Banaye — Images 2.6, Free Users Ko Bhi Mil Raha";
 const DESCRIPTION =
-    "ChatGPT Images 2.6 me animated GIF banane ka feature aa gaya — text se ya apni photo se. 6 copy-paste prompt, speed aur frame control, aur wo teen cheezein jo ye abhi nahi kar sakta.";
+    "ChatGPT Images 2.6 me animated GIF aa gaya — text ya apni photo se. 6 copy-paste prompt, speed aur frame control, aur 3 cheezein jo ye abhi nahi karta.";
 
 export const metadata: Metadata = {
     title: "ChatGPT Me GIF Kaise Banaye: Images 2.6 Free Me",

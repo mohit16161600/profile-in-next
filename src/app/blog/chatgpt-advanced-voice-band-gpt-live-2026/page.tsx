@@ -6,17 +6,18 @@ import RelatedPosts from "@/components/RelatedPosts";
 const CANONICAL = "https://mohitkoli.in/blog/chatgpt-advanced-voice-band-gpt-live-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/chatgpt-advanced-voice-band-gpt-live-2026.svg";
 const PUBLISHED = "2026-12-04T00:00:00.000Z";
-// Separate from PUBLISHED on purpose: the shutdown-day box was added 10 December. Keep
-// these two apart so a later edit never rewrites the publish date.
-const MODIFIED = "2026-12-10T00:00:00.000Z";
-const VERIFIED = "4 December 2026";
+// Separate from PUBLISHED on purpose: 23 December par page ko "band ho raha" se
+// "band ho gaya" me badla gaya. Keep these two apart so a later edit never rewrites
+// the publish date.
+const MODIFIED = "2026-12-23T00:00:00.000Z";
+const VERIFIED = "23 December 2026";
 
-const TITLE = "ChatGPT Advanced Voice 11 December Ko Band — GPT-Live Me Kya Badlega";
+const TITLE = "ChatGPT Advanced Voice Band Ho Gaya — Ab GPT-Live Default, Kya Badla";
 const DESCRIPTION =
-    "OpenAI 11 December 2026 ko Advanced aur Standard Voice dono band kar raha hai. Kya khatam hota hai, kya bacha rehta hai, purani voice chats ka kya hota hai — aur voice achanak band dikhe to kya karein.";
+    "11 December 2026 ko ChatGPT ki Advanced aur Standard Voice band ho gayi. Ab GPT-Live default hai. Kya badla, kya bacha aur voice na chale to kya karein.";
 
 export const metadata: Metadata = {
-    title: "ChatGPT Advanced Voice 11 Dec Ko Band: GPT-Live Aa Raha",
+    title: "ChatGPT Advanced Voice Band Ho Gaya: Ab GPT-Live, Kya Badla",
     description: DESCRIPTION,
     // Keyword tiers. Meta keywords apne aap rank nahi karte — ye isliye hai ki page ka
     // ek PRIMARY term saaf rahe, aur title, H1 aur intro usi ke around likhe jaayein.
@@ -25,12 +26,12 @@ export const metadata: Metadata = {
         "chatgpt advanced voice band",
 
         // SECONDARY — H2 aur body
-        "chatgpt voice mode retiring", "chatgpt standard voice gone", "gpt live kya hai",
-        "chatgpt voice not working", "chatgpt advanced voice retired", "chatgpt voice 11 december",
+        "chatgpt advanced voice band ho gaya", "chatgpt advanced voice retired", "chatgpt standard voice gone",
+        "gpt live kya hai", "chatgpt voice not working", "chatgpt voice 11 december",
 
         // LONG-TAIL — FAQ aur specific sections
-        "chatgpt voice band ho gaya kya kare", "gpt live vs advanced voice",
-        "chatgpt screen sharing band hoga kya", "custom gpt voice 2026",
+        "chatgpt voice band ho gaya kya kare", "gpt live vs advanced voice", "gpt live limit",
+        "chatgpt screen sharing voice", "custom gpt voice band",
     ],
     alternates: { canonical: CANONICAL },
     openGraph: {
@@ -39,58 +40,59 @@ export const metadata: Metadata = {
         url: CANONICAL,
         type: "article",
         publishedTime: PUBLISHED,
-        modifiedTime: PUBLISHED,
-        images: [{ url: IMAGE, width: 1200, height: 630, alt: "ChatGPT Advanced Voice 11 December 2026 ko band" }],
+        modifiedTime: MODIFIED,
+        images: [{ url: IMAGE, width: 1200, height: 630, alt: "ChatGPT Advanced Voice 11 December 2026 ko band, ab GPT-Live" }],
     },
     twitter: {
         card: "summary_large_image",
-        title: "ChatGPT Advanced Voice 11 Dec Ko Band",
-        description: "Advanced aur Standard Voice dono jaa rahe hain. GPT-Live le raha hai jagah — par ek cheez abhi bhi purane mode par chalegi.",
+        title: "ChatGPT Advanced Voice Band Ho Gaya",
+        description: "Advanced aur Standard Voice 11 December ko chali gayi. Ab GPT-Live default hai — par camera aur screen share abhi bhi purane mode par.",
         images: [IMAGE],
     },
 };
 
 /**
- * Sources: OpenAI ne ye 10 November 2026 ko announce kiya, aur ye uske release notes
- * aur Help Center article ki public coverage se liya gaya hai (4 December 2026 ko check).
- * Jaan-boojh kar nahi likha: GPT-Live ke feature ka koi aisa dawa jo confirm na ho,
- * aur koi aisi date jo OpenAI ne khud na di ho.
+ * Sources: OpenAI ne ye 10 November 2026 ko announce kiya aur 11 December 2026 ko lagu
+ * kiya. Ye uske release notes, Help Center article aur news coverage se liya gaya hai
+ * (23 December 2026 ko check). Limits wali line secondary reporting hai — isliye
+ * "reports ke mutabik" likha hai. Jaan-boojh kar nahi likha: GPT-Live me camera/screen
+ * share kab aayega (OpenAI ne date nahi di), aur koi feature claim jo confirm na ho.
  */
 const CHANGES = [
     {
         thing: "Advanced Voice",
         status: "Band",
-        detail: "11 December 2026 ko model picker se hat jaayegi. Us din tak normal chalti rahegi.",
+        detail: "11 December 2026 ko model picker se hata di gayi. Jinhone ise select kiya tha, wo apne aap GPT-Live par shift ho gaye.",
         tone: "red" as const,
     },
     {
         thing: "Standard Voice",
         status: "Band",
-        detail: "Ye bhi usi din jaayegi. 2025 me logon ne isko bachaya tha — is baar OpenAI ne reverse nahi kiya.",
+        detail: "Ye bhi usi din gayi. 2025 me logon ne isko bachaya tha — is baar OpenAI ne faisla nahi palta.",
         tone: "red" as const,
     },
     {
-        thing: "Live video aur screen sharing",
-        status: "Chalta rahega",
-        detail: "Ye do cheezein Advanced Voice par hi chalti rahengi, kyunki GPT-Live abhi inko support nahi karta.",
+        thing: "Camera aur screen sharing",
+        status: "Abhi chalu",
+        detail: "GPT-Live inko abhi support nahi karta. Isliye iOS/Android app me eligible subscribers ke liye ye Advanced Voice par chal rahe hain — jab tak GPT-Live me ye nahi aa jaate.",
         tone: "green" as const,
     },
     {
         thing: "Custom GPTs ki voice",
-        status: "11 Dec tak purani",
-        detail: "Custom GPTs se voice baat 11 December tak Advanced Voice par hi hogi.",
-        tone: "amber" as const,
+        status: "Band",
+        detail: "11 December ko custom GPTs khud retire ho gaye, aur unke saath unki voice bhi chali gayi. Ye GPT-Live par shift nahi hui.",
+        tone: "red" as const,
     },
     {
         thing: "Purani voice chats",
         status: "Safe",
-        detail: "History me rahengi. Unko text se ya GPT-Live se aage badha sakte hain — delete nahi hongi.",
+        detail: "History me hain. Unko text likh kar ya GPT-Live me aage badha sakte hain — delete nahi hui.",
         tone: "green" as const,
     },
     {
         thing: "GPT-Live",
-        status: "Naya default",
-        detail: "July 2026 me aaya full-duplex model. Ab ChatGPT ki saari voice baat isi par aa rahi hai.",
+        status: "Ab default",
+        detail: "July 2026 me aaya full-duplex model. Ab ChatGPT ki saari voice baat isi par hoti hai.",
         tone: "green" as const,
     },
 ];
@@ -104,58 +106,62 @@ const TONE = {
 const TODO = [
     {
         n: 1,
-        title: "GPT-Live aaj hi ek baar try kijiye",
-        body: "11 December ko aadat badalne se accha hai aaj badal lein. Full-duplex ka matlab hai beech me tok sakte hain — bolne ka tareeka hi alag ho jaata hai. Ek hafta pehle practice kar lenge to us din kuch naya nahi lagega.",
+        title: "Voice kholiye — ab seedha GPT-Live milega",
+        body: "Kuch setting badalne ki zaroorat nahi. Voice button dabaiye, GPT-Live hi khulega. Full-duplex ka matlab hai aap beech me tok sakte hain — pehle jaise baari ka intezaar nahi karna padta. Shuru me thoda alag lagega, isliye do-teen chhoti baatein karke aadat daal lijiye.",
     },
     {
         n: 2,
-        title: "Jo voice workflow roz chalta hai, usko likh lijiye",
-        body: "Agar aap voice se dictation, language practice ya driving ke time notes lete hain — wo exact flow kahin likh lijiye. Naye mode par wahi flow set karna aasan ho jaayega.",
+        title: "Purani voice chat aage badhani hai? History se kholiye",
+        body: "Purani voice chats history me hi hain. Kholiye aur ya to type karke aage badhaiye, ya GPT-Live me bol kar. Sirf wo purana voice model nahi milega jisme chat shuru hui thi.",
     },
     {
         n: 3,
-        title: "Screen sharing wala kaam alag rakhiye",
-        body: "Screen share aur live video Advanced Voice par hi rahenge. Matlab aapka voice kaam do jagah baant jaayega — ye jaan lena us din confusion bachaayega.",
+        title: "Camera ya screen share chahiye to mobile app use kijiye",
+        body: "GPT-Live abhi camera aur screen sharing nahi karta. iOS/Android app me eligible subscribers ke liye ye dono Advanced Voice par chal rahe hain. Matlab aapka voice kaam filhal do raaston par bata hai — ye jaan lena confusion bachaata hai.",
     },
     {
         n: 4,
-        title: "Custom GPT par depend karte hain to test kijiye",
-        body: "Apne custom GPT se GPT-Live par ek baar baat karke dekh lijiye ki wo waisa hi reply de raha hai. 11 December ke baad switch apne aap ho jaayega.",
+        title: "Custom GPT se voice baat karte the to naya tareeka chuniye",
+        body: "Custom GPTs 11 December ko retire ho gaye, unki voice bhi unke saath gayi. Agar aapke custom GPT ki instructions kahin likhi hain, to unhe normal chat ke shuru me de kar GPT-Live me baat kar sakte hain.",
     },
 ];
 
 const FAQ = [
     {
-        q: "ChatGPT ki voice kab band ho rahi hai?",
-        a: "11 December 2026. OpenAI ne 10 November 2026 ko announce kiya tha ki Advanced Voice aur Standard Voice dono us din model picker se hat jaayengi. Us date tak dono normal chalti rahengi.",
+        q: "ChatGPT ki Advanced Voice kab band hui?",
+        a: "11 December 2026 ko. OpenAI ne 10 November 2026 ko announce kiya tha, aur usi date par Advanced Voice aur Standard Voice dono model picker se hata di gayi. Ab GPT-Live default voice hai.",
     },
     {
-        q: "Matlab ChatGPT me voice feature hi khatam ho jaayega?",
-        a: "Nahi. Voice rahegi, bas model badal jaayega. Saari voice baat GPT-Live par aa jaayegi — wo July 2026 me aaya naya model hai. Purane do mode jaa rahe hain, voice nahi.",
+        q: "Matlab ChatGPT me voice feature hi khatam ho gaya?",
+        a: "Nahi. Voice hai, bas model badal gaya. Saari voice baat ab GPT-Live par hoti hai — wo July 2026 me aaya model hai. Jinhone purana mode select kiya tha, unhe apne aap Live par shift kar diya gaya.",
     },
     {
         q: "GPT-Live aur Advanced Voice me fark kya hai?",
         a: "GPT-Live full-duplex hai, matlab aap bol rahe hon aur wo bhi bol raha ho — dono ek saath. Advanced Voice me baari-baari baat hoti thi. Practical farak ye hai ki GPT-Live ko beech me tok sakte hain, jaise asli baat me hota hai.",
     },
     {
-        q: "Meri purani voice chats delete ho jaayengi?",
-        a: "Nahi. Wo ChatGPT ki history me rahengi. Unko aap text likh kar ya GPT-Live se aage badha sakte hain. Sirf wo purana voice model nahi milega jisme wo shuru hui thi.",
+        q: "Meri purani voice chats delete ho gayi?",
+        a: "Nahi. Wo ChatGPT ki history me hain. Unko aap text likh kar ya GPT-Live me aage badha sakte hain. Sirf wo purana voice model nahi milta jisme wo shuru hui thi.",
     },
     {
-        q: "Screen sharing aur live video ka kya hoga?",
-        a: "Ye do cheezein Advanced Voice par hi chalti rahengi, kyunki GPT-Live inko abhi support nahi karta. To 11 December ke baad bhi screen share wala kaam chalega — bas wo alag raste par chalega.",
+        q: "Screen sharing aur camera ka kya hua?",
+        a: "GPT-Live abhi inko support nahi karta. Isliye iOS/Android app me eligible subscribers ke liye camera aur screen sharing Advanced Voice par chal rahe hain, jab tak GPT-Live me ye nahi aa jaate. OpenAI ne iski koi date nahi di.",
     },
     {
-        q: "Pichhli baar bhi to log shikayat karke voice bacha chuke hain?",
-        a: "Haan. 9 September 2025 ko ChatGPT ke head Nick Turley ne X par kaha tha ki logon ke virodh ke baad Standard Voice rahegi. Is baar bhi shikayat ho rahi hai, par OpenAI ne abhi tak faisla nahi palta. Isliye plan 11 December ko maan kar banaiye, umeed par nahi.",
+        q: "Custom GPTs ki voice ka kya hua?",
+        a: "Wo band ho gayi. 11 December ko custom GPTs khud retire ho gaye, aur unke saath unki voice bhi gayi — ye GPT-Live par shift nahi hui. Is page ke pehle version me likha tha ki ye GPT-Live par shift hogi; wo baat sahi nahi nikli.",
     },
     {
-        q: "Custom GPTs par asar padega?",
-        a: "11 December tak custom GPTs se voice baat Advanced Voice par hi hogi. Uske baad wo bhi GPT-Live par shift ho jaayegi. Agar aapka koi custom GPT voice ke liye bana hua hai, to ek baar GPT-Live par test kar lena theek rahega.",
+        q: "GPT-Live ki limit kitni hai?",
+        a: "Reports ke mutabik: Free users ko chhote 'Quip' model ka limited access milta hai, Go par 3 ghante Quip, aur Plus par 3 ghante poora GPT-Live-1.1. Apne account me jo dikhe, wahi final maaniye.",
     },
     {
-        q: "OpenAI ye kyun kar raha hai?",
-        a: "Teen voice mode maintain karne se accha hai ek par sab laana. OpenAI ChatGPT ki saari conversational voice GPT-Live par consolidate kar raha hai — ek hi full-duplex model, teen alag-alag ke bajaaye. Users ko iska faayda tab milta hai jab wo ek model tez sudhre, teen dheere.",
+        q: "Logon ne shikayat ki to kya OpenAI ne faisla palta?",
+        a: "Nahi. 9 September 2025 ko ChatGPT ke head Nick Turley ne logon ke virodh ke baad Standard Voice rakhne ki baat kahi thi. Is baar bhi kuch users ne shikayat ki — Neowin ne interruptions aur chhote jawaabon par naraazgi report ki — par OpenAI ne 11 December ka faisla reverse nahi kiya.",
+    },
+    {
+        q: "OpenAI ne ye kyun kiya?",
+        a: "OpenAI ke mutabik July me GPT-Live launch hone ke baad voice conversations lagbhag double ho gayi, aur ChatGPT se bolne wale lagbhag sabhi log pehle se naya model use kar rahe the. Isliye saari voice ek model par laa di gayi.",
     },
 ];
 
@@ -202,50 +208,47 @@ export default function ChatGPTVoiceRetiring() {
 
                     <header className="mb-10">
                         <p className="text-sm font-semibold uppercase tracking-wider text-primary-400 mb-3">
-                            AI Tools · {VERIFIED} ko verified
+                            AI Tools · {VERIFIED} ko updated
                         </p>
                         <h1 className="text-4xl sm:text-5xl font-bold text-white leading-tight mb-4">
-                            ChatGPT Ki Advanced Voice 11 December Ko Band — Ab GPT-Live
+                            ChatGPT Ki Advanced Voice Band Ho Gayi — Ab GPT-Live Default Hai
                         </h1>
                         <p className="text-lg text-gray-300 leading-8">
-                            OpenAI ne 10 November 2026 ko bata diya tha: <strong className="text-white">11 December
-                            2026</strong> ko ChatGPT se Advanced Voice aur Standard Voice dono hat jaayengi. Saari voice
-                            baat GPT-Live par aa jaayegi. Agar aap voice se ChatGPT use karte hain, to us din aapko
-                            model picker me wo option nahi milega — aur yahi wo cheez hai jo logon ko sabse pehle
-                            lagegi ki &ldquo;voice kaam nahi kar rahi&rdquo;. Kaam kar rahi hogi, bas doosre model par.
+                            OpenAI ne 10 November 2026 ko jo announce kiya tha, wo <strong className="text-white">11
+                            December 2026</strong> ko ho gaya: ChatGPT se Advanced Voice aur Standard Voice dono hat
+                            gayi. Saari voice baat ab GPT-Live par hoti hai, aur jinhone purana mode chuna tha unhe apne
+                            aap Live par shift kar diya gaya. Agar aapko lag raha hai ki &ldquo;voice kaam nahi kar
+                            rahi&rdquo; — wo kaam kar rahi hai, bas doosre model par. Neeche saaf hai ki kya gaya, kya
+                            bacha, aur ab kya karein.
                         </p>
                     </header>
 
-                    {/* Written as a condition, not a tense, so it reads correctly both before
-                        11 December and on any day after it. No second edit needed on the day. */}
                     <section className="mb-12 rounded-2xl border border-primary-500/30 bg-primary-500/5 p-6">
                         <h2 className="text-2xl font-bold text-white mb-4">
-                            Aaj aapki voice kaam karna band kar gayi?
+                            Aapki purani voice dikh nahi rahi?
                         </h2>
                         <p className="text-gray-300 leading-8 mb-4">
-                            Agar aap <strong className="text-white">11 December 2026 ya uske baad</strong> ye padh
-                            rahe hain, to Advanced Voice aur Standard Voice ab ChatGPT me hain hi nahi. Ye kharabi
-                            nahi hai, na aapka account block hua hai. Model hata diya gaya hai — voice ab GPT-Live
-                            par hai.
+                            Advanced Voice aur Standard Voice ab ChatGPT me hain hi nahi. Ye kharabi nahi hai, na aapka
+                            account block hua hai. Model 11 December 2026 ko hata diya gaya — voice ab GPT-Live par hai.
                         </p>
                         <ul className="space-y-3 text-gray-300 list-disc list-inside leading-8">
-                            <li>Aapki purani voice chats history me hi hain. Unhe text likh kar ya GPT-Live se aage badha sakte hain.</li>
+                            <li>Aapki purani voice chats history me hi hain. Unhe text likh kar ya GPT-Live me aage badha sakte hain.</li>
                             <li>Jo nahi milega: wo purana voice model jisme chat shuru hui thi.</li>
-                            <li>Screen share aur live video ka raasta alag hai — neeche wale section me likha hai.</li>
+                            <li>Camera aur screen share ka raasta alag hai — neeche wale section me likha hai.</li>
                         </ul>
                     </section>
 
                     <section className="mb-12 rounded-2xl border border-white/10 bg-white/5 p-6">
                         <h2 className="text-2xl font-bold text-white mb-4">Jaldi me hain? Teen line me</h2>
                         <ul className="space-y-3 text-gray-300 list-disc list-inside leading-8">
-                            <li><strong className="text-white">11 December 2026</strong> — Advanced aur Standard Voice dono band.</li>
-                            <li><strong className="text-white">GPT-Live</strong> le raha hai jagah. Voice khatam nahi ho rahi, model badal raha hai.</li>
-                            <li><strong className="text-white">Screen share aur live video</strong> abhi bhi Advanced Voice par chalenge — GPT-Live inko support nahi karta.</li>
+                            <li><strong className="text-white">11 December 2026</strong> — Advanced aur Standard Voice dono band ho gayi.</li>
+                            <li><strong className="text-white">GPT-Live</strong> ab default hai. Voice khatam nahi hui, model badla hai.</li>
+                            <li><strong className="text-white">Camera aur screen share</strong> iOS/Android app me abhi bhi Advanced Voice par chal rahe hain — GPT-Live inko support nahi karta.</li>
                         </ul>
                     </section>
 
                     <section className="mb-12">
-                        <h2 className="text-3xl font-bold text-white mb-6">Kya jaa raha hai, kya bach raha hai</h2>
+                        <h2 className="text-3xl font-bold text-white mb-6">Kya gaya, kya bacha</h2>
                         <div className="space-y-4">
                             {CHANGES.map((c) => (
                                 <div key={c.thing} className={`rounded-2xl border p-5 ${TONE[c.tone]}`}>
@@ -259,8 +262,21 @@ export default function ChatGPTVoiceRetiring() {
                         </div>
                     </section>
 
+                    <section className="mb-12 rounded-2xl border border-white/10 bg-white/5 p-6">
+                        <h2 className="text-2xl font-bold text-white mb-3">GPT-Live ki limit kitni hai</h2>
+                        <p className="text-gray-300 leading-8 mb-4">
+                            Ye OpenAI ki apni table nahi, reports ke mutabik hai — apne account me jo dikhe, wahi final
+                            maaniye:
+                        </p>
+                        <ul className="space-y-3 text-gray-300 list-disc list-inside leading-8">
+                            <li><strong className="text-white">Free</strong> — chhote &ldquo;Quip&rdquo; model ka limited access.</li>
+                            <li><strong className="text-white">Go</strong> — 3 ghante Quip.</li>
+                            <li><strong className="text-white">Plus</strong> — 3 ghante poora GPT-Live-1.1.</li>
+                        </ul>
+                    </section>
+
                     <section className="mb-12">
-                        <h2 className="text-3xl font-bold text-white mb-6">11 December se pehle ye chaar cheezein kar lijiye</h2>
+                        <h2 className="text-3xl font-bold text-white mb-6">Voice band hone ke baad ab kya karein</h2>
                         <div className="space-y-5">
                             {TODO.map((t) => (
                                 <div key={t.n} className="rounded-2xl border border-white/10 bg-white/5 p-6">
@@ -274,12 +290,14 @@ export default function ChatGPTVoiceRetiring() {
                     </section>
 
                     <section className="mb-12 rounded-2xl border border-amber-400/30 bg-amber-400/5 p-6">
-                        <h2 className="text-2xl font-bold text-white mb-3">Pichhli baar logon ne isko bachaya tha</h2>
+                        <h2 className="text-2xl font-bold text-white mb-3">Pichhli baar U-turn hua tha, is baar nahi</h2>
                         <p className="text-gray-300 leading-8">
                             9 September 2025 ko ChatGPT ke head Nick Turley ne X par kaha tha ki logon ke virodh ke
-                            baad Standard Voice nahi hatayi jaayegi. Is baar bhi complaints aa rahi hain. Par ek baar
-                            ka U-turn guarantee nahi hota — aur OpenAI ne is baar date de di hai. Isliye maan kar chaliye
-                            ki 11 December ko ye jaa rahi hai. Agar ruk gayi, to bonus. Agar nahi ruki, to aap taiyaar honge.
+                            baad Standard Voice nahi hatayi jaayegi. Is baar bhi kuch users ne shikayat ki — Neowin ne
+                            interruptions aur chhote jawaabon ko lekar naraazgi report ki. Par OpenAI ne faisla nahi
+                            palta, aur 11 December ko dono purane mode hat gaye. OpenAI ka kehna hai ki GPT-Live ke
+                            July launch ke baad voice conversations lagbhag double ho gayi, aur ChatGPT se bolne wale
+                            lagbhag sabhi log pehle se naya model use kar rahe the.
                         </p>
                     </section>
 
@@ -287,10 +305,11 @@ export default function ChatGPTVoiceRetiring() {
                         <h2 className="text-2xl font-bold text-white mb-3">Ye jaankari kahan se hai</h2>
                         <p className="text-gray-300 leading-8">
                             OpenAI ne ye badlaav 10 November 2026 ko apne release notes aur Help Center article me
-                            rakha tha. Yahan jo dates aur details hain, wo usi announcement ki public coverage se
-                            4 December 2026 ko check ki gayi hain. Jo cheez OpenAI ne khud confirm nahi ki — jaise
-                            GPT-Live me screen share kab aayega — wo is page par nahi likhi gayi hai. Agar 11 December
-                            ko plan badalta hai, ye page update hoga.
+                            announce kiya tha, aur 11 December 2026 ko lagu kiya. Yahan jo details hain, wo us
+                            announcement aur uske baad ki news coverage se 23 December 2026 ko check ki gayi hain.
+                            Limits wali jaankari secondary reporting hai, isliye usko waise hi likha gaya hai. Jo cheez
+                            OpenAI ne khud confirm nahi ki — jaise GPT-Live me camera aur screen share kab aayega — wo
+                            is page par nahi likhi gayi.
                         </p>
                     </section>
 
@@ -313,7 +332,7 @@ export default function ChatGPTVoiceRetiring() {
                     </section>
 
                     <section className="mb-12">
-                        <h2 className="text-3xl font-bold text-white mb-6">FAQ — ChatGPT voice band hone par</h2>
+                        <h2 className="text-3xl font-bold text-white mb-6">FAQ — ChatGPT voice band hone ke baad</h2>
                         <div className="space-y-4">
                             {FAQ.map((item) => (
                                 <details key={item.q} className="group rounded-2xl border border-white/10 bg-white/5 p-5">

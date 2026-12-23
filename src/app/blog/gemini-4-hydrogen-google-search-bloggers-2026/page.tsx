@@ -10,7 +10,7 @@ const VERIFIED = "4 December 2026";
 
 const TITLE = "Google Search Me Gemini 4 Hydrogen Aa Gaya — Bloggers Ke Liye Matlab Kya";
 const DESCRIPTION =
-    "Google ise Search ka apna sabse bada model upgrade keh raha hai, aur ye globally live hai. Google ne exactly kya kaha, query fan out ka matlab kya, aur apne GSC me kya dekhna chahiye.";
+    "Google Gemini 4 Hydrogen ko Search ka sabse bada model upgrade keh raha hai, globally live. Google ne kya kaha, query fan out kya hai, aur GSC me kya dekhein.";
 
 export const metadata: Metadata = {
     title: "Gemini 4 Hydrogen Google Search: Bloggers Ke Liye Matlab",

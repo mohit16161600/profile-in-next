@@ -12,9 +12,10 @@ const REFERRAL_URL = "https://www.hostinger.com/in/pricing?REFERRALCODE=mohitkol
 const CANONICAL = "https://mohitkoli.in/blog/hostinger-55-per-month-offer";
 const IMAGE = "https://mohitkoli.in/assets/blog/hostinger-55-per-month-offer.png";
 const PUBLISHED = "2026-08-24T00:00:00.000Z";
-const MODIFIED = "2026-11-30T00:00:00.000Z";
+const MODIFIED = "2026-12-23T00:00:00.000Z";
 
-const TITLE = "Hostinger ₹55/mo: Cheapest Plan at 86% Off (2026)";
+// ponytail: 86% already includes the referral 20% (83% sale, then 20% more) — never say "plus extra 20%"
+const TITLE = "Hostinger ₹55/mo Cheapest Plan: 86% Off With Code (2026)";
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -49,7 +50,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: TITLE,
         description:
-            "Single at ₹55.20/mo, Premium ₹111.20, Unlimited ₹159.20 — the real prices with the code, the upfront total after 18% GST, and the renewals.",
+            "Single at ₹55.20/mo, Premium ₹119.20, Unlimited ₹199.20 — the real prices with the code, the upfront total after 18% GST, and the renewals.",
         url: CANONICAL,
         type: "article",
         publishedTime: PUBLISHED,
@@ -65,11 +66,12 @@ export const metadata: Metadata = {
 };
 
 /**
- * Prices re-read off Hostinger's India pricing page on 7 Sep 2026 with the referral code
+ * Prices re-read off Hostinger's India pricing page on 23 Dec 2026 with the referral code
  * applied (the page shows a "Referral code applied" badge). The referral discount is
- * exactly 20% on top of the live sale price — ₹69 becomes ₹55.20, ₹139 becomes ₹111.20.
+ * exactly 20% on top of the live sale price — ₹69 becomes ₹55.20, ₹149 becomes ₹119.20.
  *
- * The ram/cpu/db/mailboxes/bandwidth/inodes figures are NOT from the marketing pages —
+ * Domain and mailbox figures are off the plan cards (23 Dec 2026).
+ * The ram/cpu/db/bandwidth/inodes figures are NOT from the marketing pages —
  * they come from Hostinger's own plan-limits documentation, which is the only place the
  * hard caps are published. `withGst` is my arithmetic: term total × 1.18, because India's
  * GST on hosting services is 18% and it is added at checkout, never on the plan card.
@@ -80,41 +82,41 @@ const PLANS = [
         name: "Single", regular: "₹399", sale: "₹69", referral: "₹55.20", off: "86%",
         upfront: "₹2,649.60", withGst: "₹3,126.53", perMonthGst: "₹65.14",
         regularTotal: "₹19,152", renews: "₹289",
-        sites: "1", storage: "10 GB SSD", domain: false, cdn: false, ecom: false,
-        ai: false, priority: false, node: false, backups: "Weekly", mail: "1",
+        sites: "1", storage: "10 GB SSD", domain: true, cdn: false, ecom: false,
+        ai: false, priority: false, node: false, backups: "Weekly", mail: "None",
         ram: "1 GB", cpu: "1 core", db: "2", bandwidth: "100 GB/mo", inodes: "200,000",
         best: "A first site, a portfolio, or something you just need online cheaply.",
         highlight: false,
     },
     {
         id: "premium",
-        name: "Premium", regular: "₹599", sale: "₹139", referral: "₹111.20", off: "81%",
-        upfront: "₹5,337.60", withGst: "₹6,298.37", perMonthGst: "₹131.22",
+        name: "Premium", regular: "₹599", sale: "₹149", referral: "₹119.20", off: "80%",
+        upfront: "₹5,721.60", withGst: "₹6,751.49", perMonthGst: "₹140.66",
         regularTotal: "₹28,752", renews: "₹449",
         sites: "3", storage: "20 GB SSD", domain: true, cdn: false, ecom: false,
-        ai: false, priority: false, node: false, backups: "Weekly", mail: "2",
+        ai: false, priority: false, node: false, backups: "Weekly", mail: "2 per site",
         ram: "2 GB", cpu: "1 core", db: "10", bandwidth: "Unlimited", inodes: "400,000",
         best: "A blog or small business site that wants a free domain and room for two more sites.",
         highlight: false,
     },
     {
         id: "unlimited",
-        name: "Unlimited", regular: "₹699", sale: "₹199", referral: "₹159.20", off: "77%",
-        upfront: "₹7,641.60", withGst: "₹9,017.09", perMonthGst: "₹187.86",
+        name: "Unlimited", regular: "₹699", sale: "₹249", referral: "₹199.20", off: "72%",
+        upfront: "₹9,561.60", withGst: "₹11,282.69", perMonthGst: "₹235.06",
         regularTotal: "₹33,552", renews: "₹649",
         sites: "Unlimited", storage: "50 GB NVMe", domain: true, cdn: true, ecom: true,
-        ai: true, priority: true, node: true, backups: "Daily + easy restore", mail: "5",
+        ai: true, priority: true, node: true, backups: "Daily + easy restore", mail: "Unlimited per site",
         ram: "3 GB", cpu: "2 cores", db: "150", bandwidth: "Unlimited", inodes: "600,000",
         best: "The one most people should actually buy. NVMe, CDN, daily backups, Node.js.",
         highlight: true,
     },
     {
-        id: "cloud-startup",
-        name: "Cloud Startup", regular: "₹1,699", sale: "₹599", referral: "₹479.20", off: "72%",
+        id: "cloud-pro",
+        name: "Cloud Pro", regular: "₹1,699", sale: "₹599", referral: "₹479.20", off: "72%",
         upfront: "₹23,001.60", withGst: "₹27,141.89", perMonthGst: "₹565.46",
         regularTotal: "₹81,552", renews: "₹1,599",
         sites: "Unlimited", storage: "100 GB NVMe", domain: true, cdn: true, ecom: true,
-        ai: true, priority: true, node: true, backups: "Daily + on demand", mail: "10",
+        ai: true, priority: true, node: true, backups: "Daily + on demand", mail: "Unlimited per site",
         ram: "4 GB", cpu: "4 cores", db: "300", bandwidth: "Unlimited", inodes: "2,000,000",
         best: "Agencies and high-traffic projects that need dedicated resources.",
         highlight: false,
@@ -132,19 +134,19 @@ const FAQ = [
     },
     {
         q: "What do I actually pay today?",
-        a: "Before tax: ₹2,649.60 for Single across 48 months, ₹5,337.60 for Premium, ₹7,641.60 for Unlimited, ₹23,001.60 for Cloud Startup. Add 18% GST at checkout and Single becomes ₹3,126.53, Premium ₹6,298.37, Unlimited ₹9,017.09 and Cloud Startup ₹27,141.89. Every plan is charged upfront for the full term.",
+        a: "Before tax: ₹2,649.60 for Single across 48 months, ₹5,721.60 for Premium, ₹9,561.60 for Unlimited, ₹23,001.60 for Cloud Pro (formerly Cloud Startup). Add 18% GST at checkout and Single becomes ₹3,126.53, Premium ₹6,751.49, Unlimited ₹11,282.69 and Cloud Pro ₹27,141.89. Every plan is charged upfront for the full term.",
     },
     {
         q: "Does the ₹55 Single plan include a free domain?",
-        a: "No. Hostinger's own web hosting FAQ states it plainly: with the exception of the Single plan, all its hosting options include a free domain on terms longer than a year. Some plan cards render a shared 'Free domain' bullet across every tier, so ignore the card and read the order summary. A .com promo is around ₹149 for the first year anyway, so this is a small gap, not a dealbreaker.",
+        a: "Yes — free domain included, per Hostinger's plan card (checked 23 Dec 2026). Premium, Unlimited and Cloud Pro say 'Domain - free for 1 year'; Single's card shows 'Free domain' ticked without stating a term, so read the order summary before paying to see exactly what you are getting. What Single does not include is a free mailbox — email is a separate purchase on that plan.",
     },
     {
         q: "What happens at renewal?",
-        a: "Prices go up substantially. Single renews at ₹289/mo, Premium at ₹449/mo, Unlimited at ₹649/mo and Cloud Startup at ₹1,599/mo. That is roughly 4-5x the promotional rate. Buying the longest term is exactly how you delay that, which is why the 48-month price is the cheap one.",
+        a: "Prices go up substantially. Single renews at ₹289/mo, Premium at ₹449/mo, Unlimited at ₹649/mo and Cloud Pro at ₹1,599/mo. That is roughly 2.6-4.2x the sale price, and more against the price you pay with the code. Buying the longest term is exactly how you delay that, which is why the 48-month price is the cheap one.",
     },
     {
         q: "Which plan is actually the best value?",
-        a: "Unlimited at ₹159.20/mo, for most people. It is the cheapest plan with NVMe storage instead of SSD, a CDN, daily backups, Node.js support and priority support — and unlimited websites. Single and Premium are cheaper per month but are missing the things that make a site fast and recoverable.",
+        a: "Unlimited at ₹199.20/mo, for most people. It is the cheapest plan with NVMe storage instead of SSD, a CDN, daily backups, Node.js support and priority support — and unlimited websites. Single and Premium are cheaper per month but are missing the things that make a site fast and recoverable.",
     },
     {
         q: "Is there a money-back guarantee?",
@@ -176,7 +178,7 @@ const FAQ = [
     },
     {
         q: "Can I host two websites on the ₹69 Single plan?",
-        a: "No. Single is a hard one-website plan and there is no add-on that lifts it — a subdomain used as a second site still counts. Premium at ₹111.20/mo is the cheapest tier that allows three. If you are already on Single, upgrading in hPanel costs only the prorated difference for the months left on your term, so buying Single first is not a costly mistake.",
+        a: "No. Single is a hard one-website plan and there is no add-on that lifts it — a subdomain used as a second site still counts. Premium at ₹119.20/mo is the cheapest tier that allows three. If you are already on Single, upgrading in hPanel costs only the prorated difference for the months left on your term, so buying Single first is not a costly mistake.",
     },
     {
         q: "What resource limits will I actually hit on the Single plan?",
@@ -238,7 +240,7 @@ const jsonLd = [
         "@id": `${CANONICAL}#product`,
         name: "Hostinger Shared Web Hosting (India)",
         description:
-            "Hostinger India shared hosting. Single ₹69/mo (₹55.20 with a referral code) through Cloud Startup ₹599/mo (₹479.20), on a 48-month term billed upfront, before 18% GST.",
+            "Hostinger India shared hosting. Single ₹69/mo (₹55.20 with a referral code) through Cloud Pro ₹599/mo (₹479.20), on a 48-month term billed upfront, before 18% GST.",
         image: IMAGE,
         brand: { "@type": "Brand", name: "Hostinger" },
         category: "Web Hosting",
@@ -273,7 +275,7 @@ const jsonLd = [
             "@id": `${CANONICAL}#review`,
             name: "Hostinger's cheapest plan, reviewed on price",
             author: AUTHOR,
-            datePublished: MODIFIED,
+            datePublished: "2026-11-30T00:00:00.000Z",
             reviewRating: { "@type": "Rating", ratingValue: 4.5, bestRating: 5, worstRating: 1 },
             reviewBody:
                 "Single at ₹55.20/mo is the cheapest honest entry point in Indian shared hosting, but it is one website, 1 GB of RAM, two databases and 100 GB of bandwidth, billed four years upfront before 18% GST, and it renews at ₹289/mo. Correct for a single lean site; the wrong purchase for WooCommerce or a second project.",
@@ -321,7 +323,7 @@ export default function Hostinger55Offer() {
                             in its support docs, and an honest answer to whether the cheapest plan is the right one.
                         </p>
                         <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-gray-400">
-                            <span>By Mohit Koli</span><span>•</span><span>Updated November 30, 2026</span><span>•</span><span>14 min read</span>
+                            <span>By Mohit Koli</span><span>•</span><span>Updated December 23, 2026</span><span>•</span><span>14 min read</span>
                         </div>
                     </header>
 
@@ -332,7 +334,7 @@ export default function Hostinger55Offer() {
                     <p className="mb-10 text-sm text-gray-500 border-l-2 border-primary-500/40 pl-4">
                         This article contains affiliate links. Buying through one earns me a commission at no extra cost
                         to you — and the referral code takes 20% off your price, so it is not a one-sided arrangement.
-                        Prices were re-read directly off Hostinger&apos;s India pricing page on 7 September 2026 with
+                        Prices were re-read directly off Hostinger&apos;s India pricing page on 23 December 2026 with
                         the code applied; the RAM, CPU, database and bandwidth caps come from Hostinger&apos;s own
                         plan-limits documentation. GST figures are my arithmetic, not Hostinger&apos;s. Sale pricing
                         changes constantly; the order summary at checkout is the only number that binds.
@@ -362,7 +364,7 @@ export default function Hostinger55Offer() {
                         <p className="text-gray-300 leading-8 mb-5">
                             Hostinger&apos;s sale already cuts Single from ₹399 to ₹69/mo. A referral code takes a further
                             20% off that — <strong className="text-white">₹69 × 0.8 = ₹55.20</strong>. The same 20% applies to
-                            every plan, which is why Premium reads ₹111.20 and <Link href="/blog/hostinger-business-plan" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Unlimited</Link> ₹159.20 once the code is on.
+                            every plan, which is why Premium reads ₹119.20 and <Link href="/blog/hostinger-business-plan" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Unlimited</Link> ₹199.20 once the code is on.
                         </p>
                         <p className="text-gray-300 leading-8">
                             You do not type the code anywhere. Open the pricing page through the link below and it applies
@@ -408,7 +410,7 @@ export default function Hostinger55Offer() {
                         <p className="text-sm text-gray-500">
                             48-month term. Hostinger charges the full term upfront — the monthly figure is the total
                             divided by the number of months, which is stated on their own pricing page. Prices read
-                            7 September 2026 with the code applied. The GST column is my arithmetic (term total × 1.18),
+                            23 December 2026 with the code applied. The GST column is my arithmetic (term total × 1.18),
                             not a figure Hostinger prints anywhere.
                         </p>
                     </section>
@@ -484,7 +486,9 @@ export default function Hostinger55Offer() {
                         <h2 className="text-3xl font-bold text-white mb-4">What each plan actually includes</h2>
                         <p className="text-gray-300 leading-8 mb-5">
                             This is where the cheapest plan stops being the best plan. The differences that matter are
-                            storage type, whether a domain is included, and whether you get a CDN and daily backups.
+                            storage type, free mailboxes, and whether you get a CDN and daily backups. Every plan card
+                            now shows a free domain — free for the first year on Premium and up; Single&apos;s card shows
+                            it included without stating a term (per Hostinger&apos;s plan card, 23 Dec 2026).
                         </p>
                         <div className="overflow-x-auto rounded-2xl border border-white/10 mb-4">
                             <table className="w-full text-left text-sm">
@@ -504,7 +508,7 @@ export default function Hostinger55Offer() {
                                         {PLANS.map((p) => <td key={p.name} className="p-4">{p.storage}</td>)}
                                     </tr>
                                     <tr className="border-t border-white/5">
-                                        <td className="p-4 font-medium text-white">Free domain (1 yr)</td>
+                                        <td className="p-4 font-medium text-white">Free domain</td>
                                         {PLANS.map((p) => <td key={p.name} className="p-4"><Tick on={p.domain} /></td>)}
                                     </tr>
                                     <tr className="border-t border-white/5">
@@ -528,7 +532,7 @@ export default function Hostinger55Offer() {
                                         {PLANS.map((p) => <td key={p.name} className="p-4"><Tick on={p.priority} /></td>)}
                                     </tr>
                                     <tr className="border-t border-white/5">
-                                        <td className="p-4 font-medium text-white">Mailboxes</td>
+                                        <td className="p-4 font-medium text-white">Free mailboxes (1 yr)</td>
                                         {PLANS.map((p) => <td key={p.name} className="p-4">{p.mail}</td>)}
                                     </tr>
                                 </tbody>
@@ -537,7 +541,7 @@ export default function Hostinger55Offer() {
                         <p className="text-gray-300 leading-8">
                             Notice the jump between Premium and Unlimited. That is where SSD becomes{" "}
                             <strong className="text-white">NVMe</strong>, weekly backups become daily, and you gain a CDN,
-                            Node.js and priority support — for ₹80/mo more. It is the single best-value step in the range.
+                            Node.js and priority support — for ₹80/mo more with the code. It is the single best-value step in the range.
                         </p>
                     </section>
 
@@ -580,17 +584,14 @@ export default function Hostinger55Offer() {
                                         <td className="p-4 font-medium text-white">Inodes (files)</td>
                                         {PLANS.map((p) => <td key={p.name} className="p-4">{p.inodes}</td>)}
                                     </tr>
-                                    <tr className="border-t border-white/5">
-                                        <td className="p-4 font-medium text-white">Mailboxes</td>
-                                        {PLANS.map((p) => <td key={p.name} className="p-4">{p.mail}</td>)}
-                                    </tr>
                                 </tbody>
                             </table>
                         </div>
                         <p className="text-sm text-gray-500 mb-5">
                             Caps from Hostinger&apos;s published plan-limits documentation for plans bought under the
-                            current generation. Mailbox counts are the hPanel caps; email is included free for the first
-                            year on longer terms and billed after that.
+                            current generation. Free mailboxes are on the plan cards instead: none on Single, 2 per
+                            website on Premium, unlimited per website on Unlimited and Cloud Pro (Fair Usage Policy) —
+                            free for the first year, billed after that.
                         </p>
                         <p className="text-gray-300 leading-8 mb-5">
                             Read that table and the thing people worry about — storage — turns out to be the wrong worry.
@@ -643,15 +644,15 @@ export default function Hostinger55Offer() {
                                     </tr>
                                 </thead>
                                 <tbody className="text-gray-300">
-                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Price with code</td><td className="p-4 text-emerald-400 font-bold">₹55.20/mo</td><td className="p-4 text-emerald-400 font-bold">₹111.20/mo</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Price with code</td><td className="p-4 text-emerald-400 font-bold">₹55.20/mo</td><td className="p-4 text-emerald-400 font-bold">₹119.20/mo</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Charged today (with GST)</td><td className="p-4">₹3,126.53</td><td className="p-4">₹6,751.49</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Websites</td><td className="p-4">1</td><td className="p-4">3</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Storage</td><td className="p-4">10 GB SSD</td><td className="p-4">20 GB SSD</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">RAM</td><td className="p-4">1 GB</td><td className="p-4">2 GB</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">MySQL databases</td><td className="p-4">2</td><td className="p-4">10</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Bandwidth</td><td className="p-4 text-amber-300">100 GB/mo</td><td className="p-4">Unlimited</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Mailboxes</td><td className="p-4">1</td><td className="p-4">2</td></tr>
-                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Free domain (1 yr)</td><td className="p-4 text-gray-500">No</td><td className="p-4 text-emerald-400">Yes</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Free mailboxes (1 yr)</td><td className="p-4 text-gray-500">None</td><td className="p-4">2 per site</td></tr>
+                                    <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Free domain</td><td className="p-4 text-emerald-400">Yes (term not stated)</td><td className="p-4 text-emerald-400">Yes, 1 yr</td></tr>
                                     <tr className="border-t border-white/5"><td className="p-4 font-medium text-white">Renews at</td><td className="p-4 text-amber-300">₹289/mo</td><td className="p-4 text-amber-300">₹449/mo</td></tr>
                                 </tbody>
                             </table>
@@ -666,9 +667,10 @@ export default function Hostinger55Offer() {
                         </p>
                         <p className="text-gray-300 leading-8">
                             I want to correct something this page used to say, and that a lot of Indian hosting pages still
-                            say: that Premium&apos;s free domain closes most of the price gap. It does not. A first-year
-                            .com promo runs around ₹149 and a .in around ₹99, against a ₹3,171.84 gap over the term. The
-                            free domain is a nice extra, not an argument. Buy Premium for the RAM, the databases and the
+                            say: that Premium&apos;s free domain closes most of the price gap. It does not — Single&apos;s
+                            plan card now shows a free domain too, and even where it did not, a first-year .com promo
+                            runs around ₹149 and a .in around ₹99, against a ₹3,624.96 gap over the term. The
+                            free domain is not an argument for Premium. Buy Premium for the RAM, the databases and the
                             unmetered bandwidth, or do not buy it. Domain pricing in detail is in my{" "}
                             <Link href="/blog/hostinger-domain-price-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
                                 Hostinger domain price guide
@@ -765,8 +767,8 @@ export default function Hostinger55Offer() {
                                     </tr>
                                     <tr className="border-t border-white/5">
                                         <td className="p-4 font-medium text-white">Domain, year 1</td>
-                                        <td className="p-4">.com promo (not included on Single)</td>
-                                        <td className="p-4">~₹149</td>
+                                        <td className="p-4">Free domain shown on Single&apos;s plan card (23 Dec 2026)</td>
+                                        <td className="p-4">₹0</td>
                                     </tr>
                                     <tr className="border-t border-white/5">
                                         <td className="p-4 font-medium text-white">Domain, years 2-8</td>
@@ -776,7 +778,7 @@ export default function Hostinger55Offer() {
                                     <tr className="border-t border-white/5 bg-white/5">
                                         <td className="p-4 font-bold text-white">Eight-year total</td>
                                         <td className="p-4">Before add-ons and GST on the domain</td>
-                                        <td className="p-4 font-bold text-white">~₹26,600-₹29,500</td>
+                                        <td className="p-4 font-bold text-white">~₹26,500-₹29,300</td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -784,7 +786,8 @@ export default function Hostinger55Offer() {
                         <p className="text-gray-300 leading-8 mb-5">
                             Look at the second row against the first. Four years of promo hosting costs ₹3,126.53; the next
                             four years cost ₹16,368.96 at today&apos;s renewal rate. Same server, same plan, five times the
-                            money. Email is the same shape — free for the first year, billed after — and if you ever move
+                            money. Email on Single is not in this table because Single&apos;s card includes no free mailbox
+                            at all — any mailbox is a separate purchase from day one — and if you ever move
                             the domain away, a .com transfer-in runs about ₹969.
                         </p>
                         <p className="text-gray-300 leading-8">
@@ -814,18 +817,19 @@ export default function Hostinger55Offer() {
                                 </p>
                             </div>
                             <div className="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-6">
-                                <h3 className="text-lg font-bold text-white mb-2">2. Single has no free domain</h3>
+                                <h3 className="text-lg font-bold text-white mb-2">2. Single has no free mailbox</h3>
                                 <p className="text-gray-300 leading-8">
-                                    Every other plan includes a domain free for the first year. Single does not — Hostinger
-                                    says so in its own hosting FAQ. Budget about ₹149 for a first-year .com or ₹99 for a
-                                    .in. That is a small line item, not a reason to jump to Premium; jump to Premium for
-                                    the RAM and the databases if you need them.
+                                    Single&apos;s plan card shows a free domain, but the free mailbox is marked as not
+                                    included. Premium gets 2 mailboxes per website and Unlimited gets unlimited, both free
+                                    for the first year. If you want you@yourdomain.com on Single, that is a separate
+                                    business email purchase. Small line item, not a reason to jump to Premium on its own;
+                                    jump to Premium for the RAM and the databases if you need them.
                                 </p>
                             </div>
                             <div className="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-6">
-                                <h3 className="text-lg font-bold text-white mb-2">3. Renewal is 4-5× the promo rate</h3>
+                                <h3 className="text-lg font-bold text-white mb-2">3. Renewal is 2.6-4.2× the sale price</h3>
                                 <p className="text-gray-300 leading-8">
-                                    Single renews at ₹289/mo, Premium ₹449, Unlimited ₹649, Cloud Startup ₹1,599. The
+                                    Single renews at ₹289/mo, Premium ₹449, Unlimited ₹649, Cloud Pro ₹1,599. The
                                     48-month term is not an upsell — it is the mechanism that delays this for four years.
                                     Set a calendar reminder six weeks before it lands. Full breakdown in my{" "}
                                     <Link href="/blog/hostinger-renewal-price-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
@@ -840,22 +844,20 @@ export default function Hostinger55Offer() {
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-white mb-4">Does the ₹69 Single plan include a free domain?</h2>
                         <p className="text-gray-300 leading-8 mb-5">
-                            <strong className="text-white">No.</strong> Hostinger&apos;s own web hosting FAQ puts it in one
-                            sentence: with the exception of the Single plan, all its hosting options include a free domain
-                            when you buy a term longer than a year. Single is the exception, and it has been the exception
-                            for as long as the tier has existed.
+                            <strong className="text-white">Yes — free domain included, per Hostinger&apos;s plan card
+                            (checked 23 December 2026).</strong> This page used to say no, because Single was long the one
+                            tier without a bundled domain. The current Single card shows{" "}
+                            <strong className="text-white">&ldquo;Free domain&rdquo;</strong> ticked.
                         </p>
                         <p className="text-gray-300 leading-8 mb-5">
-                            Worth flagging, because it will confuse you at some point: the plan cards on some Hostinger
-                            India landing pages render a shared feature list across all four tiers, so a{" "}
-                            <strong className="text-white">&ldquo;Free domain&rdquo;</strong> bullet can appear on the
-                            Single card even though the FAQ on the same site says otherwise. Do not argue with the card.
-                            Put Single in the cart and read the order summary — if a domain is genuinely included it will
-                            be itemised there at ₹0.00.
+                            One difference worth knowing: Premium, Unlimited and Cloud Pro spell it out as &ldquo;Domain -
+                            free for 1 year&rdquo;, while Single&apos;s card does not state a term. Put Single in the cart and
+                            read the order summary — the domain should be itemised there at ₹0.00, and that line is what
+                            you are actually buying.
                         </p>
                         <p className="text-gray-300 leading-8">
                             Three things to know whichever way it lands for you.{" "}
-                            <strong className="text-white">One:</strong> a free domain is always first year only — a .com
+                            <strong className="text-white">One:</strong> on Premium and up the free domain is first year only, and it is safest to budget Single the same way — a .com
                             renews at roughly ₹1,000-₹1,400 a year afterwards, so the &ldquo;free&rdquo; part is a ₹149
                             discount, not a permanent saving. <strong className="text-white">Two:</strong> buying one
                             yourself is cheap anyway, around ₹149 for a .com promo or ₹99 for a .in.{" "}
@@ -924,8 +926,8 @@ export default function Hostinger55Offer() {
                             ))}
                         </div>
                         <p className="mt-6 text-gray-300 leading-8">
-                            My honest pick is <strong className="text-white">Unlimited at ₹159.20/mo</strong>. Single is the
-                            cheapest number on the page but it is SSD, has no domain, no CDN and only weekly backups. If
+                            My honest pick is <strong className="text-white">Unlimited at ₹199.20/mo</strong>. Single is the
+                            cheapest number on the page but it is SSD, has no free mailbox, no CDN and only weekly backups. If
                             budget is genuinely the constraint, compare against everything else under ₹200 in{" "}
                             <Link href="/blog/cheap-web-hosting-under-200-india" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
                                 cheap web hosting under ₹200
@@ -1025,7 +1027,7 @@ export default function Hostinger55Offer() {
                         <p className="text-gray-300 leading-8 mb-5">
                             <strong className="text-white">You pay only the prorated difference for the months left on your
                             term, and the upgrade takes a few minutes in hPanel with the site staying live.</strong> That
-                            single fact is why buying Single first is a low-risk decision and buying Cloud Startup
+                            single fact is why buying Single first is a low-risk decision and buying Cloud Pro
                             &ldquo;to be safe&rdquo; is not.
                         </p>
                         <p className="text-gray-300 leading-8 mb-4">Four signs you have outgrown Single, in the order you will meet them:</p>
@@ -1114,7 +1116,7 @@ export default function Hostinger55Offer() {
                             <li>Open the Hostinger India pricing page <strong className="text-white">through a referral link</strong>, not the plain homepage.</li>
                             <li>Confirm the <strong className="text-white">&ldquo;Referral code applied&rdquo;</strong> badge appears above the plan cards.</li>
                             <li>Select the <strong className="text-white">48-month term</strong> — this is where the advertised monthly rate comes from.</li>
-                            <li>Pick your plan. Check the price reads ₹55.20, ₹111.20, ₹159.20 or ₹479.20 and not the undiscounted figure.</li>
+                            <li>Pick your plan. Check the price reads ₹55.20, ₹119.20, ₹199.20 or ₹479.20 and not the undiscounted figure.</li>
                             <li><strong className="text-white">Untick the pre-selected add-ons</strong> at checkout. This is where a cheap plan quietly doubles.</li>
                             <li><strong className="text-white">Expand the order summary and check the total.</strong> Single on 48 months should read ₹3,126.53 with 18% GST. Anything higher means an add-on is still on. GST-registered? Tick &ldquo;Add company details&rdquo; and enter your GSTIN before you pay.</li>
                             <li>Set a renewal reminder for six weeks before the term ends. This one habit is worth more than the discount.</li>
@@ -1132,7 +1134,7 @@ export default function Hostinger55Offer() {
                     <section className="mb-12 rounded-2xl border border-purple-500/30 bg-gradient-to-br from-purple-900/30 to-indigo-900/20 p-8">
                         <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">Get Hostinger&apos;s cheapest plan at ₹55.20/mo</h2>
                         <p className="text-gray-300 leading-8 mb-6">
-                            86% off Single — ₹3,126.53 for four years once GST goes on — or ₹159.20/mo for Unlimited with
+                            86% off Single — ₹3,126.53 for four years once GST goes on — or ₹199.20/mo for Unlimited with
                             NVMe, a CDN, daily backups and a free domain. Free SSL, free migration and 30 days to change
                             your mind on every tier. The code applies itself; check the badge before you pay, and check the
                             order summary total against the table above.

@@ -60,7 +60,7 @@ export default function WhatAreAIAgents2026Guide() {
     {
       question: "What are examples of AI agents in 2026?",
       answer:
-        "Examples include ChatGPT Work (OpenAI's agent inside ChatGPT, launched 9 July 2026), Gemini Spark (Google's 24/7 personal agent, available as of September 2026 to Google AI Ultra and Google AI Pro subscribers in many countries), Claude Opus 5 from Anthropic, coding agents such as Codex and Claude Code, and no-code business bots that handle support and scheduling.",
+        "Examples include ChatGPT Dots (OpenAI's always-on agents, launched 29 September 2026 and extended to ChatGPT Plus from 2 December 2026), Gemini Spark (Google's 24/7 personal agent, live in India for Google AI Pro and Ultra subscribers since 29 July 2026), Tasks in Gemini (rolling out free in India since November 2026), coding agents such as Codex and Claude Code running models like Claude Opus 5.5, and no-code business bots that handle support and scheduling.",
     },
     {
       question: "Do I need coding to use AI agents?",
@@ -80,14 +80,14 @@ export default function WhatAreAIAgents2026Guide() {
     {
       question: "How do I start using an AI agent?",
       answer:
-        "Begin with a no-code builder or ChatGPT Work (Free and Go accounts get limited Work access in the ChatGPT desktop app), pick one simple repetitive task, and expand once you trust the results.",
+        "Begin with a free option such as Tasks in Gemini or a no-code builder, pick one simple repetitive task, and expand once you trust the results. ChatGPT users no longer need a separate Work tab: since 14 December 2026 Work's tools run inside the main chat.",
     },
   ];
 
   const keyTakeaways = [
     "An AI agent understands a goal, plans, and takes actions, going beyond a chatbot's text replies.",
     "Agentic AI is the defining 2026 narrative as tools start doing work, not just answering.",
-    "Real examples include ChatGPT Work, Gemini Spark, coding agents like Codex and Claude Code, and no-code business bots.",
+    "Real examples include ChatGPT Dots, Gemini Spark, Tasks in Gemini, coding agents like Codex and Claude Code, and no-code business bots.",
     "You can start with no coding by using ready agents or visual builders.",
     "Give agents limited permissions and review actions, since they can make mistakes.",
   ];
@@ -110,7 +110,7 @@ export default function WhatAreAIAgents2026Guide() {
               "What are AI agents? This 2026 beginner guide explains how AI agents work, real examples, top tools and how to start using them, in plain simple language.",
             image: imageUrl,
             datePublished: "2026-06-04",
-            dateModified: "2026-09-13",
+            dateModified: "2026-12-23",
             author: {
               "@type": "Person",
               name: "Mohit Koli",
@@ -217,6 +217,8 @@ export default function WhatAreAIAgents2026Guide() {
             <span>By Mohit Koli</span>
             <span>•</span>
             <span>June 4, 2026</span>
+            <span>•</span>
+            <span>Updated 23 December 2026</span>
             <span>•</span>
             <span>15 min read</span>
           </div>
@@ -452,7 +454,7 @@ export default function WhatAreAIAgents2026Guide() {
                   <td className="p-4 font-semibold text-indigo-300">Example</td>
                   <td className="p-4">Basic FAQ bot</td>
                   <td className="p-4">Voice assistant</td>
-                  <td className="p-4 text-green-400">ChatGPT Work / Gemini Spark</td>
+                  <td className="p-4 text-green-400">ChatGPT Dots / Gemini Spark</td>
                 </tr>
               </tbody>
             </table>
@@ -553,15 +555,14 @@ export default function WhatAreAIAgents2026Guide() {
               <div>
                 <p className="font-bold">Built-in Agent Modes</p>
                 <p className="text-sm text-gray-400">
-                  The big assistants now ship agent features: ChatGPT Work (OpenAI,
-                  since 9 July 2026) takes a goal, works across your connected apps and
-                  files for hours and can run Scheduled Tasks while you are away; Gemini
-                  Spark (Google, announced 19 May 2026) is a 24/7 personal agent that, as
-                  of September 2026, is available to Google AI Ultra and Google AI Pro
-                  subscribers in many countries; and Claude runs on Opus 5 (24 July
-                  2026). ChatGPT Work is on web and mobile for paid plans, while in the
-                  ChatGPT desktop app for Windows and Mac, Chat, Work and Codex are
-                  available on every plan, including Free. Best for: trying agents with
+                  The big assistants now ship agent features: ChatGPT Dots (OpenAI,
+                  launched 29 September 2026) are always-on agents that keep working
+                  in their own cloud computer after you close the app, and reached the
+                  $20 Plus plan from 2 December 2026; Gemini Spark (Google) is a 24/7
+                  personal agent for Google AI Pro and Ultra subscribers, live in India
+                  since 29 July 2026; and Tasks in Gemini is rolling out free in India
+                  from November 2026. Since 14 December 2026, ChatGPT&apos;s old Work
+                  tab has been merged into the main chat. Best for: trying agents with
                   zero setup.
                 </p>
               </div>
@@ -574,8 +575,12 @@ export default function WhatAreAIAgents2026Guide() {
                 <p className="font-bold">No-Code Agent Builders</p>
                 <p className="text-sm text-gray-400">
                   Visual, drag-and-connect platforms let you build a custom agent by
-                  describing tasks and linking your apps, no programming needed. Best
-                  for: small businesses and non-coders.
+                  describing tasks and linking your apps, no programming needed. If you
+                  outgrow hosted plans, open-source n8n can be self-hosted (see our{" "}
+                  <Link href="/blog/hostinger-n8n-hosting-india-2026" className="text-indigo-400 underline hover:text-indigo-300">
+                    n8n hosting guide for India
+                  </Link>
+                  ). Best for: small businesses and non-coders.
                 </p>
               </div>
             </div>
@@ -595,48 +600,69 @@ export default function WhatAreAIAgents2026Guide() {
           </div>
 
           <h3 className="text-2xl font-bold mt-10 mb-4">
-            What the Big Three Ship Right Now (September 2026)
+            What the Big Three Ship Right Now (December 2026)
           </h3>
           <div className="space-y-4 mb-10">
             <div className="p-5 bg-white/5 rounded-xl border border-white/10">
-              <p className="font-bold text-blue-400 mb-2">ChatGPT Work (OpenAI)</p>
+              <p className="font-bold text-blue-400 mb-2">ChatGPT Dots (OpenAI)</p>
               <p className="text-sm text-gray-400">
-                Launched 9 July 2026, powered by GPT-5.6. OpenAI says it &quot;can take
-                action across your apps and files, stay with a project for hours if
-                needed, and turn a goal into finished work&quot;. It creates sheets,
-                slides, docs and web apps, and its Scheduled Tasks can turn new
-                Microsoft Teams and Slack messages into updated docs or slides. It is
-                built with Codex technology, which OpenAI says more than 5 million
-                people use every week (over 1 million outside software development).
-                It reached Pro, Enterprise and Edu first on web and mobile, then Plus
-                and Business, while the Windows and Mac desktop app offers Chat, Work
-                and Codex on every plan, including Free.
+                Launched at OpenAI DevDay on 29 September 2026 and powered by GPT-6
+                Astra. Each dot runs in its own cloud environment with its own
+                browser, so it keeps working after you close the app, and it can work
+                in ChatGPT, Slack and Teams. It started on Pro ($100/month and up) and
+                Business Premium; from 2 December 2026 OpenAI began a gradual,
+                account-by-account rollout to the $20 Plus plan in every region where
+                Plus is sold, for users aged 18 and over. Shopping through ChatGPT
+                Wallet is US-only. Full Hinglish breakdown:{" "}
+                <Link href="/blog/chatgpt-dots-agent-kya-hai-2026" className="text-indigo-400 underline hover:text-indigo-300">
+                  ChatGPT Dots agent kya hai
+                </Link>
+                .
               </p>
             </div>
             <div className="p-5 bg-white/5 rounded-xl border border-white/10">
-              <p className="font-bold text-indigo-400 mb-2">Gemini Spark (Google)</p>
+              <p className="font-bold text-indigo-400 mb-2">Gemini Spark and Tasks in Gemini (Google)</p>
               <p className="text-sm text-gray-400">
-                Announced 19 May 2026 as &quot;a 24/7 personal AI agent&quot;. It runs
-                recurring tasks and triggers, learns custom skills, works across Gmail,
-                Docs and Slides, connects to Canva, OpenTable and Instacart, and keeps
-                working when your device is closed or locked. As of September 2026 it
-                is available to Google AI Ultra subscribers in most countries where
-                Gemini Apps are supported (not the EEA, Nigeria, Switzerland or the UK)
-                and to Google AI Pro subscribers in the US and 160+ other countries.
+                Gemini Spark, announced 19 May 2026 as &quot;a 24/7 personal AI
+                agent&quot;, runs recurring tasks across Gmail, Docs and Sheets and
+                keeps working when your device is closed. Google rolled it out in
+                India on 29 July 2026 to Google AI Pro and Ultra subscribers (it is
+                not part of AI Plus). In November 2026 Google also began rolling out
+                Tasks in Gemini, running on Gemini 4 Hydrogen, free of charge in the
+                US, Japan, Korea, Canada, Australia and India; making calls and
+                payments for you is US-only for now. How to use it:{" "}
+                <Link href="/blog/gemini-tasks-india-free-kaise-use-kare" className="text-indigo-400 underline hover:text-indigo-300">
+                  Gemini Tasks India me free
+                </Link>
+                .
               </p>
             </div>
             <div className="p-5 bg-white/5 rounded-xl border border-white/10">
-              <p className="font-bold text-purple-400 mb-2">Claude Opus 5 (Anthropic)</p>
+              <p className="font-bold text-purple-400 mb-2">Claude Opus 5.5 (Anthropic)</p>
               <p className="text-sm text-gray-400">
-                Released 24 July 2026. It is the default model on Claude Max and the
-                strongest on Claude Pro, and is available in Claude.ai, Claude Code and
-                the API at $5/$25 per million tokens. An effort setting lets you trade
-                cost against capability, and Anthropic says it &quot;outperforms every
-                other model at any given cost&quot; on the OSWorld 2.0 computer-use
-                benchmark.
+                Released 22 September 2026 as the first model in the Claude 5.5
+                family. Anthropic says it performs close to its top Claude Fable 5.1
+                model on most work while costing about 40% less to run than Opus 5,
+                and generates output more than 30% faster. It powers Claude.ai and
+                Claude Code, and is available on AWS, Google Cloud and Microsoft
+                Azure.
               </p>
             </div>
           </div>
+
+          <p className="text-gray-300 mb-6">
+            Which one should you actually try first from India? We compare all three
+            side by side, including which features are not yet available here, in{" "}
+            <Link href="/blog/dots-vs-gemini-tasks-vs-hostinger-agent-2026" className="text-indigo-400 underline hover:text-indigo-300">
+              Dots vs Gemini Tasks vs Hostinger Agent
+            </Link>
+            . If you run a website, your hosting dashboard may already include an
+            agent too; see{" "}
+            <Link href="/blog/hostinger-ai-agents-kaunsa-kis-kaam-2026" className="text-indigo-400 underline hover:text-indigo-300">
+              Hostinger&apos;s AI agent products explained
+            </Link>
+            .
+          </p>
 
           <div className="bg-gradient-to-r from-blue-600/20 to-indigo-600/20 border-l-4 border-blue-500 p-6 my-8 rounded-r-2xl">
             <h3 className="text-xl font-bold mb-2">🛠️ Want to build one yourself?</h3>
@@ -836,7 +862,7 @@ export default function WhatAreAIAgents2026Guide() {
             delegates pieces to specialist agents, much like a small team of coworkers.
           </p>
 
-          <h3 className="text-2xl font-bold mt-10 mb-4">What Changed in Summer 2026</h3>
+          <h3 className="text-2xl font-bold mt-10 mb-4">What Changed in the Second Half of 2026</h3>
           <ul className="list-disc pl-6 text-gray-300 space-y-3 mb-8">
             <li>
               <strong>Better computer use.</strong> On 3 September 2026 OpenAI
@@ -858,13 +884,20 @@ export default function WhatAreAIAgents2026Guide() {
               now shipping.
             </li>
             <li>
-              <strong>The buttons keep changing.</strong> OpenAI has consolidated its
-              agent products: Operator was folded into ChatGPT agent, ChatGPT agent is
-              no longer available (users are pointed to ChatGPT Work, launched 9 July
-              2026), and the Atlas browser was scheduled to stop working on 9 August
-              2026 in favour of browser features in ChatGPT and the new ChatGPT desktop
-              app. The lesson: learn the skill of describing goals and supervising, not
-              one specific button.
+              <strong>Agents for everyone, not just power users.</strong> GPT-6 became
+              the default in ChatGPT from 7 October 2026 (GPT-6 Sol on paid plans,
+              GPT-6 Luna on Free and Go), Dots moved down from Pro to Plus in December,
+              and Tasks in Gemini went free in India in November. Always-on agents are
+              no longer a $100-a-month experiment.
+            </li>
+            <li>
+              <strong>The buttons keep changing.</strong> OpenAI keeps consolidating its
+              agent products: Operator was folded into ChatGPT agent, ChatGPT agent gave
+              way to ChatGPT Work (9 July 2026), the Atlas browser stopped on 9 August
+              2026, and on 14 December 2026 the separate Work tab was merged into the
+              main chat, with Work&apos;s browsing and file tools now running inside
+              normal conversations. The lesson: learn the skill of describing goals and
+              supervising, not one specific button.
             </li>
           </ul>
           <p className="text-gray-300 mb-6">
