@@ -3,6 +3,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import CopyCode from "@/components/CopyCode";
 import RelatedPosts from "@/components/RelatedPosts";
+import Calculator from "@/app/tools/hosting-cost-calculator/Calculator";
 import {
     HOSTINGER_CODE,
     VPS_OS_TEMPLATES,
@@ -11,6 +12,8 @@ import {
     VPS_REGIONS,
     VM_PLANS,
     inr,
+    vpsBill,
+    vpsRate,
     withCode,
 } from "@/data/hostinger-vps";
 
@@ -19,9 +22,11 @@ const CANONICAL = "https://mohitkoli.in/blog/hostinger-kvm-vps-plans-india-2026"
 const HINGLISH = "/blog/hostinger-vps-review-hindi-2026";
 const IMAGE = "https://mohitkoli.in/assets/blog/best-vps-hosting-india-2026.png";
 const PUBLISHED = "2026-09-07T00:00:00.000Z";
-// KVM prices re-read on hostinger.com/in/vps-hosting on 23 Dec 2026 (unchanged from 18 Dec).
-const VERIFIED = "23 December 2026";
-const MODIFIED = "2026-12-23T00:00:00.000Z";
+// KVM prices re-read on hostinger.com/in/pricing on 28 Dec 2026 (unchanged from 23 Dec).
+const VERIFIED = "28 December 2026";
+// Feature list and SLA wording come from hostinger.com/in/vps-hosting, last read on this date.
+const FEATURES_CHECKED = "23 December 2026";
+const MODIFIED = "2026-12-28T00:00:00.000Z";
 const TITLE = "Hostinger VPS Pricing India 2026: KVM 1-8 From ₹599/mo";
 
 /** 24-month upfront totals exactly as the plan cards print them ("Today you pay…"). */
@@ -33,6 +38,7 @@ const PRICE_HISTORY = [
     { date: "1 Dec 2026", kvm1: 599, kvm2: 779, kvm4: 1099, kvm8: 2199, note: "Black Friday — KVM 2 dipped ₹20" },
     { date: "18 Dec 2026", kvm1: 599, kvm2: 799, kvm4: 1099, kvm8: 2199, note: "KVM 2 back to ₹799" },
     { date: "23 Dec 2026", kvm1: 599, kvm2: 799, kvm4: 1099, kvm8: 2199, note: "Unchanged" },
+    { date: "28 Dec 2026", kvm1: 599, kvm2: 799, kvm4: 1099, kvm8: 2199, note: "Unchanged" },
 ];
 
 export const metadata: Metadata = {
@@ -52,7 +58,7 @@ export const metadata: Metadata = {
 
         // LONG-TAIL — FAQ and specific sections
         "which hostinger vps plan is best", "hostinger vps pricing yearly", "hostinger vps monthly cost",
-        "hostinger vps price increase", "hostinger vps price history", "hostinger vps price list",
+        "hostinger vps 1 month price", "hostinger vps 12 month price", "hostinger vps price increase", "hostinger vps price history", "hostinger vps price list",
         "hostinger kvm 1 vs kvm2", "hostinger kvm 2 specs", "hostinger vps free trial",
 
         // SUPPORTING / semantic
@@ -119,15 +125,15 @@ const PLANS = VPS_PLANS.map((p) => ({
 const FAQ = [
     {
         q: "How much does Hostinger VPS cost in India?",
-        a: "On the current sale, KVM 1 is ₹599/mo, KVM 2 is ₹799/mo, KVM 4 is ₹1,099/mo and KVM 8 is ₹2,199/mo. Those rates require paying the full term upfront and apply to your first purchase only — the plans renew at ₹999, ₹1,199, ₹2,399 and ₹4,399 per month respectively. Prices verified on Hostinger's India VPS page on 23 December 2026.",
+        a: "On the current sale, KVM 1 is ₹599/mo, KVM 2 is ₹799/mo, KVM 4 is ₹1,099/mo and KVM 8 is ₹2,199/mo. Those rates require paying the full term upfront and apply to your first purchase only — the plans renew at ₹999, ₹1,199, ₹2,399 and ₹4,399 per month respectively. Prices verified on Hostinger's India pricing page on 28 December 2026.",
     },
     {
         q: "How much is Hostinger VPS for one year?",
-        a: "The headline rates are for a 24-month term paid upfront, so a year's share at those rates is ₹7,188 on KVM 1, ₹9,588 on KVM 2, ₹13,188 on KVM 4 and ₹26,388 on KVM 8, before 18% GST. The same year at the renewal rates is ₹11,988, ₹14,388, ₹28,788 and ₹52,788. On 23 December 2026 Hostinger's India VPS page showed only the 24-month price; a shorter term usually carries a smaller discount, so check the cart for the exact 12-month total.",
+        a: "On the 12-month term: ₹8,388 for KVM 1, ₹11,148 for KVM 2, ₹15,108 for KVM 4 and ₹30,228 for KVM 8, before 18% GST (28 December 2026). The next year renews at ₹1,149, ₹1,399, ₹2,599 and ₹4,699 per month, which is higher than the 24-month plan's renewal rate on every tier.",
     },
     {
         q: "What is the Hostinger VPS monthly cost?",
-        a: "₹599 (KVM 1), ₹799 (KVM 2), ₹1,099 (KVM 4) and ₹2,199 (KVM 8) — but that is an average, not a bill. Hostinger's page says all plans are paid upfront and the monthly rate is the total divided by the months in the plan. On the 24-month term you actually pay ₹14,376, ₹19,176, ₹26,376 or ₹52,776 on day one, plus 18% GST.",
+        a: "If you pay month to month, the first month is ₹999 (KVM 1), ₹1,199 (KVM 2), ₹1,899 (KVM 4) or ₹3,699 (KVM 8), and from the second month it is ₹1,649, ₹2,099, ₹3,499 or ₹6,199. The advertised ₹599, ₹799, ₹1,099 and ₹2,199 are averages on the 24-month term, billed as ₹14,376, ₹19,176, ₹26,376 or ₹52,776 on day one. All figures exclude 18% GST.",
     },
     {
         q: "Has the Hostinger VPS price increased?",
@@ -147,7 +153,7 @@ const FAQ = [
     },
     {
         q: "Hostinger VPS vs cloud hosting — which is better?",
-        a: "Cloud Pro and KVM 1 both start at ₹599/mo, but they are different products. Cloud hosting is managed — Hostinger runs the server and you get hPanel, a free domain for the first year and mailboxes. A KVM VPS is unmanaged with root access, for custom stacks like Node.js, Docker or background workers. If you only host websites, cloud is less work; if you need root, buy the VPS.",
+        a: "Cloud Pro and KVM 1 both start at ₹599/mo, but they are different products. Cloud hosting is managed — Hostinger runs the server and you get hPanel and mailboxes. A KVM VPS is unmanaged with root access, for custom stacks like Node.js, Docker or background workers. If you only host websites, cloud is less work; if you need root, buy the VPS.",
     },
     {
         q: "Which Hostinger KVM plan is best?",
@@ -227,6 +233,8 @@ const TOC = [
     ["plans", "Hostinger VPS price list"],
     ["features", "What every KVM plan includes"],
     ["renewal", "Renewal price — the year-two number"],
+    ["monthly-vs-yearly", "Monthly vs 12-month vs 24-month price"],
+    ["calculator", "VPS cost calculator"],
     ["price-history", "Price history and the upfront bill"],
     ["vm-plans", "Cheaper ₹499 VM plans"],
     ["which-plan", "Which KVM plan to buy"],
@@ -487,7 +495,7 @@ export default function HostingerKvmVpsPlans() {
                         <h2 className="text-3xl font-bold text-white mb-4">What every Hostinger KVM plan includes</h2>
                         <p className="text-gray-300 leading-8 mb-6">
                             The plans differ only in how much CPU, RAM, storage and bandwidth you get. Everything below
-                            comes with all four, as listed on Hostinger&apos;s VPS page on {VERIFIED}.
+                            comes with all four, as listed on Hostinger&apos;s VPS page on {FEATURES_CHECKED}.
                         </p>
                         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                             {[
@@ -501,6 +509,7 @@ export default function HostingerKvmVpsPlans() {
                                 ["Wanguard DDoS filtering", "Filters harmful traffic before it reaches your server."],
                                 ["Hostinger Agent + public API", "An AI assistant in hPanel for server tasks, and a public API for automation."],
                                 ["One-click templates", `Linux distributions (${VPS_OS_TEMPLATES.slice(0, 4).join(", ")} and more), control panels and apps.`],
+                                ["Free domain for 1 year", "Listed on all four KVM plans. After the first year the domain renews at its standard rate."],
                                 ["Global data centres", `Regions in ${VPS_REGIONS.join(", ")}.`],
                                 ["30-day money-back guarantee", "Enough time to deploy your real application and see whether the plan fits."],
                             ].map(([title, body]) => (
@@ -553,6 +562,91 @@ export default function HostingerKvmVpsPlans() {
                                 hosting cost calculator
                             </Link>.
                         </p>
+                    </section>
+
+                    {/* ---------- Billing terms ---------- */}
+                    <section id="monthly-vs-yearly" className="mb-14 scroll-mt-28">
+                        <h2 className="text-3xl font-bold text-white mb-4">Hostinger VPS monthly vs yearly price</h2>
+                        <p className="text-gray-300 leading-8 mb-6">
+                            The term you pick changes the renewal rate as well as the sale price. KVM 1 renews at ₹999/mo
+                            on the 24-month term, ₹1,149 on 12 months and ₹1,649 month to month. Prices are from
+                            Hostinger&apos;s India pricing page on {VERIFIED}, before 18% GST.
+                        </p>
+                        <div className="overflow-x-auto rounded-2xl border border-white/10 mb-8">
+                            <table className="w-full text-left text-sm">
+                                <thead className="bg-white/5 text-gray-200">
+                                    <tr>
+                                        <th className="p-4 font-semibold">Plan</th>
+                                        <th className="p-4">1 month</th>
+                                        <th className="p-4">12 months</th>
+                                        <th className="p-4">24 months</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="text-gray-300">
+                                    {VPS_PLANS.map((p, i) => (
+                                        <tr key={p.name} className={`border-t border-white/5 ${i % 2 === 0 ? "bg-white/[0.02]" : ""}`}>
+                                            <td className="p-4 font-medium text-white">{p.name}</td>
+                                            {([1, 12, 24] as const).map((t) => (
+                                                <td key={t} className="p-4">
+                                                    <span className="block text-white">{inr(vpsRate(p, t).sale)}/mo</span>
+                                                    <span className="block text-xs text-gray-400">Pay {inr(vpsBill(p, t, t).first)} today</span>
+                                                    <span className="block text-xs text-red-400">Renews {inr(vpsRate(p, t).renewal)}/mo</span>
+                                                </td>
+                                            ))}
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                        <h3 className="text-xl font-bold text-white mb-3">What four years costs on each term</h3>
+                        <div className="overflow-x-auto rounded-2xl border border-white/10">
+                            <table className="w-full text-left text-sm">
+                                <thead className="bg-white/5 text-gray-200">
+                                    <tr>
+                                        <th className="p-4 font-semibold">Plan</th>
+                                        <th className="p-4">Month to month</th>
+                                        <th className="p-4">12-month terms</th>
+                                        <th className="p-4">24-month terms</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="text-gray-300">
+                                    {VPS_PLANS.map((p, i) => (
+                                        <tr key={p.name} className={`border-t border-white/5 ${i % 2 === 0 ? "bg-white/[0.02]" : ""}`}>
+                                            <td className="p-4 font-medium text-white">{p.name}</td>
+                                            <td className="p-4">{inr(vpsBill(p, 1, 48).total)}</td>
+                                            <td className="p-4">{inr(vpsBill(p, 12, 48).total)}</td>
+                                            <td className="p-4 text-green-400">{inr(vpsBill(p, 24, 48).total)}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                        <h3 className="text-xl font-bold text-white mt-8 mb-3">Which term to pick</h3>
+                        <ul className="space-y-3 text-gray-300 leading-7">
+                            <li>
+                                <strong className="text-white">Up to 4 months: pay monthly.</strong> By month six, monthly
+                                billing has cost more than a full 12-month term on every plan. On KVM 4 that happens in
+                                month five.
+                            </li>
+                            <li>
+                                <strong className="text-white">About a year: take 12 months.</strong> KVM 1 is ₹8,388 today
+                                instead of ₹14,376.
+                            </li>
+                            <li>
+                                <strong className="text-white">Longer than a year: take 24 months.</strong> The first
+                                12-month renewal already pushes the two-year total for KVM 1 to ₹22,176, against ₹14,376.
+                            </li>
+                        </ul>
+                    </section>
+
+                    {/* ---------- Calculator ---------- */}
+                    <section id="calculator" className="mb-14 scroll-mt-28">
+                        <h2 className="text-3xl font-bold text-white mb-4">Hostinger VPS cost calculator</h2>
+                        <p className="text-gray-300 leading-8 mb-6">
+                            Pick a KVM plan, how you will pay and how long you will keep the server. You get the first bill with GST, the
+                            renewal bill, and the total across both.
+                        </p>
+                        <Calculator vpsOnly />
                     </section>
 
                     {/* ---------- Upfront bill + price history ---------- */}
@@ -789,7 +883,7 @@ export default function HostingerKvmVpsPlans() {
                         </p>
                         <p className="text-sm text-gray-400 leading-7 rounded-xl border border-amber-500/30 bg-amber-500/[0.06] p-4">
                             <strong className="text-amber-300">On uptime:</strong> Hostinger&apos;s VPS plan page does not
-                            state an uptime percentage or SLA (checked {VERIFIED}). Some reviews quote 99.9% — if
+                            state an uptime percentage or SLA (checked {FEATURES_CHECKED}). Some reviews quote 99.9% — if
                             contractual uptime matters to your business, read Hostinger&apos;s terms of service before you
                             rely on a number.
                         </p>

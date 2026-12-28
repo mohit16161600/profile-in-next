@@ -2,14 +2,14 @@
  * Hostinger KVM VPS facts shared by the English and Hinglish VPS guides, so a price change is
  * made once and both pages stay in sync.
  *
- * 24-month prices checked on hostinger.com/in/vps-hosting on 18 December 2026.
+ * 24-month prices checked on hostinger.com/in/pricing (VPS hosting tab) on 28 December 2026.
  * Referral discount: an extra 20% on the sale price for a new purchase, never on a renewal.
  * Not stated on Hostinger's VPS page on that date, so deliberately absent: any uptime SLA
  * percentage, and any India-specific data centre for VPS.
  */
 
-export const VPS_VERIFIED = "18 December 2026";
-export const VPS_VERIFIED_ISO = "2026-12-18T00:00:00.000Z";
+export const VPS_VERIFIED = "28 December 2026";
+export const VPS_VERIFIED_ISO = "2026-12-28T00:00:00.000Z";
 
 export const VPS_REFERRAL_URL = "https://www.hostinger.com/in/vps-hosting?REFERRALCODE=mohitkoli";
 export const HOSTINGER_CODE = "MOHITKOLI";
@@ -32,6 +32,31 @@ export const VPS_PLANS: readonly VpsPlan[] = [
     { name: "KVM 4", sale: 1099, regular: 3499, off: 69, renewal: 2399, vcpu: 4, ramGb: 16, diskGb: 200, bandwidthTb: 16 },
     { name: "KVM 8", sale: 2199, regular: 6199, off: 65, renewal: 4399, vcpu: 8, ramGb: 32, diskGb: 400, bandwidthTb: 32 },
 ];
+
+export type VpsTerm = 1 | 12 | 24;
+
+/**
+ * Every billing term on the India pricing page's VPS tab, pre-GST, read on 28 December 2026.
+ * `sale` is the first term, `renewal` every term after it; both per month.
+ * Not confirmed: whether the referral 20% applies to the 1- and 12-month terms.
+ */
+const VPS_SHORT_TERMS: Record<VpsPlan["name"], Record<1 | 12, { sale: number; renewal: number }>> = {
+    "KVM 1": { 1: { sale: 999, renewal: 1649 }, 12: { sale: 699, renewal: 1149 } },
+    "KVM 2": { 1: { sale: 1199, renewal: 2099 }, 12: { sale: 929, renewal: 1399 } },
+    "KVM 4": { 1: { sale: 1899, renewal: 3499 }, 12: { sale: 1259, renewal: 2599 } },
+    "KVM 8": { 1: { sale: 3699, renewal: 6199 }, 12: { sale: 2519, renewal: 4699 } },
+};
+
+export const vpsRate = (plan: VpsPlan, term: VpsTerm) =>
+    term === 24 ? { sale: plan.sale, renewal: plan.renewal } : VPS_SHORT_TERMS[plan.name][term];
+
+/** What you are actually invoiced to keep a VPS for `months`: terms are billed whole, so it rounds up. */
+export function vpsBill(plan: VpsPlan, term: VpsTerm, months: number, saleRate = vpsRate(plan, term).sale) {
+    const first = term * saleRate;
+    const renewalBill = term * vpsRate(plan, term).renewal;
+    const renewals = Math.ceil(months / term) - 1;
+    return { first, renewalBill, renewals, paidMonths: (renewals + 1) * term, total: first + renewals * renewalBill };
+}
 
 /**
  * Hostinger's microVM line ("VM 1-4"). One plan table is sold under several names:

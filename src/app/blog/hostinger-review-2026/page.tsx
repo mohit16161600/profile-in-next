@@ -728,10 +728,10 @@ export default function HostingerReview2026() {
                             slow because of plugins, unoptimised images or a resource cap — not because of the server.
                         </p>
                         <p className="text-gray-300 leading-8">
-                            For developers who need dedicated resources, the KVM VPS line is a different (and excellent-value) product — I reviewed it
+                            For developers who need dedicated resources, the KVM VPS line is a different (and excellent-value) product — I cover it
                             separately in my{" "}
-                            <Link href="/blog/hostinger-vps-hosting-review-discount" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
-                                Hostinger KVM VPS review
+                            <Link href="/blog/hostinger-kvm-vps-plans-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
+                                Hostinger VPS pricing guide
                             </Link>.
                         </p>
                     </section>

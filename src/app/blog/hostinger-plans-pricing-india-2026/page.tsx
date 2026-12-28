@@ -40,7 +40,7 @@ export const metadata: Metadata = {
 
         // SUPPORTING / semantic
         "hostinger pricing", "hostinger plans", "hostinger 2 year plan", "hostinger bd price",
-        "hostinger renewal price", "hostinger kvm plans",
+        "hostinger renewal price",
     ],
     alternates: { canonical: CANONICAL },
     openGraph: {
@@ -246,7 +246,7 @@ export default function HostingerPlansPricing() {
                     </p>
                     <p className="text-xs text-gray-500 mb-8 border-l-2 border-white/10 pl-3">
                         Disclosure: links on this page use my referral code — it applies up to 20% off at checkout on top of the sale price, and I
-                        earn a commission at no extra cost to you. Web hosting rates checked on 23 December 2026 and VPS rates on 18 December 2026 against <a className="underline" href="https://www.hostinger.com/in/pricing">Hostinger India pricing</a> and <a className="underline" href="https://www.hostinger.com/in/vps-hosting">VPS terms</a>. Hostinger rotates sales, so check the live cart before paying.
+                        earn a commission at no extra cost to you. Web hosting rates checked on 23 December 2026 and VPS rates on 28 December 2026 against <a className="underline" href="https://www.hostinger.com/in/pricing">Hostinger India pricing</a> and <a className="underline" href="https://www.hostinger.com/in/vps-hosting">VPS terms</a>. Hostinger rotates sales, so check the live cart before paying.
                     </p>
 
                     <div className="relative w-full aspect-[1200/630] mb-10 rounded-2xl overflow-hidden border border-white/10">
@@ -301,7 +301,7 @@ export default function HostingerPlansPricing() {
                             </table>
                         </div>
                         <p className="text-gray-300 leading-8">
-                            These are India-localized sale prices (web hosting last verified 23 December 2026, VPS 18 December 2026 — Hostinger rotates offers, so the live cart is
+                            These are India-localized sale prices (web hosting last verified 23 December 2026, VPS 28 December 2026 — Hostinger rotates offers, so the live cart is
                             the source of truth). One fine-print note for Indian buyers: GST is added at checkout on top of the listed
                             price, so the invoice total comes out a bit higher than price × months — check the cart summary before you pay.
                             To see how these numbers hold up against the rest of the market, my{" "}
@@ -659,9 +659,9 @@ export default function HostingerPlansPricing() {
                             </table>
                         </div>
                         <p className="text-gray-300">
-                            I wrote a full hands-on review of the KVM line here:{" "}
+                            Sale price, renewal rate, 24-month bill and price history for every tier:{" "}
                             <Link href="/blog/hostinger-kvm-vps-plans-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
-                                Hostinger KVM VPS Review — is it worth it?
+                                Hostinger VPS pricing in India — KVM 1, 2, 4 and 8
                             </Link>
                         </p>
                     </section>

@@ -7,7 +7,7 @@ const CANONICAL = "https://mohitkoli.in/tools/hosting-cost-calculator";
 export const metadata: Metadata = {
     title: "Free Hosting Cost Calculator: Real ₹ Price, No Signup",
     description:
-        "Free calculator: see what web hosting really costs over 1-10 years in India. Compares the discounted long-term price against standard renewal rates, with GST.",
+        "Free calculator: see what Hostinger web hosting or a KVM VPS really costs over 1-10 years in India — first bill with GST, renewal bill and total.",
     keywords: [
         "hosting cost calculator",
         "web hosting cost calculator india",
@@ -16,13 +16,15 @@ export const metadata: Metadata = {
         "hosting price calculator india",
         "how much does web hosting cost in india",
         "hosting renewal cost",
+        "vps cost calculator india",
+        "hostinger vps cost calculator",
         "web hosting total cost of ownership",
     ],
     alternates: { canonical: CANONICAL },
     openGraph: {
         title: "Free Hosting Cost Calculator: Real ₹ Price, No Signup",
         description:
-            "Pick a plan and a number of years. See the long-term price against the standard renewal rate, the upfront invoice, and GST — all with September 2026 India pricing.",
+            "Pick a plan and a number of years. See the long-term price against the standard renewal rate, the upfront invoice, and GST — all with December 2026 India pricing.",
         url: CANONICAL,
         type: "website",
         images: [{ url: "/assets/blog/hostinger-renewal-price-india-2026.png", width: 1200, height: 630, alt: "Hosting cost calculator for India" }],
@@ -49,6 +51,10 @@ const FAQ = [
         a: "The advertised per-month rate is a division, not a billing cycle. A 48-month term at ₹149/mo is billed as a single upfront invoice of ₹7,152, plus 18% GST at checkout. True month-to-month billing is available on some plans but carries no discount at all.",
     },
     {
+        q: "How much does a Hostinger VPS cost over 4 years?",
+        a: "On KVM 2, about ₹47,952 before GST: ₹19,176 for the first 24 months at ₹799/mo, then ₹28,776 for the next 24 at the ₹1,199/mo renewal rate. On the 12-month term the same four years cost ₹61,512, and paying month to month ₹99,852. Pick a KVM plan in the calculator to see the split for KVM 1, 4 and 8.",
+    },
+    {
         q: "Does GST apply to web hosting in India?",
         a: "Yes — 18% GST is added at checkout on Indian billing, on top of the listed price. Budget the invoice slightly above the sticker rate. If you have a GSTIN you can usually enter it during checkout for input credit.",
     },
@@ -68,7 +74,7 @@ const jsonLd = {
             applicationCategory: "FinanceApplication",
             operatingSystem: "Any",
             description:
-                "Calculates the total cost of web hosting in India over 1-10 years, comparing discounted long-term pricing against standard renewal rates, including GST.",
+                "Calculates the total cost of web hosting or a KVM VPS in India over 1-10 years, comparing discounted long-term pricing against standard renewal rates, including GST.",
             offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
             author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
         },
@@ -118,7 +124,7 @@ export default function HostingCostCalculatorPage() {
                     <p className="text-sm text-gray-500 mb-8">
                         Disclosure: the button inside the calculator uses my referral code, which applies an extra
                         discount for you and pays me a commission at no additional cost. All prices were checked on
-                        Hostinger&apos;s India storefront in September 2026 and can change at any time — always
+                        Hostinger&apos;s India storefront on 28 December 2026 and can change at any time — always
                         confirm in the cart.
                     </p>
 
@@ -143,6 +149,13 @@ export default function HostingCostCalculatorPage() {
                             the same arithmetic down plan by plan in my{" "}
                             <Link href="/blog/hostinger-renewal-price-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
                                 Hostinger renewal price guide
+                            </Link>.
+                        </p>
+                        <p className="mt-4 text-gray-300 leading-8">
+                            VPS plans work the same way on a shorter clock: the sale rate is locked for 24 months at
+                            most, not 48, and a 12-month or monthly term renews at a higher rate too. Specs, dated price checks and which tier to buy are in my{" "}
+                            <Link href="/blog/hostinger-kvm-vps-plans-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
+                                Hostinger VPS pricing guide
                             </Link>.
                         </p>
                     </section>

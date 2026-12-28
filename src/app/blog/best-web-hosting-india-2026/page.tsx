@@ -379,7 +379,7 @@ export default function BestWebHostingIndia() {
                                     Shared hosting cannot run a persistent Node process — you need a VPS or cloud server. My guide to{" "}
                                     <Link href="/blog/nodejs-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Node.js hosting in India</Link> ranks
                                     the options for Express and Next.js apps, and the{" "}
-                                    <Link href="/blog/hostinger-vps-hosting-review-discount" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger KVM VPS review</Link> shows
+                                    <Link href="/blog/hostinger-kvm-vps-plans-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger VPS pricing guide</Link> shows
                                     the budget route I use for client deployments.
                                 </p>
                             </div>
@@ -641,7 +641,7 @@ export default function BestWebHostingIndia() {
                             <li><Link href="/blog/hostinger-review-2026" className="hover:text-primary-300 underline underline-offset-4">Hostinger Review 2026 — what the pricing page does not say</Link></li>
                             <li><Link href="/blog/hostinger-domain-price-india-2026" className="hover:text-primary-300 underline underline-offset-4">Hostinger Domain Price India 2026 — .com, .in &amp; .store real costs</Link></li>
                             <li><Link href="/blog/hostinger-vs-godaddy-vs-bluehost-2026" className="hover:text-primary-300 underline underline-offset-4">Hostinger vs GoDaddy vs Bluehost — the detailed head-to-head</Link></li>
-                            <li><Link href="/blog/hostinger-vps-hosting-review-discount" className="hover:text-primary-300 underline underline-offset-4">Hostinger KVM VPS Review — for developers</Link></li>
+                            <li><Link href="/blog/hostinger-kvm-vps-plans-india-2026" className="hover:text-primary-300 underline underline-offset-4">Hostinger VPS Pricing India — KVM 1 to KVM 8</Link></li>
                             <li><Link href="/blog/how-to-make-money-blogging-for-beginners-2026" className="hover:text-primary-300 underline underline-offset-4">How to Make Money Blogging — what to build on your new hosting</Link></li>
                         </ul>
                     </section>

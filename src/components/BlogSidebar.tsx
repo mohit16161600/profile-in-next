@@ -37,6 +37,11 @@ export default function BlogSidebar() {
                 <h3 className="text-lg font-bold text-white mb-4">Popular Guides</h3>
                 <ul className="space-y-3">
                     <li>
+                        <Link href="/blog/hostinger-kvm-vps-plans-india-2026" className="text-gray-400 hover:text-primary-400 flex justify-between items-center gap-2 transition-colors" title="Hostinger VPS pricing in India — KVM 1, 2, 4 and 8 with renewal rates">
+                            <span>Hostinger VPS Pricing India</span><span className="text-xs bg-purple-500/20 text-purple-300 px-2 py-0.5 rounded-full flex-shrink-0">VPS</span>
+                        </Link>
+                    </li>
+                    <li>
                         <Link href="/blog/hostinger-review-2026" className="text-gray-400 hover:text-primary-400 flex justify-between items-center gap-2 transition-colors" title="Honest Hostinger review 2026 — is it worth it?">
                             <span>Hostinger Review 2026 (Honest)</span><span className="text-xs bg-yellow-500/20 text-yellow-300 px-2 py-0.5 rounded-full flex-shrink-0">Review</span>
                         </Link>

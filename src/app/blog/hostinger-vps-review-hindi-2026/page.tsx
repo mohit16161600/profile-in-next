@@ -53,7 +53,7 @@ export const metadata: Metadata = {
         url: CANONICAL,
         type: "article",
         publishedTime: "2026-09-17T00:00:00.000Z",
-        modifiedTime: "2026-12-23T00:00:00.000Z",
+        modifiedTime: "2026-12-28T00:00:00.000Z",
         images: [{ url: IMAGE, width: 1200, height: 630, alt: "Hostinger VPS ki poori kundali — KVM 1, 2, 4, 8 price aur renewal" }],
     },
     twitter: {
@@ -106,7 +106,7 @@ const FAQ = [
     },
     {
         q: "Hostinger VPS ek saal ka kitna padta hai?",
-        a: "24 mahine ke offer ka aadha, yaani 12 mahine ka hisaab: KVM 1 ₹7,188, KVM 2 ₹9,588, KVM 4 ₹13,188 aur KVM 8 ₹26,388 — 18% GST alag. Wahi saal renewal rate par ₹11,988, ₹14,388, ₹28,788 aur ₹52,788 padta hai. Exact term aur total payment se pehle cart mein dikh jaata hai.",
+        a: "12 mahine ka term lene par KVM 1 ₹8,388, KVM 2 ₹11,148, KVM 4 ₹15,108 aur KVM 8 ₹30,228 — 18% GST alag (28 December 2026). Agle saal renewal ₹1,149, ₹1,399, ₹2,599 aur ₹4,699/mo hai, jo 24 mahine wale plan ke renewal se zyada hai. Month-to-month lein toh KVM 1 pehle mahine ₹999 aur doosre mahine se ₹1,649 hai.",
     },
     {
         q: "Hostinger VPS ka renewal price kitna hai?",
@@ -210,7 +210,7 @@ const jsonLd = {
             description: DESCRIPTION,
             image: IMAGE,
             datePublished: PUBLISHED,
-            dateModified: "2026-12-23T00:00:00.000Z",
+            dateModified: "2026-12-28T00:00:00.000Z",
             inLanguage: "hi-Latn",
             author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
             publisher: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },

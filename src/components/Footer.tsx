@@ -91,18 +91,6 @@ export default function Footer() {
                     <p>&copy; 2026 Mohit Koli. All rights reserved.</p>
                     <p className="mt-4 md:mt-0 items-center flex">Designed & Built with <span className="text-red-500 animate-pulse mx-1">♥</span> by Mohit Koli</p>
                 </div>
-
-                {/* Site-wide affiliate disclosure: one short line, last thing in the footer, so
-                    all 32 posts carrying an affiliate link are covered without editing each one.
-                    Deliberately still legible — a hidden or shrunk-away disclosure is what the FTC
-                    and AdSense treat as deceptive, and this exists to pass that review.
-                    The long version lives on /affiliate-disclosure. */}
-                <p className="mt-6 mb-0 pb-0 text-[11px] text-gray-600 text-right">
-                    Some links earn me a commission, at no extra cost to you.{" "}
-                    <Link href="/affiliate-disclosure" className="underline hover:text-gray-400 transition-colors hover-target">
-                        Full disclosure
-                    </Link>
-                </p>
             </div>
         </footer>
     );

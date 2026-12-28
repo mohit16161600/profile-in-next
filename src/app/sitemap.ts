@@ -11,7 +11,7 @@ const baseUrl = 'https://mohitkoli.in';
 // learned to distrust our lastmod signal. Accurate, stable dates fix that.
 const SECTION_PAGES_UPDATED = '2026-10-16'; // profile, services, projects
 const LEGAL_PAGES_UPDATED = '2026-01-21';   // privacy-policy, terms — rarely change
-const TOOLS_UPDATED = '2026-12-23';         // /tools/* — bump when a tool's data or logic changes
+const TOOLS_UPDATED = '2026-12-28';         // /tools/* — bump when a tool's data or logic changes
 
 const DAY_MS = 1000 * 60 * 60 * 24;
 const toDay = (value: number | Date) => new Date(value).toISOString().split('T')[0];

@@ -255,7 +255,7 @@ export default function HostingerCloudHostingIndia() {
                             <li><strong className="text-white">Cheapest real entry:</strong> Cloud Pro at ₹599/mo on the 48-month term — about ₹479/mo once a referral code is applied.</li>
                             <li><strong className="text-white">The catch:</strong> that ₹599 renews at ₹1,599/mo. The long first term is where the savings actually live.</li>
                             <li><strong className="text-white">Next step up:</strong> Cloud Pro Plus at ₹899/mo, ₹300/mo more than Cloud Pro. Hostinger renamed and reshuffled the higher tiers, so check its specs and renewal on Hostinger&apos;s page first.</li>
-                            <li><strong className="text-white">Skip Cloud entirely</strong> if you need root access, Docker or Node.js — buy a <Link href="/blog/hostinger-vps-hosting-review-discount" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">KVM VPS</Link> instead, it is cheaper per GB of RAM.</li>
+                            <li><strong className="text-white">Skip Cloud entirely</strong> if you need root access, Docker or Node.js — buy a <Link href="/blog/hostinger-kvm-vps-plans-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">KVM VPS</Link> instead, it is cheaper per GB of RAM.</li>
                             <li><strong className="text-white">Skip Cloud too</strong> if you run one normal WordPress blog — <Link href="/blog/hostinger-plans-pricing-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Premium at ₹149/mo</Link> is genuinely enough.</li>
                         </ul>
                     </section>
@@ -433,8 +433,8 @@ export default function HostingerCloudHostingIndia() {
                             power. What Cloud sells you is not performance — it is not having to be a sysadmin. If the
                             idea of patching your own server on a Sunday night sounds bad, that premium is worth paying.
                             If it sounds fine, go read my{" "}
-                            <Link href="/blog/hostinger-vps-hosting-review-discount" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
-                                Hostinger KVM VPS breakdown
+                            <Link href="/blog/hostinger-kvm-vps-plans-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
+                                Hostinger VPS pricing breakdown
                             </Link>{" "}
                             instead — and if you are deploying a Node or Next.js app specifically, the{" "}
                             <Link href="/blog/nodejs-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">
