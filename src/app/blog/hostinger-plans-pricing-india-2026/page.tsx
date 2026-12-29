@@ -737,6 +737,7 @@ export default function HostingerPlansPricing() {
                         <ul className="space-y-3 text-primary-400">
                             <li><Link href="/blog/hostinger-renewal-price-india-2026" className="hover:text-primary-300 underline underline-offset-4">Hostinger Renewal Price in India — exactly what you&apos;ll pay after year one</Link></li>
                             <li><Link href="/blog/hostinger-wordpress-hosting-india-2026" className="hover:text-primary-300 underline underline-offset-4">Is Hostinger Good for WordPress? — setup, speed &amp; plan picks</Link></li>
+                            <li><Link href="/blog/hostinger-ai-builder-se-website-kaise-banaye" className="hover:text-primary-300 underline underline-offset-4">Hostinger AI Builder Se Website Kaise Banaye — plans aur AI credits</Link></li>
                             <li><Link href="/blog/hostinger-review-2026" className="hover:text-primary-300 underline underline-offset-4">Hostinger Review 2026 — what the pricing page does not say</Link></li>
                             <li><Link href="/blog/hostinger-domain-price-india-2026" className="hover:text-primary-300 underline underline-offset-4">Hostinger Domain Price India 2026 — .com, .in &amp; .store real costs</Link></li>
                             <li><Link href="/blog/how-to-get-hostinger-90-off-2026" className="hover:text-primary-300 underline underline-offset-4">How to Get 90% OFF on Hostinger — the exact discount-stacking steps</Link></li>

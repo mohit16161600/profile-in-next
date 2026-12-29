@@ -4,9 +4,9 @@ import Link from "next/link";
 import RelatedPosts from "@/components/RelatedPosts";
 
 export const metadata: Metadata = {
-  title: "What Are AI Agents? The Complete 2026 Beginner Guide",
+  title: "What Are AI Agents? The Complete Beginner Guide",
   description:
-    "What are AI agents? This 2026 beginner guide explains how AI agents work, real examples, top tools and how to start using them, in plain simple language.",
+    "What are AI agents? This beginner guide explains how AI agents work, real examples, top tools and how to start using them, in plain simple language.",
   // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
   // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -24,18 +24,18 @@ export const metadata: Metadata = {
     canonical: "https://mohitkoli.in/blog/what-are-ai-agents-2026-guide",
   },
   openGraph: {
-    title: "What Are AI Agents? The Complete 2026 Beginner Guide",
+    title: "What Are AI Agents? The Complete Beginner Guide",
     description:
-      "What are AI agents? This 2026 beginner guide explains how AI agents work, real examples, top tools and how to start using them, in plain simple language.",
+      "What are AI agents? This beginner guide explains how AI agents work, real examples, top tools and how to start using them, in plain simple language.",
     url: "https://mohitkoli.in/blog/what-are-ai-agents-2026-guide",
     type: "article",
     images: ["/assets/blog/what-are-ai-agents-2026-guide.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "What Are AI Agents? The Complete 2026 Beginner Guide",
+    title: "What Are AI Agents? The Complete Beginner Guide",
     description:
-      "What are AI agents? This 2026 beginner guide explains how AI agents work, real examples, top tools and how to start using them, in plain simple language.",
+      "What are AI agents? This beginner guide explains how AI agents work, real examples, top tools and how to start using them, in plain simple language.",
     images: ["/assets/blog/what-are-ai-agents-2026-guide.png"],
   },
 };
@@ -105,9 +105,9 @@ export default function WhatAreAIAgents2026Guide() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "BlogPosting",
-            headline: "What Are AI Agents? The Complete 2026 Beginner Guide",
+            headline: "What Are AI Agents? The Complete Beginner Guide",
             description:
-              "What are AI agents? This 2026 beginner guide explains how AI agents work, real examples, top tools and how to start using them, in plain simple language.",
+              "What are AI agents? This beginner guide explains how AI agents work, real examples, top tools and how to start using them, in plain simple language.",
             image: imageUrl,
             datePublished: "2026-06-04",
             dateModified: "2026-12-23",
@@ -165,7 +165,7 @@ export default function WhatAreAIAgents2026Guide() {
               {
                 "@type": "ListItem",
                 position: 3,
-                name: "What Are AI Agents? The Complete 2026 Beginner Guide",
+                name: "What Are AI Agents? The Complete Beginner Guide",
                 item: canonical,
               },
             ],
@@ -211,7 +211,7 @@ export default function WhatAreAIAgents2026Guide() {
             AI Agents
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight bg-gradient-to-r from-blue-400 via-indigo-500 to-purple-600 bg-clip-text text-transparent">
-            What Are AI Agents? 2026 Guide
+            What Are AI Agents? A Simple Guide
           </h1>
           <div className="flex items-center justify-center gap-4 text-gray-400 text-sm mb-8">
             <span>By Mohit Koli</span>
@@ -227,7 +227,7 @@ export default function WhatAreAIAgents2026Guide() {
         <div className="relative w-full aspect-[1200/630] mb-12 rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-indigo-500/10">
           <Image
             src="/assets/blog/what-are-ai-agents-2026-guide.svg"
-            alt="What Are AI Agents? The Complete 2026 Beginner Guide"
+            alt="What Are AI Agents? The Complete Beginner Guide"
             fill
             className="object-cover"
             priority
@@ -974,7 +974,7 @@ export default function WhatAreAIAgents2026Guide() {
         </section>
 
         <footer className="mt-12 pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
-          <p>© 2026 Mohit Koli - Senior Full Stack Developer &amp; AI Strategist</p>
+          <p>© {new Date().getFullYear()} Mohit Koli - Senior Full Stack Developer &amp; AI Strategist</p>
           <div className="mt-2 flex justify-center gap-4">
             <Link href="/privacy-policy" className="hover:text-indigo-400">
               Privacy Policy

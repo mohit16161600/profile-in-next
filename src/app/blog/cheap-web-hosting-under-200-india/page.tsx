@@ -496,6 +496,7 @@ export default function CheapHostingUnder200() {
                         <h2 className="text-2xl font-bold text-white mb-4">Related reading</h2>
                         <ul className="space-y-2 text-gray-300 list-disc list-inside">
                             <li><Link href="/blog/hostinger-55-per-month-offer" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger at ₹55/mo</Link> — the cheapest plan on this list, priced in full.</li>
+                            <li><Link href="/blog/hostinger-ai-builder-se-website-kaise-banaye" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger AI Builder se website kaise banaye</Link> — no-code route on the ₹149/mo plan (Hinglish).</li>
                             <li><Link href="/blog/best-vps-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Best VPS hosting in India</Link> — the next step up from budget shared hosting.</li>
                         </ul>
                     </section>

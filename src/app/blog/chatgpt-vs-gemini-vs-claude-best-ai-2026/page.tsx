@@ -241,7 +241,7 @@ export default function AIComparison2026() {
             <li><strong>Google:</strong> Gemini 4 Hydrogen launched on 12 November 2026 (Google Search, the Gemini app and the API) and Gemini 4 Neon on 18 November, replacing Gemini 3.1 Pro in the Gemini app for AI Pro and Ultra members. Gemini 4 Carbon is Google&apos;s most powerful model, and Gemini 4 Argon is held back from public release. Gemini 3.5 Pro, announced at I/O in May 2026, still has no confirmed release. Tasks in Gemini became free in India on 17 November 2026 — see{" "}
               <Link href="/blog/gemini-tasks-india-free-kaise-use-kare" className="text-purple-400 underline hover:text-purple-300">how to use Gemini Tasks free in India</Link>.</li>
           </ul>
-          <p className="text-gray-300 mb-6">The honest December verdict: Fable 5.2, GPT-6.2 Astra and Gemini 4 Carbon are all only weeks old, so test your own task.</p>
+          <p className="text-gray-300 mb-6">The honest December verdict: Fable 5.2, GPT-6.2 Astra and Gemini 4 Carbon are all only weeks old, so test your own task. Want a fourth option at no cost? See <Link href="/blog/deepseek-how-to-use-free-2026" className="text-purple-400 underline hover:text-purple-300">how to use DeepSeek free</Link>.</p>
 
           <div className="bg-gradient-to-r from-purple-600/20 to-blue-600/20 border-l-4 border-purple-500 p-6 my-8 rounded-r-2xl">
             <h3 className="text-xl font-bold mb-2">💡 Surprising 2026 Result:</h3>
@@ -537,7 +537,7 @@ export default function AIComparison2026() {
 
 
         <footer className="mt-12 pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
-          <p>© 2026 Mohit Koli - Professional Web Developer & AI Strategist</p>
+          <p>© {new Date().getFullYear()} Mohit Koli - Professional Web Developer & AI Strategist</p>
           <div className="mt-2 flex justify-center gap-4">
             <Link href="/privacy-policy" className="hover:text-purple-400">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-purple-400">Terms of Service</Link>

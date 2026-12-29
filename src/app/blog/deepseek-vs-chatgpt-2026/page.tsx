@@ -4,9 +4,9 @@ import Link from "next/link";
 import RelatedPosts from "@/components/RelatedPosts";
 
 export const metadata: Metadata = {
-  title: "DeepSeek vs ChatGPT 2026: Where the Free Tier Runs Out",
+  title: "DeepSeek vs ChatGPT: Where the Free Tier Runs Out",
   description:
-    "DeepSeek vs ChatGPT 2026 compared on speed, reasoning, coding, cost and privacy. See which free AI wins for students and everyday users in India and beyond.",
+    "DeepSeek vs ChatGPT compared on speed, reasoning, coding, cost and privacy. See which free AI wins for students and everyday users in India and beyond.",
   // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
   // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -25,18 +25,18 @@ export const metadata: Metadata = {
     canonical: "https://mohitkoli.in/blog/deepseek-vs-chatgpt-2026",
   },
   openGraph: {
-    title: "DeepSeek vs ChatGPT 2026: Where the Free Tier Runs Out",
+    title: "DeepSeek vs ChatGPT: Where the Free Tier Runs Out",
     description:
-      "DeepSeek vs ChatGPT 2026 compared on speed, reasoning, coding, cost and privacy. See which free AI wins for students and everyday users in India and beyond.",
+      "DeepSeek vs ChatGPT compared on speed, reasoning, coding, cost and privacy. See which free AI wins for students and everyday users in India and beyond.",
     url: "https://mohitkoli.in/blog/deepseek-vs-chatgpt-2026",
     type: "article",
     images: ["/assets/blog/deepseek-vs-chatgpt-2026.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "DeepSeek vs ChatGPT 2026: Where the Free Tier Runs Out",
+    title: "DeepSeek vs ChatGPT: Where the Free Tier Runs Out",
     description:
-      "DeepSeek vs ChatGPT 2026 compared on speed, reasoning, coding, cost and privacy. See which free AI wins for students and everyday users in India and beyond.",
+      "DeepSeek vs ChatGPT compared on speed, reasoning, coding, cost and privacy. See which free AI wins for students and everyday users in India and beyond.",
     images: ["/assets/blog/deepseek-vs-chatgpt-2026.png"],
   },
 };
@@ -101,9 +101,9 @@ export default function DeepSeekVsChatGPT2026() {
   const blogPostingSchema = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    headline: "DeepSeek vs ChatGPT 2026: Where the Free Tier Runs Out",
+    headline: "DeepSeek vs ChatGPT: Where the Free Tier Runs Out",
     description:
-      "DeepSeek vs ChatGPT 2026 compared on speed, reasoning, coding, cost and privacy. See which free AI wins for students and everyday users in India and beyond.",
+      "DeepSeek vs ChatGPT compared on speed, reasoning, coding, cost and privacy. See which free AI wins for students and everyday users in India and beyond.",
     image: "https://mohitkoli.in/assets/blog/deepseek-vs-chatgpt-2026.png",
     datePublished: "2026-06-08",
     dateModified: "2026-12-23",
@@ -155,7 +155,7 @@ export default function DeepSeekVsChatGPT2026() {
       {
         "@type": "ListItem",
         position: 3,
-        name: "DeepSeek vs ChatGPT 2026: Where the Free Tier Runs Out",
+        name: "DeepSeek vs ChatGPT: Where the Free Tier Runs Out",
         item: "https://mohitkoli.in/blog/deepseek-vs-chatgpt-2026",
       },
     ],
@@ -200,7 +200,7 @@ export default function DeepSeekVsChatGPT2026() {
               Blog
             </Link>
             <span>/</span>
-            <span className="text-gray-300">DeepSeek vs ChatGPT 2026</span>
+            <span className="text-gray-300">DeepSeek vs ChatGPT</span>
           </nav>
 
           <div className="flex justify-center mb-6">
@@ -210,7 +210,7 @@ export default function DeepSeekVsChatGPT2026() {
           </div>
 
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight text-center bg-gradient-to-r from-rose-400 via-red-500 to-orange-600 bg-clip-text text-transparent">
-            DeepSeek vs ChatGPT 2026
+            DeepSeek vs ChatGPT
           </h1>
           <div className="flex items-center justify-center gap-4 text-gray-400 text-sm mb-8">
             <span>By Mohit Koli</span>
@@ -224,7 +224,7 @@ export default function DeepSeekVsChatGPT2026() {
         <div className="relative w-full aspect-[1200/630] mb-12 rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-rose-500/10">
           <Image
             src="/assets/blog/deepseek-vs-chatgpt-2026.svg"
-            alt="DeepSeek vs ChatGPT 2026: Where the Free Tier Runs Out"
+            alt="DeepSeek vs ChatGPT: Where the Free Tier Runs Out"
             fill
             className="object-cover"
             priority
@@ -1000,7 +1000,7 @@ export default function DeepSeekVsChatGPT2026() {
         </section>
 
         <footer className="mt-12 pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
-          <p>© 2026 Mohit Koli - Professional Web Developer &amp; AI Strategist</p>
+          <p>© {new Date().getFullYear()} Mohit Koli - Professional Web Developer &amp; AI Strategist</p>
           <div className="mt-2 flex justify-center gap-4">
             <Link href="/privacy-policy" className="hover:text-rose-400">
               Privacy Policy

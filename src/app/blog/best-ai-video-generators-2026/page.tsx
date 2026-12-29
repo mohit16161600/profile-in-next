@@ -635,7 +635,7 @@ export default function BestAIVideoGenerators2026() {
         </section>
 
         <footer className="mt-12 pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
-          <p>© 2026 Mohit Koli - Senior Full Stack Developer &amp; AI Strategist</p>
+          <p>© {new Date().getFullYear()} Mohit Koli - Senior Full Stack Developer &amp; AI Strategist</p>
           <div className="mt-2 flex justify-center gap-4">
             <Link href="/privacy-policy" className="hover:text-pink-400">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-pink-400">Terms of Service</Link>

@@ -4,9 +4,9 @@ import Link from "next/link";
 import RelatedPosts from "@/components/RelatedPosts";
 
 export const metadata: Metadata = {
-  title: "Nano Banana Saree Trend: 12 Free Gemini Prompts (2026)",
+  title: "Nano Banana Saree Trend: 12 Free Gemini Prompts",
   description:
-    "Try the viral Nano Banana saree trend free! Copy 12 Gemini prompts for retro 90s Bollywood saree photos. Step-by-step guide to go viral in 2026.",
+    "Try the viral Nano Banana saree trend free! Copy 12 Gemini prompts for retro 90s Bollywood saree photos. Step-by-step guide to go viral.",
   // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
   // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -26,18 +26,18 @@ export const metadata: Metadata = {
     canonical: "https://mohitkoli.in/blog/nano-banana-saree-trend-prompts-2026",
   },
   openGraph: {
-    title: "Nano Banana Saree Trend: 12 Free Gemini Prompts (2026)",
+    title: "Nano Banana Saree Trend: 12 Free Gemini Prompts",
     description:
-      "Try the viral Nano Banana saree trend free! Copy 12 Gemini prompts for retro 90s Bollywood saree photos. Step-by-step guide to go viral in 2026.",
+      "Try the viral Nano Banana saree trend free! Copy 12 Gemini prompts for retro 90s Bollywood saree photos. Step-by-step guide to go viral.",
     url: "https://mohitkoli.in/blog/nano-banana-saree-trend-prompts-2026",
     type: "article",
     images: ["/assets/blog/nano-banana-saree-trend-prompts-2026.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nano Banana Saree Trend: 12 Free Gemini Prompts (2026)",
+    title: "Nano Banana Saree Trend: 12 Free Gemini Prompts",
     description:
-      "Try the viral Nano Banana saree trend free! Copy 12 Gemini prompts for retro 90s Bollywood saree photos. Step-by-step guide to go viral in 2026.",
+      "Try the viral Nano Banana saree trend free! Copy 12 Gemini prompts for retro 90s Bollywood saree photos. Step-by-step guide to go viral.",
     images: ["/assets/blog/nano-banana-saree-trend-prompts-2026.png"],
   },
 };
@@ -179,9 +179,9 @@ export default function NanoBananaSareeTrendPrompts2026() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "BlogPosting",
-            headline: "Nano Banana Saree Trend: 12 Free Gemini Prompts (2026)",
+            headline: "Nano Banana Saree Trend: 12 Free Gemini Prompts",
             description:
-              "Try the viral Nano Banana saree trend free! Copy 12 Gemini prompts for retro 90s Bollywood saree photos. Step-by-step guide to go viral in 2026.",
+              "Try the viral Nano Banana saree trend free! Copy 12 Gemini prompts for retro 90s Bollywood saree photos. Step-by-step guide to go viral.",
             image:
               "https://mohitkoli.in/assets/blog/nano-banana-saree-trend-prompts-2026.png",
             datePublished: "2026-06-18",
@@ -241,7 +241,7 @@ export default function NanoBananaSareeTrendPrompts2026() {
               {
                 "@type": "ListItem",
                 position: 3,
-                name: "Nano Banana Saree Trend: 12 Free Gemini Prompts (2026)",
+                name: "Nano Banana Saree Trend: 12 Free Gemini Prompts",
                 item: "https://mohitkoli.in/blog/nano-banana-saree-trend-prompts-2026",
               },
             ],
@@ -284,7 +284,7 @@ export default function NanoBananaSareeTrendPrompts2026() {
 
         <header className="mb-10 text-center">
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight bg-gradient-to-r from-amber-400 via-rose-500 to-fuchsia-600 bg-clip-text text-transparent">
-            Nano Banana Saree Trend: 12 Free Gemini Prompts (2026)
+            Nano Banana Saree Trend: 12 Free Gemini Prompts
           </h1>
           <div className="flex items-center justify-center gap-4 text-gray-400 text-sm mb-8">
             <span>By Mohit Koli</span>
@@ -299,7 +299,7 @@ export default function NanoBananaSareeTrendPrompts2026() {
         <div className="relative w-full aspect-[1200/630] mb-12 rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-rose-500/10">
           <Image
             src="/assets/blog/nano-banana-saree-trend-prompts-2026.svg"
-            alt="Nano Banana Saree Trend: 12 Free Gemini Prompts (2026)"
+            alt="Nano Banana Saree Trend: 12 Free Gemini Prompts"
             fill
             className="object-cover"
             priority
@@ -756,7 +756,7 @@ export default function NanoBananaSareeTrendPrompts2026() {
         </section>
 
         <footer className="mt-12 pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
-          <p>© 2026 Mohit Koli - Professional Web Developer &amp; AI Strategist</p>
+          <p>© {new Date().getFullYear()} Mohit Koli - Professional Web Developer &amp; AI Strategist</p>
           <div className="mt-2 flex justify-center gap-4">
             <Link href="/privacy-policy" className="hover:text-rose-400">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-rose-400">Terms of Service</Link>

@@ -560,7 +560,7 @@ export default function ChatGPTGodModeHacks() {
         {/* SEO & Social Metadata Footer */}
         <footer className="mt-20 pt-12 border-t border-white/5 text-center font-mono text-[10px] text-gray-400 tracking-widest uppercase">
           <p className="mb-4">
-            © 2026 MOHIT KOLI // ENCRYPTED_CONTENT // ALL_RIGHTS_RESERVED
+            © {new Date().getFullYear()} MOHIT KOLI // ENCRYPTED_CONTENT // ALL_RIGHTS_RESERVED
           </p>
           <div className="flex justify-center gap-4">
             <Link href="/privacy" className="hover:text-green-500">Privacy_Policy</Link>

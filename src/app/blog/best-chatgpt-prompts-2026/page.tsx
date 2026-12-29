@@ -555,7 +555,7 @@ export default function BestChatGPTPrompts2026() {
           </div>
 
           <p className="text-gray-300 mb-6">
-            These prompts are model-agnostic, so they also work in Gemini, Claude, and DeepSeek. Curious which assistant fits you best? Read our side-by-side comparison of <Link href="/blog/chatgpt-vs-gemini-vs-claude-best-ai-2026" className="text-purple-400 underline hover:text-purple-300">ChatGPT vs Gemini vs Claude</Link> before you commit to one.
+            These prompts are model-agnostic, so they also work in Gemini, Claude, and DeepSeek. New to that last one? Here is <Link href="/blog/deepseek-how-to-use-free-2026" className="text-purple-400 underline hover:text-purple-300">how to use DeepSeek for free</Link>. Curious which assistant fits you best? Read our side-by-side comparison of <Link href="/blog/chatgpt-vs-gemini-vs-claude-best-ai-2026" className="text-purple-400 underline hover:text-purple-300">ChatGPT vs Gemini vs Claude</Link> before you commit to one.
           </p>
 
           {/* FAQ */}
@@ -590,7 +590,7 @@ export default function BestChatGPTPrompts2026() {
         </section>
 
         <footer className="mt-12 pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
-          <p>© 2026 Mohit Koli - Senior Full Stack Developer & AI Strategist</p>
+          <p>© {new Date().getFullYear()} Mohit Koli - Senior Full Stack Developer & AI Strategist</p>
           <div className="mt-2 flex justify-center gap-4">
             <Link href="/privacy-policy" className="hover:text-purple-400">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-purple-400">Terms of Service</Link>

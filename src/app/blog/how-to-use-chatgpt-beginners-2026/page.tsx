@@ -4,9 +4,9 @@ import Link from "next/link";
 import RelatedPosts from "@/components/RelatedPosts";
 
 export const metadata: Metadata = {
-  title: "How to Use ChatGPT in 2026: Complete Beginner Guide",
+  title: "How to Use ChatGPT: Complete Beginner Guide",
   description:
-    "New to ChatGPT? This 2026 beginner guide shows how to sign up, write prompts, use voice, memory and free vs paid plans step by step. Start using ChatGPT today.",
+    "New to ChatGPT? This beginner guide shows how to sign up, write prompts, use voice, memory and free vs paid plans step by step. Start using ChatGPT today.",
   keywords: [
     "how to use chatgpt",
     "chatgpt beginner guide 2026",
@@ -23,18 +23,18 @@ export const metadata: Metadata = {
     canonical: "https://mohitkoli.in/blog/how-to-use-chatgpt-beginners-2026",
   },
   openGraph: {
-    title: "How to Use ChatGPT in 2026: Complete Beginner Guide",
+    title: "How to Use ChatGPT: Complete Beginner Guide",
     description:
-      "New to ChatGPT? This 2026 beginner guide shows how to sign up, write prompts, use voice, memory and free vs paid plans step by step. Start using ChatGPT today.",
+      "New to ChatGPT? This beginner guide shows how to sign up, write prompts, use voice, memory and free vs paid plans step by step. Start using ChatGPT today.",
     url: "https://mohitkoli.in/blog/how-to-use-chatgpt-beginners-2026",
     type: "article",
     images: ["/assets/blog/how-to-use-chatgpt-beginners-2026.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "How to Use ChatGPT in 2026: Complete Beginner Guide",
+    title: "How to Use ChatGPT: Complete Beginner Guide",
     description:
-      "New to ChatGPT? This 2026 beginner guide shows how to sign up, write prompts, use voice, memory and free vs paid plans step by step. Start using ChatGPT today.",
+      "New to ChatGPT? This beginner guide shows how to sign up, write prompts, use voice, memory and free vs paid plans step by step. Start using ChatGPT today.",
     images: ["/assets/blog/how-to-use-chatgpt-beginners-2026.png"],
   },
 };
@@ -91,9 +91,9 @@ export default function HowToUseChatGPTBeginners2026() {
   const blogPostingSchema = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    headline: "How to Use ChatGPT in 2026: Complete Beginner Guide",
+    headline: "How to Use ChatGPT: Complete Beginner Guide",
     description:
-      "New to ChatGPT? This 2026 beginner guide shows how to sign up, write prompts, use voice, memory and free vs paid plans step by step. Start using ChatGPT today.",
+      "New to ChatGPT? This beginner guide shows how to sign up, write prompts, use voice, memory and free vs paid plans step by step. Start using ChatGPT today.",
     image: "https://mohitkoli.in/assets/blog/how-to-use-chatgpt-beginners-2026.png",
     datePublished: "2026-06-14",
     dateModified: "2026-12-23",
@@ -145,7 +145,7 @@ export default function HowToUseChatGPTBeginners2026() {
       {
         "@type": "ListItem",
         position: 3,
-        name: "How to Use ChatGPT in 2026: Complete Beginner Guide",
+        name: "How to Use ChatGPT: Complete Beginner Guide",
         item: "https://mohitkoli.in/blog/how-to-use-chatgpt-beginners-2026",
       },
     ],
@@ -201,7 +201,7 @@ export default function HowToUseChatGPTBeginners2026() {
             Blog
           </Link>
           <span>/</span>
-          <span className="text-gray-300">How to Use ChatGPT in 2026</span>
+          <span className="text-gray-300">How to Use ChatGPT</span>
         </nav>
 
         <header className="mb-10 text-center">
@@ -209,7 +209,7 @@ export default function HowToUseChatGPTBeginners2026() {
             Beginner
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight bg-gradient-to-r from-emerald-400 via-teal-500 to-cyan-600 bg-clip-text text-transparent">
-            How to Use ChatGPT in 2026
+            How to Use ChatGPT
           </h1>
           <div className="flex items-center justify-center gap-4 text-gray-400 text-sm mb-8 flex-wrap">
             <span>By Mohit Koli</span>
@@ -223,7 +223,7 @@ export default function HowToUseChatGPTBeginners2026() {
         <div className="relative w-full aspect-[1200/630] mb-12 rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-emerald-500/10">
           <Image
             src="/assets/blog/how-to-use-chatgpt-beginners-2026.svg"
-            alt="How to Use ChatGPT in 2026: Complete Beginner Guide"
+            alt="How to Use ChatGPT: Complete Beginner Guide"
             fill
             className="object-cover"
             priority
@@ -1041,7 +1041,7 @@ export default function HowToUseChatGPTBeginners2026() {
         </section>
 
         <footer className="mt-12 pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
-          <p>© 2026 Mohit Koli - Senior Full Stack Developer & AI Strategist</p>
+          <p>© {new Date().getFullYear()} Mohit Koli - Senior Full Stack Developer & AI Strategist</p>
           <div className="mt-2 flex justify-center gap-4">
             <Link href="/privacy-policy" className="hover:text-emerald-400">
               Privacy Policy

@@ -6,9 +6,9 @@ import RelatedPosts from "@/components/RelatedPosts";
 
 const REFERRAL_URL = "https://www.hostinger.com/in?REFERRALCODE=mohitkoli";
 const CANONICAL = "https://mohitkoli.in/blog/hostinger-discount-code-2026";
-const TITLE = "Hostinger Coupon Codes: Why Most Do Not Work in 2026";
+const TITLE = "Hostinger Coupon Codes: Why Most Do Not Work";
 const DESCRIPTION =
-  "Do Hostinger discount codes actually work in 2026? The honest answer: most listed coupon codes are dead. Here is what really cuts your price at checkout.";
+  "Do Hostinger discount codes actually work? The honest answer: most listed coupon codes are dead. Here is what really cuts your price at checkout.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hostinger Coupon Codes: Why Most Do Not Work in 2026",
+    title: "Hostinger Coupon Codes: Why Most Do Not Work",
     description: "Coupon code vs referral link, why coupon listicles are dead, and what the discount really looks like on the Hostinger India checkout.",
     images: ["/assets/hostinger-offer.webp"],
   },
@@ -113,7 +113,7 @@ const jsonLd = [
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://mohitkoli.in/" },
       { "@type": "ListItem", position: 2, name: "Blog", item: "https://mohitkoli.in/blog" },
-      { "@type": "ListItem", position: 3, name: "Hostinger Discount Code 2026", item: CANONICAL },
+      { "@type": "ListItem", position: 3, name: "Hostinger Discount Code", item: CANONICAL },
     ],
   },
   {
@@ -178,13 +178,13 @@ export default function HostingerDiscountCodeGuide() {
               <li>/</li>
               <li><Link href="/blog" className="hover:text-primary-400">Blog</Link></li>
               <li>/</li>
-              <li className="text-gray-300">Hostinger Discount Code 2026</li>
+              <li className="text-gray-300">Hostinger Discount Code</li>
             </ol>
           </nav>
 
           <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Coupon Codes · Updated: 23 December 2026</p>
           <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-4">
-            Hostinger Discount Code 2026 — Do Coupon Codes Actually Work?
+            Hostinger Discount Code — Do Coupon Codes Actually Work?
           </h1>
           <p className="text-lg text-gray-300 leading-8 mb-3">
             You came here for a string to paste into a coupon box. Here is the answer before you scroll:
@@ -486,7 +486,7 @@ export default function HostingerDiscountCodeGuide() {
 
           <div className="glass rounded-xl p-6 border border-white/5">
             <h3 className="text-lg font-bold text-white mb-4">Share This Guide</h3>
-            <ShareButtons url={CANONICAL} title="Hostinger Coupon Codes: Why Most Do Not Work in 2026" />
+            <ShareButtons url={CANONICAL} title="Hostinger Coupon Codes: Why Most Do Not Work" />
           </div>
             <RelatedPosts slug="hostinger-discount-code-2026" />
         </article>

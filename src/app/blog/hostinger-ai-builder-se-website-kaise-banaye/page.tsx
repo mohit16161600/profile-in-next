@@ -15,8 +15,8 @@ import {
 } from "@/data/hostinger-offers";
 
 const CANONICAL = "https://mohitkoli.in/blog/hostinger-ai-builder-se-website-kaise-banaye";
-const IMAGE = "https://mohitkoli.in/assets/blog/how-to-build-ai-agent-no-code-2026.png";
-const TITLE = "Hostinger AI Builder ₹119/mo: 5 Credits Ka Sach";
+const IMAGE = "https://mohitkoli.in/assets/blog/hostinger-ai-builder-se-website-kaise-banaye.png";
+const TITLE = "Hostinger AI Builder Se Website Kaise Banaye: ₹119/mo";
 const DESCRIPTION =
     "Hostinger AI Builder prompt se site bana deta hai. Premium ₹119.20/mo, par AI credits one-time milte hain — har mahine nahi. Poora sach, Dec 2026 verified.";
 
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "AI Se Website ₹119/mo: 5 Credits Ka Sach",
+        title: TITLE,
         description: "Prompt likhein, site ban jaati hai. Par credits one-time hain — pehle ye samajh lein.",
         images: [IMAGE],
     },
@@ -164,7 +164,7 @@ export default function HostingerAiBuilder() {
                             AI Website Builder · India · {OFFERS_VERIFIED} ko verified
                         </p>
                         <h1 className="text-4xl sm:text-5xl font-bold text-white leading-tight mb-4">
-                            AI Se Website ₹119/mo Me — Par 5 Credits Ka Sach Pehle Padh Lein
+                            Hostinger AI Builder Se Website Kaise Banaye: ₹119/mo, Par 5 Credits Ka Sach
                         </h1>
                         <p className="text-lg text-gray-300 leading-8">
                             Hostinger ka AI Builder kaam karta hai: prompt likhein, site ban jaati hai, koi coding nahi.

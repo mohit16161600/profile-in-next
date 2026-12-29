@@ -781,7 +781,7 @@ export default function Top25FreeAITools2026() {
             <div>
               <h3 className="text-2xl font-bold text-orange-400 mb-4">The End of the "Gated Garden"</h3>
               <p className="text-gray-400 leading-relaxed mb-6">
-                In 2024, Big Tech held all the cards. If you wanted high-quality AI, you had to pay the $20/month tax. By 2026, open-source models like <strong>DeepSeek</strong> and <strong>Flux</strong> have completely shattered that barrier. Intelligence is now a commodity—like water or electricity.
+                In 2024, Big Tech held all the cards. If you wanted high-quality AI, you had to pay the $20/month tax. By 2026, open-source models like <Link href="/blog/deepseek-how-to-use-free-2026" className="text-orange-400 underline">DeepSeek (free guide)</Link> and <strong>Flux</strong> have completely shattered that barrier. Intelligence is now a commodity—like water or electricity.
               </p>
               <div className="p-6 bg-white/5 rounded-2xl border-l-4 border-orange-500">
                 <p className="text-sm text-gray-300 italic">
@@ -839,7 +839,7 @@ export default function Top25FreeAITools2026() {
             <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fmohitkoli.in%2Fblog%2Ftop-25-free-ai-tools-2026&title=Top%2025%20Free%20AI%20Tools%20in%202026" target="_blank" rel="noopener" className="text-gray-500 hover:text-orange-500 transition">Reddit</a>
           </div>
           <p className="text-gray-400 text-sm mb-4">
-            © 2026 Mohit Koli • Digital Strategist & Backend Expert
+            © {new Date().getFullYear()} Mohit Koli • Digital Strategist & Backend Expert
           </p>
           <div className="flex justify-center gap-4 text-xs text-gray-400">
             <Link href="/privacy">Privacy</Link>

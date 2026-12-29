@@ -7,7 +7,7 @@ import RelatedPosts from "@/components/RelatedPosts";
 const REFERRAL_URL = "https://www.hostinger.com/in/vps-hosting?REFERRALCODE=mohitkoli";
 const CANONICAL = "https://mohitkoli.in/blog/nodejs-hosting-india-2026";
 
-const TITLE = "Node.js Hosting in India: Managed Hosting vs VPS vs Vercel";
+const TITLE = "Node.js Hosting India: ₹249 Managed vs ₹599 VPS vs Vercel";
 const DESCRIPTION = "Compare managed Node.js hosting from ₹249/month with a ₹599/month VPS, Vercel and PaaS for Express, Next.js, WebSockets and background jobs in India.";
 
 export const metadata: Metadata = {

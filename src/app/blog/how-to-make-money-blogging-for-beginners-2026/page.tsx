@@ -11,9 +11,9 @@ const PUBLISHED = "2026-04-13T00:00:00.000Z";
 const MODIFIED = "2026-12-23T00:00:00.000Z";
 
 export const metadata: Metadata = {
-  title: "How to Make Money Blogging for Beginners (2026 Guide)",
+  title: "How to Make Money Blogging for Beginners (Full Guide)",
   description:
-    "Learn how to start a blog and earn money in 2026. This complete beginner guide covers monetization, blogging tips for beginners, and income in India.",
+    "Learn how to start a blog and earn money. This complete beginner guide covers monetization, blogging tips for beginners, and income in India.",
   // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
   // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -31,9 +31,9 @@ export const metadata: Metadata = {
     canonical: CANONICAL,
   },
   openGraph: {
-    title: "How to Make Money Blogging for Beginners: The Ultimate 2026 Guide",
+    title: "How to Make Money Blogging for Beginners: The Ultimate Guide",
     description:
-      "Learn how to start a blog and earn money in 2026 — monetization, blogging tips for beginners, and realistic income figures for India.",
+      "Learn how to start a blog and earn money — monetization, blogging tips for beginners, and realistic income figures for India.",
     url: CANONICAL,
     type: "article",
     publishedTime: PUBLISHED,
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "How to Make Money Blogging for Beginners (2026 Guide)",
+    title: "How to Make Money Blogging for Beginners (Full Guide)",
     description:
-      "Start a blog and earn in 2026 — niches, monetization, and what a beginner blogger realistically makes in India.",
+      "Start a blog and earn — niches, monetization, and what a beginner blogger realistically makes in India.",
     images: [IMAGE],
   },
 };
@@ -83,9 +83,9 @@ export default function BloggingGuide2026() {
             {
               "@context": "https://schema.org",
               "@type": "BlogPosting",
-              headline: "How to Make Money Blogging for Beginners: The Ultimate 2026 Guide",
+              headline: "How to Make Money Blogging for Beginners: The Ultimate Guide",
               description:
-                "Learn how to start a blog and earn money in 2026 — monetization, blogging tips for beginners, and income in India.",
+                "Learn how to start a blog and earn money — monetization, blogging tips for beginners, and income in India.",
               image: IMAGE,
               datePublished: PUBLISHED,
               dateModified: MODIFIED,
@@ -120,7 +120,7 @@ export default function BloggingGuide2026() {
               itemListElement: [
                 { "@type": "ListItem", position: 1, name: "Home", item: "https://mohitkoli.in/" },
                 { "@type": "ListItem", position: 2, name: "Blog", item: "https://mohitkoli.in/blog" },
-                { "@type": "ListItem", position: 3, name: "Make Money Blogging 2026", item: CANONICAL },
+                { "@type": "ListItem", position: 3, name: "Make Money Blogging", item: CANONICAL },
               ],
             },
             {
@@ -142,7 +142,7 @@ export default function BloggingGuide2026() {
       <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <header className="mb-10 text-center">
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 bg-clip-text text-transparent">
-            How to Make Money from Blogging: The Ultimate Beginner Guide 2026
+            How to Make Money from Blogging: The Ultimate Beginner Guide
           </h1>
           <div className="flex items-center justify-center gap-4 text-gray-400 text-sm mb-8">
             <span>By Mohit Koli</span>
@@ -420,7 +420,7 @@ export default function BloggingGuide2026() {
         </section>
 
         <footer className="mt-12 pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
-          <p>© 2026 Mohit Koli - Professional Web Developer & Blogger</p>
+          <p>© {new Date().getFullYear()} Mohit Koli - Professional Web Developer & Blogger</p>
           <div className="mt-2 flex justify-center gap-4">
             <Link href="/privacy-policy" className="hover:text-blue-400">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-blue-400">Terms of Service</Link>

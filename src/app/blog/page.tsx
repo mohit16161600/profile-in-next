@@ -1,5 +1,9 @@
-import { BLOG_POSTS, BLOG_POSTS_BY_PRIORITY } from "@/data/posts";
+import { BLOG_POSTS, BLOG_POSTS_BY_PRIORITY, postDateUtc } from "@/data/posts";
 import BlogIndex from "@/components/BlogIndex";
+
+const LAST_UPDATED = new Date(
+    Math.max(...BLOG_POSTS.map((p) => postDateUtc(p.updated ?? p.date).getTime())),
+).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
 
 export const metadata = {
     title: "Blog — Web Hosting, AI Tools & Dev Guides | Mohit Koli",
@@ -54,7 +58,7 @@ export default function BlogPage() {
                             <span className="h-4 w-px bg-white/10" aria-hidden="true" />
                             <span><strong className="text-white">{categoryCount}</strong> topics</span>
                             <span className="h-4 w-px bg-white/10" aria-hidden="true" />
-                            <span>Updated <strong className="text-white">August 2026</strong></span>
+                            <span>Updated <strong className="text-white">{LAST_UPDATED}</strong></span>
                         </div>
                     </div>
                 </div>

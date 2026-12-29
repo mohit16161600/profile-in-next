@@ -9,7 +9,7 @@ const VPS_URL = "https://www.hostinger.com/in/vps-hosting?REFERRALCODE=mohitkoli
 const CANONICAL = "https://mohitkoli.in/blog/how-to-get-hostinger-90-off-2026";
 
 export const metadata: Metadata = {
-    title: "Hostinger 90% OFF 2026: Real Price ₹55/mo (83%+20%)",
+    title: "Hostinger 90% OFF: Real Price ₹55/mo (83%+20%)",
     description:
         "Hostinger's 90% OFF is an 83% sale plus an extra 20% discount. Real December 2026 India prices from ₹55/mo, GST-inclusive totals, and the renewal catch.",
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     ],
     alternates: { canonical: CANONICAL },
     openGraph: {
-        title: "Hostinger 90% OFF 2026: Real Price ₹55/mo (83%+20%)",
+        title: "Hostinger 90% OFF: Real Price ₹55/mo (83%+20%)",
         description:
             "The honest arithmetic behind Hostinger's 90% OFF headline: an 83% sale plus an extra 20%. Real India prices, GST totals and renewal rates.",
         url: CANONICAL,
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "Hostinger 90% OFF 2026: Real Price ₹55/mo",
+        title: "Hostinger 90% OFF: Real Price ₹55/mo",
         description: "No single coupon gives 90% off. Here is the real stack, the real India prices, and what you actually pay after 18% GST.",
         images: ["/assets/blog/how-to-get-hostinger-90-off-2026.png"],
     },
@@ -131,7 +131,7 @@ const jsonLd = [
     {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        headline: "Hostinger 90% OFF 2026: Real Price ₹55/mo (83%+20%)",
+        headline: "Hostinger 90% OFF: Real Price ₹55/mo (83%+20%)",
         description:
             "Hostinger's 90% OFF headline is an 83% sale plus a separate 20% discount. Real December 2026 India prices, GST-inclusive checkout totals, renewal rates and the one-coupon-per-order rule.",
         image: "https://mohitkoli.in/assets/blog/how-to-get-hostinger-90-off-2026.png",
@@ -164,7 +164,7 @@ const jsonLd = [
         itemListElement: [
             { "@type": "ListItem", position: 1, name: "Home", item: "https://mohitkoli.in/" },
             { "@type": "ListItem", position: 2, name: "Blog", item: "https://mohitkoli.in/blog" },
-            { "@type": "ListItem", position: 3, name: "Hostinger 90% OFF 2026", item: CANONICAL },
+            { "@type": "ListItem", position: 3, name: "Hostinger 90% OFF", item: CANONICAL },
         ],
     },
     {
@@ -389,7 +389,7 @@ export default function Hostinger90OffGuide() {
 
                     <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Hosting Deal · Updated 23 December 2026</p>
                     <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
-                        Hostinger 90% OFF in 2026: What You Can Actually Pay
+                        Hostinger 90% OFF: What You Can Actually Pay
                     </h1>
                     <p className="text-lg text-gray-300 leading-8 mb-3">
                         There is no single Hostinger coupon that takes 90% off. What exists is a sale of up to 83%, and a separate
@@ -976,7 +976,7 @@ export default function Hostinger90OffGuide() {
 
                     <div className="glass rounded-xl p-6 border border-white/5">
                         <h3 className="text-lg font-bold text-white mb-4">Share This Deal</h3>
-                        <ShareButtons url={CANONICAL} title="Hostinger 90% OFF 2026: Real Price ₹55/mo (83%+20%)" />
+                        <ShareButtons url={CANONICAL} title="Hostinger 90% OFF: Real Price ₹55/mo (83%+20%)" />
                     </div>
                     <RelatedPosts slug="how-to-get-hostinger-90-off-2026" />
                 </article>

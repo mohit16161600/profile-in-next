@@ -1180,6 +1180,7 @@ export default function HostingerReview2026() {
                             <li><Link href="/blog/hostinger-55-per-month-offer" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">The ₹55/mo offer</Link> — exact referral-applied pricing for every plan.</li>
                             <li><Link href="/blog/best-vps-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Best VPS hosting in India</Link> — if shared hosting is not enough.</li>
                             <li><Link href="/blog/cheap-web-hosting-under-200-india" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Cheap web hosting under ₹200</Link> — every host that fits the budget, not just this one.</li>
+                            <li><Link href="/blog/hostinger-ai-builder-se-website-kaise-banaye" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger AI Builder se website kaise banaye</Link> — step by step, in Hinglish.</li>
                             <li><Link href="/tools/hosting-cost-calculator" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hosting cost calculator</Link> — total cost across the term and the renewal.</li>
                         </ul>
                     </section>

@@ -9,8 +9,8 @@ const PUBLISHED = "2026-05-01T00:00:00.000Z";
 const MODIFIED = "2026-12-23T00:00:00.000Z";
 
 export const metadata: Metadata = {
-  title: "Will AI Replace Your Job? The Real Truth (2026)",
-  description: "Worried about AI taking your job? Discover the real truth about AI and jobs in 2026. See which roles are safe and how to future-proof your career today!",
+  title: "Will AI Replace Your Job? The Real Truth",
+  description: "Worried about AI taking your job? Discover the real truth about AI and jobs. See which roles are safe and how to future-proof your career today!",
   // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
   // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
     canonical: CANONICAL,
   },
   openGraph: {
-    title: "Will AI Replace Your Job? The Real Truth (2026)",
+    title: "Will AI Replace Your Job? The Real Truth",
     description:
-      "Worried about AI taking your job? The real truth about AI and jobs in 2026 — which roles are safe and how to future-proof your career.",
+      "Worried about AI taking your job? The real truth about AI and jobs — which roles are safe and how to future-proof your career.",
     url: CANONICAL,
     type: "article",
     publishedTime: PUBLISHED,
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Will AI Replace Your Job? The Real Truth (2026)",
+    title: "Will AI Replace Your Job? The Real Truth",
     description:
-      "Which jobs AI actually replaces in 2026, which are safe, and how to future-proof your career.",
+      "Which jobs AI actually replaces, which are safe, and how to future-proof your career.",
     images: [IMAGE],
   },
 };
@@ -94,9 +94,9 @@ export default function AIJobTruth2026() {
             {
               "@context": "https://schema.org",
               "@type": "BlogPosting",
-              headline: "Will AI Replace Your Job? The Real Truth (2026)",
+              headline: "Will AI Replace Your Job? The Real Truth",
               description:
-                "The real truth about AI and jobs in 2026 — which roles are at risk, which are safe, and how to future-proof your career.",
+                "The real truth about AI and jobs — which roles are at risk, which are safe, and how to future-proof your career.",
               image: IMAGE,
               datePublished: PUBLISHED,
               dateModified: MODIFIED,
@@ -153,7 +153,7 @@ export default function AIJobTruth2026() {
       <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <header className="mb-10 text-center">
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight bg-gradient-to-r from-red-400 via-orange-500 to-yellow-500 bg-clip-text text-transparent">
-            Will AI Replace Your Job? The Shocking Truth (2026 Edition)
+            Will AI Replace Your Job? The Real Truth
           </h1>
           <div className="flex items-center justify-center gap-4 text-gray-400 text-sm mb-8">
             <span>By Mohit Koli</span>
@@ -479,7 +479,7 @@ export default function AIJobTruth2026() {
         </section>
 
         <footer className="mt-12 pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
-          <p>© 2026 Mohit Koli - Professional Web Developer & Tech Strategist</p>
+          <p>© {new Date().getFullYear()} Mohit Koli - Professional Web Developer & Tech Strategist</p>
           <div className="mt-2 flex justify-center gap-4">
             <Link href="/privacy-policy" className="hover:text-orange-400">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-orange-400">Terms of Service</Link>

@@ -4,9 +4,9 @@ import Link from "next/link";
 import RelatedPosts from "@/components/RelatedPosts";
 
 export const metadata: Metadata = {
-  title: "DeepSeek AI: How to Use It Free in 2026 (Beginner Guide)",
+  title: "DeepSeek AI: How to Use It Free (Beginner Guide)",
   description:
-    "Learn how to use DeepSeek free in 2026: sign up, best uses, step-by-step reasoning and tips. A budget-friendly beginner guide to the free DeepSeek AI app.",
+    "Learn how to use DeepSeek free: sign up, best uses, step-by-step reasoning and tips. A budget-friendly beginner guide to the free DeepSeek AI app.",
   // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
   // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -25,18 +25,18 @@ export const metadata: Metadata = {
     canonical: "https://mohitkoli.in/blog/deepseek-how-to-use-free-2026",
   },
   openGraph: {
-    title: "DeepSeek AI: How to Use It Free in 2026 (Beginner Guide)",
+    title: "DeepSeek AI: How to Use It Free (Beginner Guide)",
     description:
-      "Learn how to use DeepSeek free in 2026: sign up, best uses, step-by-step reasoning and tips. A budget-friendly beginner guide to the free DeepSeek AI app.",
+      "Learn how to use DeepSeek free: sign up, best uses, step-by-step reasoning and tips. A budget-friendly beginner guide to the free DeepSeek AI app.",
     url: "https://mohitkoli.in/blog/deepseek-how-to-use-free-2026",
     type: "article",
     images: ["/assets/blog/deepseek-how-to-use-free-2026.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "DeepSeek AI: How to Use It Free in 2026 (Beginner Guide)",
+    title: "DeepSeek AI: How to Use It Free (Beginner Guide)",
     description:
-      "Learn how to use DeepSeek free in 2026: sign up, best uses, step-by-step reasoning and tips. A budget-friendly beginner guide to the free DeepSeek AI app.",
+      "Learn how to use DeepSeek free: sign up, best uses, step-by-step reasoning and tips. A budget-friendly beginner guide to the free DeepSeek AI app.",
     images: ["/assets/blog/deepseek-how-to-use-free-2026.png"],
   },
 };
@@ -101,9 +101,9 @@ export default function DeepSeekHowToUseFree2026() {
   const blogPostingSchema = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    headline: "DeepSeek AI: How to Use It Free in 2026 (Beginner Guide)",
+    headline: "DeepSeek AI: How to Use It Free (Beginner Guide)",
     description:
-      "Learn how to use DeepSeek free in 2026: sign up, best uses, step-by-step reasoning and tips. A budget-friendly beginner guide to the free DeepSeek AI app.",
+      "Learn how to use DeepSeek free: sign up, best uses, step-by-step reasoning and tips. A budget-friendly beginner guide to the free DeepSeek AI app.",
     image: "https://mohitkoli.in/assets/blog/deepseek-how-to-use-free-2026.png",
     datePublished: "2026-06-10",
     dateModified: "2026-12-23",
@@ -155,7 +155,7 @@ export default function DeepSeekHowToUseFree2026() {
       {
         "@type": "ListItem",
         position: 3,
-        name: "DeepSeek AI: How to Use It Free in 2026 (Beginner Guide)",
+        name: "DeepSeek AI: How to Use It Free (Beginner Guide)",
         item: "https://mohitkoli.in/blog/deepseek-how-to-use-free-2026",
       },
     ],
@@ -211,7 +211,7 @@ export default function DeepSeekHowToUseFree2026() {
             DeepSeek
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight bg-gradient-to-r from-sky-400 via-indigo-500 to-violet-600 bg-clip-text text-transparent">
-            Use DeepSeek AI Free in 2026
+            How to Use DeepSeek AI Free
           </h1>
           <div className="flex items-center justify-center gap-4 text-gray-400 text-sm mb-8">
             <span>By Mohit Koli</span>
@@ -227,7 +227,7 @@ export default function DeepSeekHowToUseFree2026() {
         <div className="relative w-full aspect-[1200/630] mb-12 rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-indigo-500/10">
           <Image
             src="/assets/blog/deepseek-how-to-use-free-2026.svg"
-            alt="DeepSeek AI: How to Use It Free in 2026 (Beginner Guide)"
+            alt="DeepSeek AI: How to Use It Free (Beginner Guide)"
             fill
             className="object-cover"
             priority
@@ -678,7 +678,7 @@ export default function DeepSeekHowToUseFree2026() {
         </section>
 
         <footer className="mt-12 pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
-          <p>© 2026 Mohit Koli - Senior Full Stack Developer</p>
+          <p>© {new Date().getFullYear()} Mohit Koli - Senior Full Stack Developer</p>
           <div className="mt-2 flex justify-center gap-4">
             <Link href="/privacy-policy" className="hover:text-indigo-400">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-indigo-400">Terms of Service</Link>

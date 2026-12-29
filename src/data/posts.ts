@@ -310,7 +310,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 65,
-        title: "Hostinger AI Builder ₹119/mo: 5 Credits Ka Sach",
+        title: "Hostinger AI Builder Se Website Kaise Banaye: ₹119/mo",
         description: "Hostinger AI Builder prompt se site bana deta hai. Premium ₹119.20/mo, par AI credits one-time milte hain — har mahine nahi. Poora sach.",
         date: "September 20, 2026",
         updated: "December 23, 2026",
@@ -327,7 +327,7 @@ export const BLOG_POSTS: BlogPost[] = [
             "prompt se website banana"
         ],
         slug: "hostinger-ai-builder-se-website-kaise-banaye",
-        imageSrc: "/assets/blog/how-to-build-ai-agent-no-code-2026.svg",
+        imageSrc: "/assets/blog/hostinger-ai-builder-se-website-kaise-banaye.svg",
     },
     {
         id: 66,
@@ -832,7 +832,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 41,
-        title: "Hostinger WordPress India: ₹119/mo, Renews at ₹449",
+        title: "Hostinger WordPress Hosting India: ₹119/mo, Renews ₹449",
         description: "Is Hostinger good for WordPress? Real speed on LiteSpeed, best plan for blog vs WooCommerce, price list from ₹149/mo, free migration and the renewal trap — from real client sites.",
         date: "August 9, 2026",
         updated: "December 23, 2026",
@@ -853,7 +853,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 40,
-        title: "Node.js Hosting in India: Managed Hosting vs VPS vs Vercel",
+        title: "Node.js Hosting India: ₹249 Managed vs ₹599 VPS vs Vercel",
         description: "Compare managed Node.js hosting from ₹249/month with a ₹599/month VPS, Vercel and PaaS for Express, Next.js, WebSockets and background jobs in India.",
         date: "August 9, 2026",
         updated: "December 18, 2026",
@@ -964,7 +964,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 35,
-        title: "How to Get Up to 90% OFF Hostinger in 2026 (Deal Guide)",
+        title: "How to Get Up to 90% OFF Hostinger (Deal Guide)",
         description: "Stack the year-round sale with an extra 20% referral discount. Real prices, savings tables, the free domain trick, and a 7-step buying guide.",
         date: "July 2, 2026",
         updated: "December 23, 2026",
@@ -1058,8 +1058,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 31,
-        title: "Nano Banana Saree Trend: 12 Free Gemini Prompts (2026)",
-        description: "Try the viral Nano Banana saree trend free! Copy 12 tested Gemini prompts for retro 90s Bollywood saree photos. Step-by-step guide to go viral in 2026.",
+        title: "Nano Banana Saree Trend: 12 Free Gemini Prompts",
+        description: "Try the viral Nano Banana saree trend free! Copy 12 tested Gemini prompts for retro 90s Bollywood saree photos. Step-by-step guide to go viral.",
         date: "June 18, 2026",
         updated: "December 23, 2026",
         readTime: "12 min read",
@@ -1106,8 +1106,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 29,
-        title: "How to Use ChatGPT in 2026: Complete Beginner Guide",
-        description: "New to ChatGPT? This 2026 beginner guide shows how to sign up, write prompts, use voice, memory and free vs paid plans step by step. Start using ChatGPT today.",
+        title: "How to Use ChatGPT: Complete Beginner Guide",
+        description: "New to ChatGPT? This beginner guide shows how to sign up, write prompts, use voice, memory and free vs paid plans step by step. Start using ChatGPT today.",
         date: "June 14, 2026",
         updated: "December 23, 2026",
         readTime: "16 min read",
@@ -1154,8 +1154,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 27,
-        title: "DeepSeek AI: How to Use It Free in 2026 (Beginner Guide)",
-        description: "Learn how to use DeepSeek free in 2026: sign up, best uses, step-by-step reasoning and tips. A budget-friendly beginner guide to the free DeepSeek AI app.",
+        title: "DeepSeek AI: How to Use It Free (Beginner Guide)",
+        description: "Learn how to use DeepSeek free: sign up, best uses, step-by-step reasoning and tips. A budget-friendly beginner guide to the free DeepSeek AI app.",
         date: "June 10, 2026",
         updated: "December 23, 2026",
         readTime: "13 min read",
@@ -1178,8 +1178,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 26,
-        title: "DeepSeek vs ChatGPT 2026: Which Free AI Is Better?",
-        description: "DeepSeek vs ChatGPT 2026 compared on speed, reasoning, coding, cost and privacy. See which free AI wins for students and everyday users in India and beyond.",
+        title: "DeepSeek vs ChatGPT: Which Free AI Is Better?",
+        description: "DeepSeek vs ChatGPT compared on speed, reasoning, coding, cost and privacy. See which free AI wins for students and everyday users in India and beyond.",
         date: "June 8, 2026",
         updated: "December 23, 2026",
         readTime: "15 min read",
@@ -1202,8 +1202,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 25,
-        title: "How to Build an AI Agent Without Coding in 2026 (Free)",
-        description: "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
+        title: "How to Build an AI Agent Without Coding (Free)",
+        description: "Build an AI agent without code using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
         date: "June 6, 2026",
         updated: "December 23, 2026",
         readTime: "16 min read",
@@ -1226,8 +1226,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 24,
-        title: "What Are AI Agents? The Complete 2026 Beginner Guide",
-        description: "What are AI agents? This 2026 beginner guide explains how AI agents work, real examples, top tools and how to start using them, in plain simple language.",
+        title: "What Are AI Agents? The Complete Beginner Guide",
+        description: "What are AI agents? This beginner guide explains how AI agents work, real examples, top tools and how to start using them, in plain simple language.",
         date: "June 4, 2026",
         updated: "December 23, 2026",
         readTime: "15 min read",
@@ -1339,8 +1339,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 18,
-        title: "Will AI Replace Your Job? The Real Truth (2026)",
-        description: "Worried about AI taking your job? Discover the real truth about AI and jobs in 2026. See which roles are safe and how to future-proof your career today!",
+        title: "Will AI Replace Your Job? The Real Truth",
+        description: "Worried about AI taking your job? Discover the real truth about AI and jobs. See which roles are safe and how to future-proof your career today!",
         date: "May 1, 2026",
         updated: "December 23, 2026",
         readTime: "11 min read",
@@ -1385,8 +1385,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 16,
-        title: "How to Make Money from Blogging (Beginner Guide 2026)",
-        description: "Looking to start a blog and earn money in 2026? This ultimate beginner guide covers the best ways to monetize, blogging tips for beginners, and income reality in India.",
+        title: "How to Make Money from Blogging (Beginner Guide)",
+        description: "Looking to start a blog and earn money? This ultimate beginner guide covers the best ways to monetize, blogging tips for beginners, and income reality in India.",
         date: "April 13, 2026",
         updated: "December 23, 2026",
         readTime: "20 min read",
@@ -1484,8 +1484,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 11,
-        title: "Hostinger Discount Code 2026: Do Coupon Codes Actually Work?",
-        description: "Do Hostinger discount codes actually work in 2026? The honest answer: most listed coupon codes are dead. Here is what really cuts your price at checkout.",
+        title: "Hostinger Discount Code: Do Coupon Codes Actually Work?",
+        description: "Do Hostinger discount codes actually work? The honest answer: most listed coupon codes are dead. Here is what really cuts your price at checkout.",
         date: "March 24, 2026",
         updated: "December 23, 2026",
         readTime: "8 min read",
@@ -1497,8 +1497,8 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
         id: 9,
-        title: "Build a Website With AI in 30 Minutes (Step-by-Step, 2026)",
-        seoTitle: "Build a Full Website With AI in 30 Minutes (2026 Guide)",
+        title: "Build a Website With AI in 30 Minutes (Step-by-Step)",
+        seoTitle: "Build a Full Website With AI in 30 Minutes (Guide)",
         description: "A real 30-minute build: pick the tool, write the prompt, fix what the AI gets wrong, and get it live. The step most guides skip — hosting — is covered too.",
         date: "Feb 12, 2026",
         updated: "December 23, 2026",
@@ -1598,7 +1598,7 @@ export const BLOG_POSTS: BlogPost[] = [
     {
         id: 2,
         title: 'The Uncomfortable Truth About AI Coding: Why AI Code Assistants Make You a Worse Developer',
-        seoTitle: 'The Truth About AI Coding Assistants (2026)',
+        seoTitle: 'The Truth About AI Coding Assistants',
         description: "Is AI making you lazy? Explore the pitfalls of over-relying on AI code assistants and how to maintain your problem-solving skills as a programmer.",
         date: 'Sep 22, 2025',
         updated: "December 23, 2026",
@@ -1618,7 +1618,7 @@ export const BLOG_POSTS: BlogPost[] = [
     {
         id: 1,
         title: 'Complete Guide to AI in Web Development: How AI is Revolutionizing Coding',
-        seoTitle: 'AI in Web Development: The Complete 2026 Guide',
+        seoTitle: 'AI in Web Development: The Complete Guide',
         description: "Learn how artificial intelligence is changing the landscape of web development. From code generation to automated testing, discover the future now.",
         date: 'Sep 15, 2025',
         updated: "December 23, 2026",

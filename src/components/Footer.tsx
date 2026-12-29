@@ -88,7 +88,7 @@ export default function Footer() {
 
                 <div
                     className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
-                    <p>&copy; 2026 Mohit Koli. All rights reserved.</p>
+                    <p>&copy; {new Date().getFullYear()} Mohit Koli. All rights reserved.</p>
                     <p className="mt-4 md:mt-0 items-center flex">Designed & Built with <span className="text-red-500 animate-pulse mx-1">♥</span> by Mohit Koli</p>
                 </div>
             </div>

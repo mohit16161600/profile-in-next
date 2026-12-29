@@ -27,7 +27,7 @@ const CANONICAL = "https://mohitkoli.in/blog/best-web-hosting-india-2026";
 export const metadata: Metadata = {
     title: "Best Web Hosting in India 2026: 7 Ranked, #1 at ₹149/mo",
     description:
-        "Most lists rank on the intro price. These 7 Indian hosts are ranked on what they cost at renewal — including the two I would not buy, and why.",
+        "Most lists stop at the intro price. These 7 hosts are scored on renewal cost, speed for Indian visitors and support, with the weak points of each one.",
     // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
     // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -196,7 +196,7 @@ const jsonLd = [
         "@type": "BlogPosting",
         headline: "Best Web Hosting in India 2026: 7 Ranked, #1 at ₹149/mo",
         description:
-            "Most lists rank on the intro price. These 7 Indian hosts are ranked on what they cost at renewal — including the two I would not buy, and why.",
+            "Most lists stop at the intro price. These 7 hosts are scored on renewal cost, speed for Indian visitors and support, with the weak points of each one.",
         image: "https://mohitkoli.in/assets/blog/best-web-hosting-india-2026.png",
         datePublished: "2026-06-30T00:00:00.000Z",
         dateModified: "2026-12-23T00:00:00.000Z",
@@ -273,7 +273,7 @@ export default function BestWebHostingIndia() {
 
                     <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-3">Ranked List · Updated 23 December 2026</p>
                     <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
-                        7 Best Web Hosting Services in India (2026) — Tested &amp; Ranked
+                        7 Best Web Hosting Services in India (2026) — Ranked on Price, Renewals and Speed
                     </h1>
                     <p className="text-lg text-gray-300 leading-8 mb-3">
                         I build and maintain websites for Indian clients for a living, which means I get to see how hosts behave
@@ -307,7 +307,7 @@ export default function BestWebHostingIndia() {
                     <div className="relative w-full aspect-[1200/630] mb-10 rounded-2xl overflow-hidden border border-white/10">
                         <Image
                             src="/assets/blog/best-web-hosting-india-2026.svg"
-                            alt="Cover card reading '7 Best Web Hosting in India', tested and ranked for 2026 by developer Mohit Koli"
+                            alt="Cover card reading '7 Best Web Hosting in India', ranked for 2026 by developer Mohit Koli"
                             fill
                             className="object-cover"
                             priority
@@ -658,7 +658,7 @@ export default function BestWebHostingIndia() {
 
                     <div className="glass rounded-xl p-6 border border-white/5">
                         <h3 className="text-lg font-bold text-white mb-4">Share This Ranking</h3>
-                        <ShareButtons url={CANONICAL} title="7 Best Web Hosting Services in India (2026) — Tested & Ranked" />
+                        <ShareButtons url={CANONICAL} title="7 Best Web Hosting Services in India (2026) — Ranked on Price, Renewals and Speed" />
                     </div>
                     <RelatedPosts slug="best-web-hosting-india-2026" />
                 </article>

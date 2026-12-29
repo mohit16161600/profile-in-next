@@ -573,6 +573,7 @@ export default function HostingerBusinessPlan() {
                             <li><Link href="/blog/hostinger-55-per-month-offer" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">The ₹55/mo entry offer</Link> — if budget is the deciding factor.</li>
                             <li><Link href="/blog/hostinger-review-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger review</Link> — is it actually any good?</li>
                             <li><Link href="/blog/hostinger-wordpress-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger for WordPress</Link> — which tier suits a WordPress site.</li>
+                            <li><Link href="/blog/hostinger-ai-builder-se-website-kaise-banaye" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Hostinger AI Builder se website kaise banaye</Link> — which plans include it, and how many AI credits you get.</li>
                             <li><Link href="/blog/hostinger-cloud-hosting-india-2026" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Cloud hosting explained</Link> — the tier above this one.</li>
                             <li><Link href="/blog/migrate-wordpress-to-new-host" className="text-primary-400 hover:text-primary-300 underline underline-offset-4">Migrating an existing site</Link> — moving across without downtime.</li>
                         </ul>

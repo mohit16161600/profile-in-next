@@ -4,9 +4,9 @@ import Link from "next/link";
 import RelatedPosts from "@/components/RelatedPosts";
 
 export const metadata: Metadata = {
-  title: "How to Build an AI Agent Without Coding in 2026 (Free)",
+  title: "How to Build an AI Agent Without Coding (Free)",
   description:
-    "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
+    "Build an AI agent without code using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
   // Keyword tiers. Meta keywords do not rank on their own — this exists so the page has
   // one explicit PRIMARY term, which the title, H1 and intro are then written around.
     keywords: [
@@ -25,18 +25,18 @@ export const metadata: Metadata = {
     canonical: "https://mohitkoli.in/blog/how-to-build-ai-agent-no-code-2026",
   },
   openGraph: {
-    title: "How to Build an AI Agent Without Coding in 2026 (Free)",
+    title: "How to Build an AI Agent Without Coding (Free)",
     description:
-      "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
+      "Build an AI agent without code using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
     url: "https://mohitkoli.in/blog/how-to-build-ai-agent-no-code-2026",
     type: "article",
     images: ["/assets/blog/how-to-build-ai-agent-no-code-2026.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "How to Build an AI Agent Without Coding in 2026 (Free)",
+    title: "How to Build an AI Agent Without Coding (Free)",
     description:
-      "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
+      "Build an AI agent without code using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
     images: ["/assets/blog/how-to-build-ai-agent-no-code-2026.png"],
   },
 };
@@ -96,9 +96,9 @@ export default function BuildAIAgentNoCode2026() {
   const blogPostingSchema = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    headline: "How to Build an AI Agent Without Coding in 2026 (Free)",
+    headline: "How to Build an AI Agent Without Coding (Free)",
     description:
-      "Build an AI agent without code in 2026 using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
+      "Build an AI agent without code using Botpress, Meta's WhatsApp Business AI and n8n, with a step-by-step support bot and WhatsApp bot walkthrough.",
     image: "https://mohitkoli.in/assets/blog/how-to-build-ai-agent-no-code-2026.png",
     datePublished: "2026-06-06",
     dateModified: "2026-12-23",
@@ -150,7 +150,7 @@ export default function BuildAIAgentNoCode2026() {
       {
         "@type": "ListItem",
         position: 3,
-        name: "How to Build an AI Agent Without Coding in 2026 (Free)",
+        name: "How to Build an AI Agent Without Coding (Free)",
         item: "https://mohitkoli.in/blog/how-to-build-ai-agent-no-code-2026",
       },
     ],
@@ -202,7 +202,7 @@ export default function BuildAIAgentNoCode2026() {
             No-Code
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight bg-gradient-to-r from-lime-400 via-emerald-500 to-teal-600 bg-clip-text text-transparent">
-            How to Build an AI Agent Without Coding in 2026 (Free)
+            How to Build an AI Agent Without Coding (Free)
           </h1>
           <div className="flex items-center justify-center gap-4 text-gray-400 text-sm mb-2">
             <span>By Mohit Koli</span>
@@ -217,7 +217,7 @@ export default function BuildAIAgentNoCode2026() {
         <div className="relative w-full aspect-[1200/630] mb-12 rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-emerald-500/10">
           <Image
             src="/assets/blog/how-to-build-ai-agent-no-code-2026.svg"
-            alt="How to Build an AI Agent Without Coding in 2026 (Free)"
+            alt="How to Build an AI Agent Without Coding (Free)"
             fill
             className="object-cover"
             priority
@@ -737,7 +737,7 @@ export default function BuildAIAgentNoCode2026() {
         </section>
 
         <footer className="mt-12 pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
-          <p>© 2026 Mohit Koli - Professional Web Developer & AI Strategist</p>
+          <p>© {new Date().getFullYear()} Mohit Koli - Professional Web Developer & AI Strategist</p>
           <div className="mt-2 flex justify-center gap-4">
             <Link href="/privacy-policy" className="hover:text-emerald-400">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-emerald-400">Terms of Service</Link>
