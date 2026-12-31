@@ -22,6 +22,8 @@
 - [Prime Care app](https://play.google.com/store/apps/details?id=in.co.primecares.app): Patient app on Google Play, built in React Native.
 - [DriftLoad app](https://play.google.com/store/apps/details?id=in.driftload.app): Truck booking app on Google Play, built in React Native.
 - [Driftload Driver app](https://play.google.com/store/apps/details?id=in.driftload.driver): Driver and fleet app on Google Play, built in React Native.
+- [InstaExchange](https://insta.mohitkoli.in/): Points-based Instagram like and follow exchange web app, built with Next.js and Supabase.
+- [Crypto Sim](https://crypto.mohitkoli.in/): Live price tracker and candlestick charts for 24 major cryptocurrencies, built with Next.js.
 - [Profile](https://mohitkoli.in/profile): Background, work history and how the guides are researched.
 
 ## About the guides

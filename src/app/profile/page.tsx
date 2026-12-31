@@ -79,8 +79,8 @@ const profileSchema = {
             "https://github.com/mohit16161600",
             "https://www.linkedin.com/in/mohit-koli-b47260213",
             "https://x.com/mohitko86979490",
-            "https://www.instagram.com/mohit12162/",
-            "https://www.youtube.com/@rideswithmohit",
+            "https://www.instagram.com/beyondz900/",
+            "https://www.youtube.com/@BeyondZ900",
             "https://dev.to/mohit_00777",
         ],
     },
@@ -161,7 +161,7 @@ export default function ProfilePage() {
                             </div>
                             <h2 className="text-xl font-bold text-white">Content Creator</h2>
                             <p className="text-sm text-gray-400 mb-6">Riding vlogs on my YouTube channel</p>
-                            <a href="https://www.youtube.com/@rideswithmohit" target="_blank" rel="noopener noreferrer"
+                            <a href="https://www.youtube.com/@BeyondZ900" target="_blank" rel="noopener noreferrer"
                                 className="mt-auto px-6 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 transition font-medium w-full">
                                 Visit Channel
                             </a>
@@ -174,7 +174,7 @@ export default function ProfilePage() {
                             </div>
                             <h2 className="text-xl font-bold text-white">Daily Life</h2>
                             <p className="text-sm text-gray-400 mb-6">Sharing behind the scenes & lifestyle</p>
-                            <a href="https://www.instagram.com/mohit12162/" target="_blank" rel="noopener noreferrer"
+                            <a href="https://www.instagram.com/beyondz900/" target="_blank" rel="noopener noreferrer"
                                 className="mt-auto px-6 py-2 bg-gradient-to-tr from-yellow-400 via-red-500 to-purple-500 text-white rounded-lg hover:opacity-90 transition font-medium w-full">
                                 Follow Me
                             </a>

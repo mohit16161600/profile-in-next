@@ -26,6 +26,26 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "InstaExchange",
+    href: "https://insta.mohitkoli.in/",
+    cta: "Visit Website",
+    description:
+      "My own web app where creators earn points by completing like and follow tasks, then spend them on tasks of their own. Has email-code login, a points system and task checks through Meta's API.",
+    tags: ["Next.js", "Supabase", "Meta API"],
+    accent: "purple",
+    image: { src: "/assets/projects/instaexchange.webp", alt: "InstaExchange homepage with a phone illustration and sign-up button" },
+  },
+  {
+    title: "Crypto Sim",
+    href: "https://crypto.mohitkoli.in/",
+    cta: "Visit Website",
+    description:
+      "My own live price tracker for 24 major cryptocurrencies. Prices stream in over WebSocket from Binance public market data, and every coin has its own candlestick chart from 15 minutes to 1 week.",
+    tags: ["Next.js", "WebSocket", "Live Charts"],
+    accent: "amber",
+    image: { src: "/assets/projects/crypto-sim.webp", alt: "Crypto Sim live price table with 24 hour change and volume for major coins" },
+  },
+  {
     title: "PrimeCare Healthcare Website",
     href: "https://primecares.co.in/",
     cta: "Visit Website",

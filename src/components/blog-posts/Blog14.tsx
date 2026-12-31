@@ -51,9 +51,9 @@ const personSchema = {
   sameAs: [
     "https://github.com/mohit16161600",
     "https://www.linkedin.com/in/mohit-koli-b47260213",
-    "https://www.instagram.com/mohit12162/",
+    "https://www.instagram.com/beyondz900/",
     "https://x.com/mohitko86979490",
-    "https://www.youtube.com/@rideswithmohit",
+    "https://www.youtube.com/@BeyondZ900",
   ],
   knowsAbout: [
     "Laravel",
@@ -215,8 +215,8 @@ export default function Blog14() {
           <li><strong>Website:</strong> <a href="https://mohitkoli.in" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">mohitkoli.in</a></li>
           <li><strong>GitHub:</strong> <a href="https://github.com/mohit16161600" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">github.com/mohit16161600</a></li>
           <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mohit-koli-b47260213" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">linkedin.com/in/mohit-koli-b47260213</a></li>
-          <li><strong>Instagram:</strong> <a href="https://www.instagram.com/mohit12162/" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">@mohit12162</a></li>
-          <li><strong>YouTube:</strong> <a href="https://www.youtube.com/@rideswithmohit" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">@rideswithmohit</a></li>
+          <li><strong>Instagram:</strong> <a href="https://www.instagram.com/beyondz900/" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">@beyondz900</a></li>
+          <li><strong>YouTube:</strong> <a href="https://www.youtube.com/@BeyondZ900" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">@BeyondZ900</a></li>
         </ul>
         <p className="text-gray-300 leading-relaxed">
           One important accuracy note: while this article covers the public information already available across the website, <strong>date of birth information is not currently published in the site code I reviewed</strong>. That is why it is not being stated here as a fact.

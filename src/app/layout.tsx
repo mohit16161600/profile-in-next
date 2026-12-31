@@ -150,7 +150,8 @@ export default function RootLayout({
                     "https://github.com/mohit16161600",
                     "https://www.linkedin.com/in/mohit-koli-b47260213",
                     "https://x.com/mohitko86979490",
-                    "https://www.instagram.com/mohit12162/",
+                    "https://www.instagram.com/beyondz900/",
+                    "https://www.youtube.com/@BeyondZ900",
                     "https://dev.to/mohit_00777"
                 ],
                 "description": "Software developer in New Delhi, India, building business websites, Android and iOS apps, CRMs and custom software, and publishing apps to the Play Store and App Store.",
