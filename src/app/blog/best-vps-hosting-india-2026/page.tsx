@@ -230,7 +230,7 @@ const jsonLd = [
         author: {
             "@type": "Person",
             name: "Mohit Koli",
-            url: "https://mohitkoli.in/profile",
+            url: "https://mohitkoli.in",
             jobTitle: "Senior Full Stack Developer",
             sameAs: [
                 "https://github.com/mohit16161600",
@@ -316,7 +316,7 @@ const jsonLd = [
             reviewBody:
                 "Hostinger KVM gives the most RAM per rupee of any VPS sold in India at this price, bills in rupees with no forex markup, and now has an India data-centre region. The trade-offs are real: the headline rate needs a multi-year term paid upfront, the renewal rate is substantially higher, and the tooling is still thinner than DigitalOcean's. For most Indian buyers who want root access without dollar billing, KVM 1 at 599 rupees a month is the right buy; developers who will actually use an API and snapshots should pay the premium for DigitalOcean.",
             reviewRating: { "@type": "Rating", ratingValue: "4.5", bestRating: "5", worstRating: "1" },
-            author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile" },
+            author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
             datePublished: "2026-12-18T00:00:00.000Z",
         },
     },

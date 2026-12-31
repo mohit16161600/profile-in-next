@@ -97,7 +97,7 @@ const jsonLd = [
         author: {
             "@type": "Person",
             name: "Mohit Koli",
-            url: "https://mohitkoli.in/profile",
+            url: "https://mohitkoli.in",
             jobTitle: "Senior Full Stack Developer",
             sameAs: [
                 "https://github.com/mohit16161600",
@@ -114,7 +114,7 @@ const jsonLd = [
             "@type": "Person",
             name: "Mohit Koli",
             alternateName: "BeyondZ900",
-            url: "https://mohitkoli.in/profile",
+            url: "https://mohitkoli.in",
             description: "Author of this blog; runs the BeyondZ900 ('Ride With Mohit') riding channel with daily riding Shorts and cinematic POV rides on YouTube and Instagram.",
             sameAs: [YOUTUBE_URL, INSTAGRAM_URL, "https://mohitkoli.in"],
         },

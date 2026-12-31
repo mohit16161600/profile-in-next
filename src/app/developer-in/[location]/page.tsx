@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Contact from "@/components/Contact";
-import InfiniteTechMarquee from "@/components/InfiniteTechMarquee";
+import TechStack from "@/components/TechStack";
 import LocationHero from "@/components/LocationHero";
 import { getLocationBySlug, getRelatedLocations, SEO_LOCATIONS } from "@/data/locations";
 
@@ -145,7 +145,7 @@ export default async function LocationPage({ params }: { params: Promise<{ locat
     return (
         <>
             <LocationHero locationName={locationData.name} />
-            <InfiniteTechMarquee />
+            <TechStack />
 
             <section className="py-16" aria-label={`About web development services in ${locationData.name}`}>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -220,7 +220,7 @@ export default async function LocationPage({ params }: { params: Promise<{ locat
 
             {/*
               About / Qualification / Experience / Skills / Projects used to render here.
-              They are verbatim copies of what `/` and `/profile` already publish, and
+              They are verbatim copies of what `/` already publishes, and
               rendering them on all 10 city pages made 38 of every page's 58 sentences
               byte-identical to the other nine — the city-specific writing above was
               outnumbered 2:1 by boilerplate. The credential summary below carries the
@@ -243,7 +243,7 @@ export default async function LocationPage({ params }: { params: Promise<{ locat
 
                     <dl className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
                         {[
-                            ["3+ years", "Shipping production web apps"],
+                            ["3.5+ years", "Shipping production web apps"],
                             ["20+ projects", "Delivered end to end"],
                             ["B.Tech CSE", "BPIT, GGSIPU affiliated"],
                             ["Next.js + Laravel", "Primary production stack"],
@@ -256,9 +256,9 @@ export default async function LocationPage({ params }: { params: Promise<{ locat
                     </dl>
 
                     <p className="mt-8 text-gray-400">
-                        Full background on the{" "}
-                        <Link href="/profile" className="text-primary-400 hover:text-primary-300">
-                            profile page
+                        Full background in the{" "}
+                        <Link href="/#about" className="text-primary-400 hover:text-primary-300">
+                            about section
                         </Link>
                         , the complete{" "}
                         <Link href="/services" className="text-primary-400 hover:text-primary-300">

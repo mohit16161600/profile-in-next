@@ -46,6 +46,27 @@ const projects: Project[] = [
     image: { src: "/assets/projects/crypto-sim.webp", alt: "Crypto Sim live price table with 24 hour change and volume for major coins" },
   },
   {
+    title: "Meenazo Online Store",
+    href: "https://meenazo.com/",
+    cta: "Visit Website",
+    description:
+      "Online store for an Ayurvedic wellness brand that I built and manage myself: product catalogue, cart, online payment and cash on delivery checkout, customer accounts, and an admin panel for orders, coupons and content.",
+    tags: ["Next.js", "MySQL", "E-commerce"],
+    accent: "emerald",
+    image: { src: "/assets/projects/meenazo.webp", alt: "Meenazo Ayurvedic store homepage with product search, cart and shop menu" },
+  },
+  {
+    title: "Meenazo Role-Based Dashboard",
+    href: "https://meenazo.com/panel/login",
+    cta: "Open Login Page",
+    description:
+      "The panel that runs the Meenazo store, with separate access for admin, store manager, SEO, accounts, MIS, content and CRM teams. Covers orders, shipments, MIS reports with Excel export, payment and COD accounts, and SEO settings.",
+    tags: ["Role-Based Access", "MIS & Accounts", "SEO Tools"],
+    accent: "emerald",
+    // Same rule as the CRM card: real orders and customers stay private, so this is a labelled drawing.
+    image: { src: "/assets/projects/meenazo-panel.webp", alt: "Illustration of the Meenazo admin panel MIS report with role views, using sample data" },
+  },
+  {
     title: "PrimeCare Healthcare Website",
     href: "https://primecares.co.in/",
     cta: "Visit Website",

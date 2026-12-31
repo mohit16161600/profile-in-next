@@ -743,7 +743,6 @@ export const CATEGORIES: LanderCategory[] = [
             },
         ],
         related: [
-            { href: "/profile", label: "My own profile page" },
             { href: "/blog/mohit-koli-backend-developer-laravel-php-profile", label: "Backend developer profile" },
             { href: "/blog/best-web-hosting-india-2026", label: "Best web hosting in India" },
         ],

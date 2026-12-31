@@ -100,7 +100,7 @@ export default function HowToUseChatGPTBeginners2026() {
     author: {
       "@type": "Person",
       name: "Mohit Koli",
-      url: "https://mohitkoli.in/profile",
+      url: "https://mohitkoli.in",
       jobTitle: "Senior Full Stack Developer",
       sameAs: [
         "https://github.com/mohit16161600",

@@ -160,7 +160,7 @@ const reviewNode = {
         brand: { "@type": "Brand", name: "Hostinger" },
     },
     reviewRating: { "@type": "Rating", ratingValue: "4.5", bestRating: "5", worstRating: "1" },
-    author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile" },
+    author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
     publisher: { "@type": "Person", name: "Mohit Koli" },
     datePublished: "2026-07-17T00:00:00.000Z",
     reviewBody:
@@ -236,7 +236,7 @@ const jsonLd = [
         author: {
             "@type": "Person",
             name: "Mohit Koli",
-            url: "https://mohitkoli.in/profile",
+            url: "https://mohitkoli.in",
             jobTitle: "Senior Full Stack Developer",
             sameAs: [
                 "https://github.com/mohit16161600",

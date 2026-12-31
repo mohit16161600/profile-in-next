@@ -235,7 +235,7 @@ export default function ServicesPage() {
 
         <p className="mt-12 text-lg text-gray-300">
           Have something in mind? <Link href="/#contact" className={link}>Send the details</Link> or read{" "}
-          <Link href="/profile" className={link}>more about my background</Link>.
+          <Link href="/#about" className={link}>more about my background</Link>.
         </p>
       </section>
     </div>

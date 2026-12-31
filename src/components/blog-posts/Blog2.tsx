@@ -341,7 +341,7 @@ export default function Blog2() {
                 </div>
                 <p className="text-gray-300">
                     Mohit has been using AI coding tools since their early days and has witnessed firsthand
-                    their impact on developer skills. With over 3 years in full-stack development, he advocates
+                    their impact on developer skills. With over 3.5 years in full-stack development, he advocates
                     for responsible AI usage that enhances rather than replaces human expertise. He regularly
                     mentors developers on maintaining their core programming skills in the age of AI.
                 </p>

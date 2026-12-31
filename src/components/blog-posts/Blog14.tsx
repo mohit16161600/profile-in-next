@@ -188,13 +188,13 @@ export default function Blog14() {
           Personal and Professional Identity: Developer, Creator, and Public Tech Presence
         </h2>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          Mohit Koli&apos;s website is not only a service portfolio. It also reflects a broader personal brand. The profile page and social links show a developer who enjoys sharing his work, documenting parts of his lifestyle, and building a public-facing presence beyond client projects.
+          Mohit Koli&apos;s website is not only a service portfolio. It also reflects a broader personal brand. His social links show a developer who enjoys sharing his work, documenting parts of his lifestyle, and building a public-facing presence beyond client projects.
         </p>
         <p className="text-gray-300 mb-4 leading-relaxed">
           Publicly, he links to <strong>GitHub</strong> for code visibility, <strong>LinkedIn</strong> for professional networking, <strong>Instagram</strong> for daily life and behind-the-scenes content, <strong>X</strong> for public presence, and a <strong>YouTube channel</strong> where he shares coding tutorials and tech reviews. That combination tells us something important about his approach. He is not hiding behind a private resume. He is building a visible digital identity around technology, development, and creator-style communication.
         </p>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          His profile page also includes lifestyle, setup, and gallery-style images that frame development as part of a larger story rather than a purely transactional skill. For many clients or collaborators, that matters. It creates familiarity, trust, and recall. People remember a developer more easily when they see not just the services, but the person and the energy behind the work.
+          His social channels also frame development as part of a larger story rather than a purely transactional skill. For many clients or collaborators, that matters. It creates familiarity, trust, and recall. People remember a developer more easily when they see not just the services, but the person and the energy behind the work.
         </p>
         <p className="text-gray-300 leading-relaxed">
           So while the professional side of Mohit Koli is grounded in Laravel, PHP, React, Next.js, dashboards, and SEO-aware builds, the personal side is presented through content creation, social sharing, and a visible commitment to growing a recognizable name online.
@@ -228,7 +228,7 @@ export default function Blog14() {
           Why the Mohit Koli Brand Has Strong SEO and Long-Term Growth Potential
         </h2>
         <p className="text-gray-300 mb-4 leading-relaxed">
-          Branded SEO works best when a person&apos;s site sends consistent signals about identity, specialty, and trust. Mohit Koli already has several of those ingredients in place: a dedicated domain, a personal brand name used across titles and metadata, structured data for person and service pages, multiple profile pages, technical niche alignment, image-rich content, and cross-platform public links.
+          Branded SEO works best when a person&apos;s site sends consistent signals about identity, specialty, and trust. Mohit Koli already has several of those ingredients in place: a dedicated domain, a personal brand name used across titles and metadata, structured data for person and service pages, technical niche alignment, image-rich content, and cross-platform public links.
         </p>
         <p className="text-gray-300 mb-4 leading-relaxed">
           This article strengthens that further by creating a long-form branded document around search phrases people may actually type, such as <strong>Mohit Koli</strong>, <strong>Mohit Koli developer</strong>, <strong>Mohit Koli backend developer</strong>, <strong>Mohit Koli Laravel PHP developer</strong>, and <strong>Mohit Koli contact details</strong>. It also gives search engines more descriptive context for the two requested images, which helps image indexing when those images appear inside a relevant page with strong surrounding text.
@@ -243,13 +243,6 @@ export default function Blog14() {
           Explore More About Mohit Koli
         </h2>
         <ul className="list-disc list-inside text-gray-300 space-y-3">
-          <li>
-            Visit the{" "}
-            <Link href="/profile" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">
-              full profile page
-            </Link>{" "}
-            for more gallery images and public brand signals.
-          </li>
           <li>
             Read the{" "}
             <Link href="/projects/sheopals-crm" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">

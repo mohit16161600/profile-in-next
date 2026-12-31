@@ -140,7 +140,7 @@ const jsonLd = [
         author: {
             "@type": "Person",
             name: "Mohit Koli",
-            url: "https://mohitkoli.in/profile",
+            url: "https://mohitkoli.in",
             jobTitle: "Senior Full Stack Developer",
             sameAs: [
                 "https://github.com/mohit16161600",
@@ -225,7 +225,7 @@ const jsonLd = [
             reviewBody:
                 "Judged purely on value for money at the 48-month price, the stack is the cheapest legitimate route into Indian shared hosting: Single lands at ₹55.20/mo and Premium at ₹119.20/mo before GST. Half a point comes off for two real drawbacks — renewal rates are roughly two-and-a-half to four times the intro rate, and the entire four-year term is billed upfront in a single payment.",
             datePublished: "2026-09-07",
-            author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile" },
+            author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
             reviewRating: { "@type": "Rating", ratingValue: "4.5", bestRating: "5", worstRating: "1" },
         },
     },

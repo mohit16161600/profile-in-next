@@ -138,7 +138,7 @@ const jsonLd = [
         // is not republishing, and bumping it told Google this was a 30 November post.
         datePublished: "2026-09-20T00:00:00.000Z",
         dateModified: OFFERS_VERIFIED_ISO,
-        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
+        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
         publisher: { "@type": "Person", name: "Mohit Koli", logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" } },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
         articleSection: "Hosting",

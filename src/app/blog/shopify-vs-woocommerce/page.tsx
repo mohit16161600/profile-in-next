@@ -102,7 +102,7 @@ const jsonLd = [
         headline: "Shopify vs WooCommerce India 2026: The Real Monthly Cost",
         description: "Full cost breakdown for Indian sellers, including 18% GST, the transaction fee Shopify Payments' absence creates, and what WooCommerce hosting actually costs.",
         image: IMAGE, datePublished: PUBLISHED, dateModified: MODIFIED,
-        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
+        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
         publisher: { "@type": "Person", name: "Mohit Koli", logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" } },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
         keywords: "shopify vs woocommerce india, shopify pricing india 2026, shopify transaction fee india, woocommerce cost india, does shopify charge gst in india",

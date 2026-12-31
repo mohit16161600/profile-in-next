@@ -7,7 +7,7 @@
 
 ## About Mohit Koli
 
-- Experience: 3+ years. Danstring Technology (2023-2024), GPDM Agency LLP (2024-2025), Sheopals Pvt Ltd (current).
+- Experience: 3.5+ years. Danstring Technology (2023-2024), GPDM Agency LLP (2024-2025), Sheopals Pvt Ltd (current).
 - Education: B.Tech in Computer Science Engineering, Bhagwan Parshuram Institute of Technology, 2019-2023.
 - Services: business websites, Android and iOS app development, Play Store and App Store publishing, custom software, CRMs and dashboards, e-commerce, redesign and speed work, technical SEO.
 - Web stack: Next.js, React, Node.js, PHP, Laravel, MySQL.
@@ -24,7 +24,7 @@
 - [Driftload Driver app](https://play.google.com/store/apps/details?id=in.driftload.driver): Driver and fleet app on Google Play, built in React Native.
 - [InstaExchange](https://insta.mohitkoli.in/): Points-based Instagram like and follow exchange web app, built with Next.js and Supabase.
 - [Crypto Sim](https://crypto.mohitkoli.in/): Live price tracker and candlestick charts for 24 major cryptocurrencies, built with Next.js.
-- [Profile](https://mohitkoli.in/profile): Background, work history and how the guides are researched.
+- [Meenazo](https://meenazo.com/): Online store for an Ayurvedic wellness brand, built with Next.js and MySQL, including checkout and a role-based admin panel for orders, MIS, accounts and SEO.
 
 ## About the guides
 

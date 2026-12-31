@@ -75,7 +75,7 @@ const jsonLd = [
         headline: "Shopify Review India 2026: The 2% Every Order Costs You",
         description: "What Indian sellers actually pay on Shopify once transaction fees, gateways and GST are counted.",
         image: IMAGE, datePublished: PUBLISHED, dateModified: MODIFIED,
-        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
+        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
         publisher: { "@type": "Person", name: "Mohit Koli", logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" } },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
         keywords: "shopify review india, shopify india pricing, shopify transaction fee india, is shopify worth it india",

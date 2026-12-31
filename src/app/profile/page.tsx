@@ -38,7 +38,11 @@ const galleryImages = [
     { src: '/assets/mohit-koli-react-specialist-13.jpg', alt: 'Beside a Christmas tree', size: 'wide' }
 ];
 
+// Unlisted on purpose (31 Dec 2026): this page opens only by typing its address. Do not link to it from
+// any page, schema, llms.txt or the sitemap, and do not add it to robots.txt, which is public and would
+// also stop Google from seeing the noindex.
 export const metadata = {
+    robots: { index: false, follow: false, noimageindex: true },
     title: "Mohit Koli: Software, Web & App Developer Profile",
     description: "About Mohit Koli: software developer in New Delhi building websites, Android and iOS apps and custom software, and author of this site's hosting guides.",
     keywords: [
@@ -202,7 +206,7 @@ export default function ProfilePage() {
                 <section id="about" className="mb-16">
                     <h2 className={h2}>Who I Am and What I Build</h2>
                     <p className={p}>
-                        I&apos;m Mohit Koli, a <strong className="text-white">software developer and full stack engineer</strong> based in New Delhi, India, with three-plus years of professional experience. I build websites, Android and iOS apps, dashboards and custom software. On the web I work with <strong className="text-white">Next.js, React, PHP and Laravel</strong>, alongside JavaScript, Tailwind CSS, MySQL, REST APIs and technical SEO. I build mobile apps in <strong className="text-white">React Native</strong>. App publishing is one of my specialities: I take apps from an empty developer account to a live Play Store or App Store listing, whether I built the app or someone else did.
+                        I&apos;m Mohit Koli, a <strong className="text-white">software developer and full stack engineer</strong> based in New Delhi, India, with 3.5+ years of professional experience. I build websites, Android and iOS apps, dashboards and custom software. On the web I work with <strong className="text-white">Next.js, React, PHP and Laravel</strong>, alongside JavaScript, Tailwind CSS, MySQL, REST APIs and technical SEO. I build mobile apps in <strong className="text-white">React Native</strong>. App publishing is one of my specialities: I take apps from an empty developer account to a live Play Store or App Store listing, whether I built the app or someone else did.
                     </p>
                     <p className={p}>
                         I studied for a B.Tech in Computer Science Engineering at Bhagwan Parshuram Institute of Technology (2019&ndash;2023). My first role was at Danstring Technology (2023&ndash;2024), building and customising website themes and plugins and keeping sites fast, responsive and SEO-friendly. At GPDM Agency LLP (2024&ndash;2025) I worked on custom e-commerce themes, third-party app integrations and storefront performance.

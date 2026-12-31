@@ -80,7 +80,7 @@ const jsonLd = [
         headline: "$6 vs $5 vs $11: DigitalOcean vs Vultr vs Cloudways",
         description: "Real prices, 18% GST, India regions, price per GB of RAM, and why Cloudways is now owned by DigitalOcean.",
         image: IMAGE, datePublished: PUBLISHED, dateModified: MODIFIED,
-        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
+        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
         publisher: { "@type": "Person", name: "Mohit Koli", logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" } },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
         keywords: "digitalocean vs vultr, digitalocean vs cloudways, vultr vs cloudways, is cloudways owned by digitalocean, managed vs unmanaged vps hosting, vps price per gb ram",

@@ -46,7 +46,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     const staticRoutes: MetadataRoute.Sitemap = [
         { url: baseUrl, lastModified: homeLastMod, changeFrequency: 'weekly', priority: 1.0 },
-        { url: `${baseUrl}/profile`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.9 },
         { url: `${baseUrl}/services`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.9 },
         { url: `${baseUrl}/services/app-development`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
         { url: `${baseUrl}/services/app-deployment`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
@@ -61,6 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // /lander/* (11 templated service pages) and /developer-in/* (10 city pages that are
     // 47% identical to each other). AdSense rejected the site for "low value content", and
     // these 23 URLs were 20% of the sitemap. The routes still render for direct visitors.
+    // One more page is unlisted at the owner's request (31 Dec 2026).
     // Also dropped and noindexed on 23 Dec 2026: the off-topic beyondz900 post.
     // /services/app-deployment (1,027 words) and /projects/sheopals-crm (720) were dropped the
     // same day on a wrong word count, and came back on 30 Dec 2026.

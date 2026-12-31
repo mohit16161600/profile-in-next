@@ -190,7 +190,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         author: {
             "@type": "Person",
             name: "Mohit Koli",
-            url: "https://mohitkoli.in/profile",
+            url: "https://mohitkoli.in",
             jobTitle: "Senior Full Stack Developer",
             sameAs: [
                 "https://github.com/mohit16161600",
@@ -354,7 +354,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                                     I&apos;ve been shipping production web apps in React, Next.js, PHP, and Laravel since 2022, working with founders and agencies across India on real revenue-driving sites. I write about the tools, frameworks, and AI workflows I actually use — not theory.
                                 </p>
                                 <div className="mt-4 flex flex-wrap gap-4 text-sm">
-                                    <Link href="/profile" className="text-primary-400 hover:text-primary-300 transition-colors">Full profile →</Link>
+                                    <Link href="/#about" className="text-primary-400 hover:text-primary-300 transition-colors">More about me →</Link>
                                     <a href="https://github.com/mohit16161600" rel="author noopener" target="_blank" className="text-primary-400 hover:text-primary-300 transition-colors">GitHub</a>
                                     <a href="https://www.linkedin.com/in/mohit-koli-b47260213" rel="author noopener" target="_blank" className="text-primary-400 hover:text-primary-300 transition-colors">LinkedIn</a>
                                     <a href="https://x.com/mohitko86979490" rel="author noopener" target="_blank" className="text-primary-400 hover:text-primary-300 transition-colors">X (Twitter)</a>

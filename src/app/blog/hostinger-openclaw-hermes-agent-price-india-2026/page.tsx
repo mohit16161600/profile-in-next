@@ -127,7 +127,7 @@ const jsonLd = [
         image: IMAGE,
         datePublished: "2026-12-23T00:00:00.000Z",
         dateModified: "2026-12-23T00:00:00.000Z",
-        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
+        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
         publisher: { "@type": "Person", name: "Mohit Koli", logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" } },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
         articleSection: "Hosting",

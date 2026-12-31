@@ -5,7 +5,7 @@ import Experience from "@/components/Experience";
 import Skills from "@/components/Skills";
 import Projects from "@/components/Projects";
 import Contact from "@/components/Contact";
-import InfiniteTechMarquee from "@/components/InfiniteTechMarquee";
+import TechStack from "@/components/TechStack";
 import LatestBlogs from "@/components/LatestBlogs";
 import HomeFaq from "@/components/HomeFaq";
 import type { Metadata } from "next";
@@ -58,7 +58,7 @@ export default function Home() {
   return (
     <article>
       <Hero />
-      <InfiniteTechMarquee />
+      <TechStack />
       <section aria-label="About Mohit Koli" className="content-auto">
         <About />
       </section>

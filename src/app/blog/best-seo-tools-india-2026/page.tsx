@@ -68,7 +68,7 @@ const jsonLd = [
         headline: "Cheapest SEO Tools in India 2026: Start With the Free Ones",
         description: "Semrush, Ahrefs, SE Ranking, Mangools and Surfer compared on actual monthly cost.",
         image: IMAGE, datePublished: PUBLISHED, dateModified: MODIFIED,
-        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
+        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
         publisher: { "@type": "Person", name: "Mohit Koli", logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" } },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
         keywords: "best seo tools india, seo tools price india, semrush price india, mangools price, best seo tools for beginners",

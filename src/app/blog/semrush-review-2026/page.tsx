@@ -65,7 +65,7 @@ const jsonLd = [
         headline: "Semrush Price in India 2026: ₹1.5 Lakh a Year After GST",
         description: "What Semrush costs, what it does, the per-seat pricing trap and who should actually buy it.",
         image: IMAGE, datePublished: PUBLISHED, dateModified: MODIFIED,
-        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
+        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
         publisher: { "@type": "Person", name: "Mohit Koli", logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" } },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
         keywords: "semrush review, semrush price india, is semrush worth it, semrush pricing, semrush alternatives",

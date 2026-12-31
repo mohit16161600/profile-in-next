@@ -204,7 +204,7 @@ const jsonLd = [
         author: {
             "@type": "Person",
             name: "Mohit Koli",
-            url: "https://mohitkoli.in/profile",
+            url: "https://mohitkoli.in",
             jobTitle: "Senior Full Stack Developer",
             sameAs: [
                 "https://github.com/mohit16161600",
@@ -298,7 +298,7 @@ const jsonLd = [
             datePublished: "2026-09-07",
             reviewBody:
                 "Hostinger is shared hosting with genuine WordPress automation layered on top, priced far below dedicated managed WordPress hosts. LiteSpeed with LSCache, a Mumbai data centre, free unlimited migrations and WP-CLI, SSH and Git make it a strong pick for blogs and small WooCommerce stores. The trade-offs are real: renewal prices roughly triple, support is general hosting support with no phone line, daily backups are retained for only seven days, and shared PHP-worker limits mean membership, LMS and busy stores need Cloud Pro or a KVM VPS.",
-            author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile" },
+            author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in" },
             reviewRating: { "@type": "Rating", ratingValue: "4.5", bestRating: "5", worstRating: "1" },
         },
     },

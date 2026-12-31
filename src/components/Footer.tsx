@@ -41,7 +41,6 @@ export default function Footer() {
                         <h2 className="text-white font-semibold mb-6 text-base">Explore</h2>
                         <ul className="space-y-3 text-sm">
                             <li><Link href="/#about" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">About</Link></li>
-                            <li><Link href="/profile" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Profile</Link></li>
                             <li><Link href="/services" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Services</Link></li>
                             <li><Link href="/services/app-development" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">App Development</Link></li>
                             <li><Link href="/services/app-deployment" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">App Deployment</Link></li>

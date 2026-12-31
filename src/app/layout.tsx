@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Mohit Koli | Web, App & Software Developer in India",
-    description: "Software developer with 3+ years of experience building websites, Android and iOS apps, and custom software.",
+    description: "Software developer with 3.5+ years of experience building websites, Android and iOS apps, and custom software.",
     type: "website",
     url: "https://mohitkoli.in/",
     siteName: "Mohit Koli Portfolio",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Mohit Koli | Web, App & Software Developer in India",
-    description: "Software developer with 3+ years of experience building websites, Android and iOS apps, and custom software.",
+    description: "Software developer with 3.5+ years of experience building websites, Android and iOS apps, and custom software.",
     images: ["/assets/og-default.png"],
     creator: "@mohitko86979490",
     site: "@mohitko86979490",

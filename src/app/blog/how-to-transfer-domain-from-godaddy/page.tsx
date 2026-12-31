@@ -87,7 +87,7 @@ const jsonLd = [
         headline: "Transfer Domain From GoDaddy: 6 Steps, ₹969, No Downtime",
         description: "Point nameservers first, turn off privacy, unlock, get the auth code, transfer and approve — with Indian rupee pricing and the timing rules that matter.",
         image: IMAGE, datePublished: PUBLISHED, dateModified: MODIFIED,
-        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
+        author: { "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in", jobTitle: "Senior Full Stack Developer", sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"] },
         publisher: { "@type": "Person", name: "Mohit Koli", logo: { "@type": "ImageObject", url: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg" } },
         mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL },
         keywords: "transfer domain from godaddy, godaddy domain transfer, godaddy epp code, domain transfer without downtime, godaddy domain transfer cost india, godaddy 60 day transfer lock, transfer domain to another godaddy account",

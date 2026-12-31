@@ -269,19 +269,49 @@ textarea:focus-visible {
 }
 
 /* Custom Animations */
-@keyframes marquee {
-  0% {
-    transform: translateX(0);
-  }
-
-  100% {
-    transform: translateX(-50%);
+/* Career line in Experience.tsx: grows with the scroll. Browsers without scroll-driven animations
+   simply show the full line. */
+@keyframes journey-draw {
+  from {
+    transform: scaleY(0);
   }
 }
 
-.animate-marquee {
-  animation: marquee 30s linear infinite;
-  will-change: transform;
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .journey-line {
+      transform-origin: top;
+      animation: journey-draw linear both;
+      animation-timeline: view();
+      animation-range: cover 30% cover 75%;
+    }
+  }
+}
+
+/* One wave of light across the keyboard in Skills.tsx when it scrolls into view. */
+@keyframes key-wave {
+  35% {
+    border-color: var(--accent);
+    box-shadow: 0 1px 0 #000, 0 0 26px -2px var(--accent);
+    transform: translateY(3px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal.is-visible .key-wave {
+    animation: key-wave 0.7s ease-out calc(0.5s + var(--i) * 70ms);
+  }
+}
+
+/* Fills the active project chip while TechStack.tsx plays its tour (STEP_MS). */
+@keyframes stack-step {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.animate-stack-step {
+  animation: stack-step 2.6s linear;
 }
 
 @keyframes float {
@@ -310,7 +340,6 @@ textarea:focus-visible {
   .animate-float,
   .animate-pulse,
   .animate-ping,
-  .animate-marquee,
   .typewriter-caret {
     animation: none !important;
   }

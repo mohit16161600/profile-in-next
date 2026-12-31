@@ -86,7 +86,7 @@ const FAQ = [
 ];
 
 const AUTHOR = {
-    "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in/profile",
+    "@type": "Person", name: "Mohit Koli", url: "https://mohitkoli.in",
     jobTitle: "Senior Full Stack Developer",
     sameAs: ["https://github.com/mohit16161600", "https://www.linkedin.com/in/mohit-koli-b47260213", "https://x.com/mohitko86979490"],
 };
