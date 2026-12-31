@@ -9,7 +9,7 @@ const baseUrl = 'https://mohitkoli.in';
 // actually changes. Previously every deploy stamped `new Date()` (today) on all
 // static + location pages, so Google saw 18 pages "changed" every single day and
 // learned to distrust our lastmod signal. Accurate, stable dates fix that.
-const SECTION_PAGES_UPDATED = '2026-10-16'; // profile, services, projects
+const SECTION_PAGES_UPDATED = '2026-12-30'; // home, profile, services, projects
 const LEGAL_PAGES_UPDATED = '2026-01-21';   // privacy-policy, terms — rarely change
 const TOOLS_UPDATED = '2026-12-28';         // /tools/* — bump when a tool's data or logic changes
 
@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         0,
     );
     const feedLastMod = toDay(newestPostTime);
+    const homeLastMod = feedLastMod > SECTION_PAGES_UPDATED ? feedLastMod : SECTION_PAGES_UPDATED;
 
     // Noindexed in its route file (off-topic); keep it out of the sitemap too.
     const NOINDEX_SLUGS = new Set(['beyondz900-riding-vlogs']);
@@ -44,13 +45,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
 
     const staticRoutes: MetadataRoute.Sitemap = [
-        { url: baseUrl, lastModified: feedLastMod, changeFrequency: 'weekly', priority: 1.0 },
-        { url: `${baseUrl}/profile`, lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.9 },
+        { url: baseUrl, lastModified: homeLastMod, changeFrequency: 'weekly', priority: 1.0 },
+        { url: `${baseUrl}/profile`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.9 },
         { url: `${baseUrl}/services`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.9 },
+        { url: `${baseUrl}/services/app-development`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
+        { url: `${baseUrl}/services/app-deployment`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
+        { url: `${baseUrl}/projects/sheopals-crm`, lastModified: SECTION_PAGES_UPDATED, changeFrequency: 'monthly', priority: 0.7 },
         { url: `${baseUrl}/blog`, lastModified: feedLastMod, changeFrequency: 'weekly', priority: 0.9 },
         { url: `${baseUrl}/tools/hosting-cost-calculator`, lastModified: TOOLS_UPDATED, changeFrequency: 'monthly', priority: 0.8 },
         { url: `${baseUrl}/privacy-policy`, lastModified: LEGAL_PAGES_UPDATED, changeFrequency: 'yearly', priority: 0.3 },
-        { url: `${baseUrl}/affiliate-disclosure`, lastModified: '2026-12-14', changeFrequency: 'yearly', priority: 0.3 },
         { url: `${baseUrl}/terms`, lastModified: LEGAL_PAGES_UPDATED, changeFrequency: 'yearly', priority: 0.3 },
     ];
 
@@ -58,7 +61,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // /lander/* (11 templated service pages) and /developer-in/* (10 city pages that are
     // 47% identical to each other). AdSense rejected the site for "low value content", and
     // these 23 URLs were 20% of the sitemap. The routes still render for direct visitors.
-    // Also dropped and noindexed on 23 Dec 2026: /services/app-deployment and
-    // /projects/sheopals-crm (under 200 words each) and the off-topic beyondz900 post.
+    // Also dropped and noindexed on 23 Dec 2026: the off-topic beyondz900 post.
+    // /services/app-deployment (1,027 words) and /projects/sheopals-crm (720) were dropped the
+    // same day on a wrong word count, and came back on 30 Dec 2026.
     return [...staticRoutes, ...blogPosts];
 }

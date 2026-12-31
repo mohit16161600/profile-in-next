@@ -297,10 +297,10 @@ export default function PrivacyPolicy() {
                         <p className="text-gray-300 mb-2">
                             Email:{" "}
                             <a
-                                href="mailto:contact@mohitkoli.in"
+                                href="mailto:info@mohitkoli.in"
                                 className="text-primary-500 hover:text-primary-400 transition-colors"
                             >
-                                contact@mohitkoli.in
+                                info@mohitkoli.in
                             </a>
                         </p>
                         <p className="text-gray-300 mb-2">

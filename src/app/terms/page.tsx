@@ -74,7 +74,7 @@ export default function TermsOfService() {
                     <h2 className="text-2xl font-semibold text-white mb-4">5. Contact</h2>
                     <p className="text-gray-300 mb-4">
                         If you have any questions about these Terms, please contact us at <a
-                            href="mailto:contact@mohitkoli.in" className="text-primary-500 hover:text-primary-400 underline underline-offset-2 transition-colors">contact@mohitkoli.in</a>.
+                            href="mailto:info@mohitkoli.in" className="text-primary-500 hover:text-primary-400 underline underline-offset-2 transition-colors">info@mohitkoli.in</a>.
                     </p>
                 </section>
             </div>

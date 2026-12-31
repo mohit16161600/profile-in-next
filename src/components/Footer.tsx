@@ -1,10 +1,8 @@
 import Link from "next/link";
 
 export default function Footer() {
-    // pb-0: the disclosure line is the last child and sits flush with the footer's bottom
-    // edge. Top padding is unchanged.
     return (
-        <footer className="bg-[#050505] border-t border-white/10 text-gray-300 pt-16 pb-0 font-light relative overflow-hidden">
+        <footer className="bg-[#050505] border-t border-white/10 text-gray-300 pt-16 pb-8 font-light relative overflow-hidden">
             {/* Background glow */}
             <div className="absolute top-0 right-0 w-96 h-96 bg-primary-900/10 rounded-full blur-3xl pointer-events-none -translate-y-1/2 translate-x-1/2 hidden md:block"></div>
             <div className="absolute bottom-0 left-0 w-96 h-96 bg-emerald-900/10 rounded-full blur-3xl pointer-events-none translate-y-1/2 -translate-x-1/2 hidden md:block"></div>
@@ -17,8 +15,8 @@ export default function Footer() {
                             Mohit<span className="text-primary-500 group-hover:text-primary-400 transition-colors">Koli</span>.
                         </Link>
                         <p className="text-sm leading-relaxed text-gray-400">
-                            Senior Full Stack Developer specializing in building high-performance, scalable web applications. Committed
-                            to clean code and exceptional user experiences.
+                            Software developer in New Delhi building websites, Android and iOS apps, and custom software, and
+                            publishing apps to the Play Store and App Store.
                         </p>
                         <div className="flex space-x-4">
                             <a href="https://github.com/mohit16161600" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile"
@@ -45,6 +43,7 @@ export default function Footer() {
                             <li><Link href="/#about" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">About</Link></li>
                             <li><Link href="/profile" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Profile</Link></li>
                             <li><Link href="/services" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Services</Link></li>
+                            <li><Link href="/services/app-development" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">App Development</Link></li>
                             <li><Link href="/services/app-deployment" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">App Deployment</Link></li>
                             <li><Link href="/locations" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Locations</Link></li>
                             <li><Link href="/#projects" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Projects</Link></li>
@@ -60,7 +59,6 @@ export default function Footer() {
                         <ul className="space-y-3 text-sm">
                             <li><Link href="/privacy-policy" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Privacy Policy</Link></li>
                             <li><Link href="/terms" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Terms of Service</Link></li>
-                            <li><Link href="/affiliate-disclosure" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Affiliate Disclosure</Link></li>
                             <li><Link href="/sitemap.xml" className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target w-max block">Sitemap</Link></li>
                         </ul>
                     </div>
@@ -71,8 +69,8 @@ export default function Footer() {
                         <ul className="space-y-3 text-sm">
                             <li className="flex items-start">
                                 <span className="mr-3 text-primary-500">📧</span>
-                                <a href="mailto:contact@mohitkoli.in"
-                                    className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target">contact@mohitkoli.in</a>
+                                <a href="mailto:info@mohitkoli.in"
+                                    className="text-gray-400 border-b border-transparent hover:text-white hover:border-white transition-all hover-target">info@mohitkoli.in</a>
                             </li>
                             <li className="flex items-start mt-2">
                                 <span className="mr-3 text-primary-500">📞</span>

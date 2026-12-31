@@ -3,12 +3,10 @@ import Link from "next/link";
 import { SEO_LOCATIONS } from "@/data/locations";
 
 export const metadata: Metadata = {
-    title: "Best Freelance Web Developer Locations | Mohit Koli",
+    title: "Web, App & Software Development Service Areas | Mohit Koli",
     description:
-        "Explore all service areas where Mohit Koli is the top freelance web developer and professional web development partner in India.",
+        "Cities and states across India where Mohit Koli takes on website, mobile app and software development work.",
     keywords: [
-        "best web developer",
-        "best freelancer",
         "freelance web developer",
         "web development service areas",
         "React developer",
@@ -28,18 +26,18 @@ export const metadata: Metadata = {
         canonical: "https://mohitkoli.in/locations",
     },
     openGraph: {
-        title: "Best Freelance Web Developer Locations | Mohit Koli",
+        title: "Web, App & Software Development Service Areas | Mohit Koli",
         description:
-            "Explore all service areas where Mohit Koli is the top freelance web developer in India, including Delhi, Mumbai, Bangalore, and more.",
+            "Cities and states across India where Mohit Koli takes on website, mobile app and software development work.",
         type: "website",
         url: "https://mohitkoli.in/locations",
         images: [{ url: "/assets/og-default.png", width: 1200, height: 630, alt: "Service areas covered by Mohit Koli across India" }],
     },
     twitter: {
         card: "summary_large_image",
-        title: "Best Freelance Web Developer Locations | Mohit Koli",
+        title: "Web, App & Software Development Service Areas | Mohit Koli",
         description:
-            "Explore all service areas where Mohit Koli is the top freelance web developer in India, including Delhi, Mumbai, Bangalore, and more.",
+            "Cities and states across India where Mohit Koli takes on website, mobile app and software development work.",
     },
 };
 
@@ -50,10 +48,10 @@ export default function LocationsIndexPage() {
                 <div className="max-w-3xl">
                     <p className="text-sm uppercase tracking-[0.3em] text-primary-400 mb-4">Service Areas</p>
                     <h1 className="text-4xl md:text-5xl font-bold text-white">
-                        Web development coverage across India
+                        Web, app and software development across India
                     </h1>
                     <p className="mt-6 text-lg leading-8 text-gray-300">
-                        This page lists every city and state service page published on the site. It gives users a clean way to navigate the full location structure and helps search engines discover all important location URLs.
+                        I work remotely from New Delhi with businesses across India. Pick your city or state to see the kind of work I do there.
                     </p>
                 </div>
 

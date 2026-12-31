@@ -45,7 +45,6 @@ export default function Qualification() {
             <div className="border-t border-white/10 pt-4">
               <p className="text-gray-300 font-medium">Professional Certification</p>
               <p className="text-gray-500 text-sm">Full Stack Specialization</p>
-              <p className="text-gray-600 text-xs mt-1">Advanced Mastery</p>
               <p className="text-sm text-gray-400 leading-relaxed mt-4">
                 Strengthened practical knowledge of frontend and backend development, modern deployment patterns,
                 responsive UI construction, API communication, and production-ready application workflows.

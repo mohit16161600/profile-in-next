@@ -8,8 +8,8 @@ import "./globals.css";
 const GA_ID = "G-XSGF2K6ZG7";
 
 export const metadata: Metadata = {
-  title: "Mohit Koli | Freelance Web Developer, Programmer & Coder",
-  description: "Mohit Koli is a top Web Developer, Programmer, and Software Coder specializing in React, Next.js, PHP, and Laravel. Contract Mohit Koli for expert web services.",
+  title: "Mohit Koli | Web, App & Software Developer in India",
+  description: "Mohit Koli is a software developer in New Delhi building websites, Android and iOS apps, and custom software for businesses across India.",
   keywords: ["Mohit Koli", "mohit koli", "mohitkoli.in", "Web Developer", "Programmer", "Coder", "Software Coder", "Full Stack Developer", "React Developer", "PHP Developer", "Laravel Developer", "JavaScript Programmer", "Node.js Developer", "Frontend Developer", "Backend Developer", "Portfolio", "Software Engineer", "Freelance Developer"],
   authors: [{ name: "Mohit Koli", url: "https://mohitkoli.in" }],
   publisher: "Mohit Koli",
@@ -33,8 +33,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Mohit Koli - Professional Web Developer, Programmer & Coder",
-    description: "Professional Web Developer, Coder, and Full Stack Programmer with 3+ years of experience. Specializing in React, PHP, Laravel, Node.js, and modern web technologies.",
+    title: "Mohit Koli | Web, App & Software Developer in India",
+    description: "Software developer with 3+ years of experience building websites, Android and iOS apps, and custom software.",
     type: "website",
     url: "https://mohitkoli.in/",
     siteName: "Mohit Koli Portfolio",
@@ -54,8 +54,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mohit Koli - Professional Web Developer | Coder | Programmer",
-    description: "Expert Web Developer and Full Stack Programmer with 3+ years of experience. High-end React and scalable PHP/Laravel engineering.",
+    title: "Mohit Koli | Web, App & Software Developer in India",
+    description: "Software developer with 3+ years of experience building websites, Android and iOS apps, and custom software.",
     images: ["/assets/og-default.png"],
     creator: "@mohitko86979490",
     site: "@mohitko86979490",
@@ -137,7 +137,7 @@ export default function RootLayout({
                 "name": "Mohit Koli",
                 "url": "https://mohitkoli.in",
                 "image": "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg",
-                "jobTitle": "Senior Full Stack Developer",
+                "jobTitle": ["Senior Full Stack Developer", "Software Developer"],
                 "worksFor": {
                     "@type": "Organization",
                     "name": "Sheopals Pvt Ltd"
@@ -150,15 +150,17 @@ export default function RootLayout({
                     "https://github.com/mohit16161600",
                     "https://www.linkedin.com/in/mohit-koli-b47260213",
                     "https://x.com/mohitko86979490",
-                    "https://www.instagram.com/mohit12162/"
+                    "https://www.instagram.com/mohit12162/",
+                    "https://dev.to/mohit_00777"
                 ],
-                "description": "Senior Full Stack Developer and Freelance Web Specialist expert in React, Next.js, and PHP Laravel Development.",
-                "knowsAbout": ["Web Development", "React", "Next.js", "PHP", "Laravel", "Node.js", "SEO", "UI/UX Design"]
+                "description": "Software developer in New Delhi, India, building business websites, Android and iOS apps, CRMs and custom software, and publishing apps to the Play Store and App Store.",
+                "knowsAbout": ["Software Development", "Web Development", "Android App Development", "iOS App Development", "App Store and Play Store Publishing", "React Native", "React", "Next.js", "PHP", "Laravel", "Node.js", "SEO", "UI/UX Design"]
               },
               {
                 "@context": "https://schema.org",
                 "@type": "ProfessionalService",
-                "name": "Mohit Koli - Web Development Services",
+                "@id": "https://mohitkoli.in/#service",
+                "name": "Mohit Koli - Web, App and Software Development Services",
                 "image": "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg",
                 "areaServed": [
                   { "@type": "City", "name": "Delhi" },
@@ -176,20 +178,21 @@ export default function RootLayout({
                   { "@type": "State", "name": "Gujarat" },
                   { "@type": "Country", "name": "India" }
                 ],
-                "description": "Top-rated freelance Web Developer providing high-performance React, Next.js, and PHP Laravel solutions.",
+                "description": "Development services from Mohit Koli: business websites, Android and iOS apps, custom software, CRMs and dashboards, e-commerce, technical SEO and app publishing.",
                 "url": "https://mohitkoli.in",
                 "priceRange": "$$",
                 "telephone": "+91 8383868837",
                 "provider": { "@id": "https://mohitkoli.in/#person" },
                 "address": {
                   "@type": "PostalAddress",
+                  "addressLocality": "New Delhi",
                   "addressCountry": "IN"
                 }
               },
               {
                 "@context": "https://schema.org",
                 "@type": "WebSite",
-                "name": "Mohit Koli | Senior Full Stack Developer",
+                "name": "Mohit Koli",
                 "url": "https://mohitkoli.in",
                 // Ties the site itself back to the one Person entity, so a brand query has
                 // a single unambiguous owner instead of a site and a person that never meet.

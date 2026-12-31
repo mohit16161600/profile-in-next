@@ -2,9 +2,14 @@
 
 const faqs = [
   {
-    question: "What kind of websites and web applications does Mohit Koli build?",
+    question: "What does Mohit Koli build?",
     answer:
-      "I build business websites, portfolio websites, landing pages, SEO-focused company sites, custom dashboards, CRM systems, and full-stack web applications using React, Next.js, PHP, Laravel, and modern frontend tooling.",
+      "Websites, Android and iOS apps, and custom software. That covers business websites, landing pages, online stores, mobile apps, CRM systems, dashboards and internal tools.",
+  },
+  {
+    question: "Do you build Android and iOS apps, or only publish them?",
+    answer:
+      "Both. I build apps in React Native, along with the backend they need, and publish them on the Google Play Store and Apple App Store. If your app is already built, I can take on the publishing alone: developer accounts, signed builds, store listing, privacy forms and review rejections.",
   },
   {
     question: "Do you provide SEO-friendly website development?",
@@ -19,7 +24,7 @@ const faqs = [
   {
     question: "Which technologies do you specialize in?",
     answer:
-      "My strongest stack includes React, Next.js, JavaScript, Tailwind CSS, PHP, Laravel, MySQL, REST APIs, and custom CMS or admin workflows. I also work on SEO improvements and performance optimization for production websites.",
+      "My strongest stack includes React, Next.js, React Native, JavaScript, Tailwind CSS, PHP, Laravel, MySQL, REST APIs, and custom CMS or admin workflows. I also work on SEO improvements and performance optimization for production websites.",
   },
   {
     question: "Do you work with clients across India and remote teams?",
@@ -57,8 +62,7 @@ export default function HomeFaq() {
             Frequently Asked Questions About My Web Development Services
           </h2>
           <p className="mt-5 text-lg text-gray-400 leading-relaxed">
-            This section is here to make it easier for clients to understand how I work, what I build, and
-            whether I am the right fit for their website or web application project.
+            What I build, how I work, and how to tell whether I am the right developer for your project.
           </p>
         </div>
 
@@ -67,15 +71,12 @@ export default function HomeFaq() {
             <article
               key={faq.question}
               className={`reveal reveal-d${Math.min(index + 1, 5)} glass rounded-2xl border border-white/10 p-6 md:p-8`}
-              itemScope
-              itemProp="mainEntity"
-              itemType="https://schema.org/Question"
             >
-              <h3 className="text-lg md:text-xl font-semibold text-white mb-3" itemProp="name">
+              <h3 className="text-lg md:text-xl font-semibold text-white mb-3">
                 {faq.question}
               </h3>
-              <div itemScope itemProp="acceptedAnswer" itemType="https://schema.org/Answer">
-                <p className="text-gray-400 leading-relaxed" itemProp="text">
+              <div>
+                <p className="text-gray-400 leading-relaxed">
                   {faq.answer}
                 </p>
               </div>

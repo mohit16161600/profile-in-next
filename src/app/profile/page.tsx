@@ -4,46 +4,44 @@ import Link from 'next/link';
 
 // Filtered list of images (excluding blog images)
 const galleryImages = [
-    { src: '/assets/mohit-koli-coding-workspace-32.jpeg', alt: 'Coding Workspace', size: 'medium' },
-    { src: '/assets/mohit-koli-profile-photo.jpg', alt: 'Mohit Koli Profile', size: 'large' },
-    { src: '/assets/mohit-koli-freelance-web-developer-27.jpeg', alt: 'Freelance Web Developer', size: 'medium' },
-    { src: '/assets/mohit-koli-software-programmer-delhi-28.jpeg', alt: 'Software Programmer in Delhi', size: 'large' },
-    { src: '/assets/mohit-koli-developer-life-1.jpg', alt: 'Developer Life', size: 'medium' },
-    { src: '/assets/mohit-koli-react-nextjs-expert-29.jpeg', alt: 'React & Next.js Expert', size: 'medium' },
-    { src: '/assets/mohit-koli-youtube-22.jpg', alt: 'YouTube Content', size: 'medium' },
-    { src: '/assets/mohit-koli-full-stack-engineer-mumbai-30.jpeg', alt: 'Full Stack Engineer in Mumbai', size: 'wide' },
-    { src: '/assets/mohit-koli-software-engineer-9.jpg', alt: 'Software Engineer', size: 'medium' },
-    { src: '/assets/mohit-koli-tech-creator-2.jpg', alt: 'Tech Creator', size: 'large' },
-    { src: '/assets/mohit-koli-laravel-php-developer-31.jpeg', alt: 'Laravel & PHP Developer', size: 'medium' },
-    { src: '/assets/mohit-koli-laravel-developer-12.jpg', alt: 'Laravel Developer', size: 'medium' },
-    { src: '/assets/mohit-koli-tech-speaker-33.jpeg', alt: 'Tech Speaker', size: 'medium' },
-    { src: '/assets/mohit-koli-web-development-agency-34.jpeg', alt: 'Web Development Agency', size: 'large' },
-    { src: '/assets/mohit-koli-top-rated-coder-india-35.jpeg', alt: 'Top Rated Coder in India', size: 'wide' },
-    { src: '/assets/mohit-koli-coding-setup-3.jpg', alt: 'Coding Setup', size: 'medium' },
-    { src: '/assets/mohit-koli-full-stack-4.jpg', alt: 'Full Stack Development', size: 'wide' },
-    { src: '/assets/mohit-koli-instagram-23.jpg', alt: 'Instagram Vibe', size: 'medium' },
-    { src: '/assets/mohit-koli-web-design-8.jpg', alt: 'Web Design', size: 'wide' },
-    { src: '/assets/mohit-koli-vlogger-10.jpg', alt: 'Vlogging', size: 'medium' },
-    { src: '/assets/mohit-koli-backend-guru-14.jpg', alt: 'Backend Expert', size: 'medium' },
-    { src: '/assets/mohit-koli-web-projects-16.jpg', alt: 'Web Projects', size: 'medium' },
-    { src: '/assets/mohit-koli-coding-life-17.jpg', alt: 'Coding Life', size: 'medium' },
-    { src: '/assets/mohit-koli-tech-influencer-18.jpg', alt: 'Tech Influencer', size: 'large' },
-    { src: '/assets/mohit-koli-software-architect-19.jpg', alt: 'Software Architect', size: 'medium' },
-    { src: '/assets/mohit-koli-digital-creator-20.jpg', alt: 'Digital Creator', size: 'medium' },
-    { src: '/assets/mohit-koli-setup-24.jpg', alt: 'Workspace Setup', size: 'wide' },
-    { src: '/assets/mohit-koli-work-25.jpg', alt: 'Hard at Work', size: 'medium' },
-    { src: '/assets/mohit-koli-frontend-master-15.jpg', alt: 'Frontend Master', size: 'medium' },
-    { src: '/assets/mohit-koli-portfolio-26.jpg', alt: 'Portfolio Showcase', size: 'medium' },
-    { src: '/assets/mohit-koli-lifestyle-6.jpg', alt: 'Lifestyle', size: 'large' },
-    { src: '/assets/mohit-koli-react-specialist-13.jpg', alt: 'React Specialist', size: 'wide' }
+    { src: '/assets/mohit-koli-coding-workspace-32.jpeg', alt: 'In a black suit at a banquet hall', size: 'medium' },
+    { src: '/assets/mohit-koli-profile-photo.jpg', alt: 'Mohit Koli, full stack developer', size: 'large' },
+    { src: '/assets/mohit-koli-freelance-web-developer-27.jpeg', alt: 'Group selfie at a celebration', size: 'medium' },
+    { src: '/assets/mohit-koli-software-programmer-delhi-28.jpeg', alt: 'Working at the office', size: 'large' },
+    { src: '/assets/mohit-koli-developer-life-1.jpg', alt: 'At an anniversary celebration', size: 'medium' },
+    { src: '/assets/mohit-koli-react-nextjs-expert-29.jpeg', alt: 'At a workstation with headphones on', size: 'medium' },
+    { src: '/assets/mohit-koli-youtube-22.jpg', alt: 'Outdoors in a grey suit', size: 'medium' },
+    { src: '/assets/mohit-koli-full-stack-engineer-mumbai-30.jpeg', alt: 'Holi at the office', size: 'wide' },
+    { src: '/assets/mohit-koli-software-engineer-9.jpg', alt: 'At an auto show', size: 'medium' },
+    { src: '/assets/mohit-koli-tech-creator-2.jpg', alt: 'Sitting among old stone ruins', size: 'large' },
+    { src: '/assets/mohit-koli-laravel-php-developer-31.jpeg', alt: 'On a sofa in a checked shirt', size: 'medium' },
+    { src: '/assets/mohit-koli-laravel-developer-12.jpg', alt: 'Cake cutting at the office', size: 'medium' },
+    { src: '/assets/mohit-koli-tech-speaker-33.jpeg', alt: 'Selfie with the team at work', size: 'medium' },
+    { src: '/assets/mohit-koli-web-development-agency-34.jpeg', alt: 'On the rooftop in the evening', size: 'large' },
+    { src: '/assets/mohit-koli-top-rated-coder-india-35.jpeg', alt: 'At a shopping mall', size: 'wide' },
+    { src: '/assets/mohit-koli-coding-setup-3.jpg', alt: 'On the rooftop at dusk', size: 'medium' },
+    { src: '/assets/mohit-koli-full-stack-4.jpg', alt: 'Selfie at the office', size: 'wide' },
+    { src: '/assets/mohit-koli-instagram-23.jpg', alt: 'Festival day at the office', size: 'medium' },
+    { src: '/assets/mohit-koli-web-design-8.jpg', alt: 'Beside a van at an auto show', size: 'wide' },
+    { src: '/assets/mohit-koli-vlogger-10.jpg', alt: 'Tricolour day at the office', size: 'medium' },
+    { src: '/assets/mohit-koli-backend-guru-14.jpg', alt: 'Working on a laptop at the office', size: 'medium' },
+    { src: '/assets/mohit-koli-web-projects-16.jpg', alt: 'Rooftop at sunset', size: 'medium' },
+    { src: '/assets/mohit-koli-coding-life-17.jpg', alt: 'Rooftop selfie on a cloudy day', size: 'medium' },
+    { src: '/assets/mohit-koli-tech-influencer-18.jpg', alt: 'At the office desk', size: 'large' },
+    { src: '/assets/mohit-koli-software-architect-19.jpg', alt: 'Group selfie indoors', size: 'medium' },
+    { src: '/assets/mohit-koli-digital-creator-20.jpg', alt: 'Festival decorations at the office', size: 'medium' },
+    { src: '/assets/mohit-koli-setup-24.jpg', alt: 'Playing pool with colleagues', size: 'wide' },
+    { src: '/assets/mohit-koli-work-25.jpg', alt: 'By the waterfront', size: 'medium' },
+    { src: '/assets/mohit-koli-frontend-master-15.jpg', alt: 'Rooftop portrait at sunset', size: 'medium' },
+    { src: '/assets/mohit-koli-portfolio-26.jpg', alt: 'Tricolour day at the desk', size: 'medium' },
+    { src: '/assets/mohit-koli-lifestyle-6.jpg', alt: 'Ganesh puja with colleagues', size: 'large' },
+    { src: '/assets/mohit-koli-react-specialist-13.jpg', alt: 'Beside a Christmas tree', size: 'wide' }
 ];
 
 export const metadata = {
-    title: "Mohit Koli — Freelance Web Developer Profile",
-    description: "About Mohit Koli: New Delhi full stack developer (Next.js, React, Laravel) open to freelance work, and author of this site's India hosting and domain guides.",
+    title: "Mohit Koli: Software, Web & App Developer Profile",
+    description: "About Mohit Koli: software developer in New Delhi building websites, Android and iOS apps and custom software, and author of this site's hosting guides.",
     keywords: [
-        "best web developer profile",
-        "best freelancer profile",
         "freelance web developer India",
         "React Next.js expert",
         "PHP Laravel developer",
@@ -53,8 +51,8 @@ export const metadata = {
         canonical: "https://mohitkoli.in/profile",
     },
     openGraph: {
-        title: "Mohit Koli — Freelance Web Developer Profile",
-        description: "About Mohit Koli: New Delhi full stack developer (Next.js, React, Laravel) open to freelance work, and author of this site's India hosting and domain guides.",
+        title: "Mohit Koli: Software, Web & App Developer Profile",
+        description: "About Mohit Koli: software developer in New Delhi building websites, Android and iOS apps and custom software, and author of this site's hosting guides.",
         url: "https://mohitkoli.in/profile",
         type: "profile",
         images: ["/assets/mohit-koli-coding-setup-3.jpg"],
@@ -75,7 +73,7 @@ const profileSchema = {
         "@id": "https://mohitkoli.in/#person",
         name: "Mohit Koli",
         url: "https://mohitkoli.in",
-        jobTitle: "Senior Full Stack Developer",
+        jobTitle: ["Senior Full Stack Developer", "Software Developer"],
         image: "https://mohitkoli.in/assets/mohit-koli-profile-photo.jpg",
         sameAs: [
             "https://github.com/mohit16161600",
@@ -83,6 +81,7 @@ const profileSchema = {
             "https://x.com/mohitko86979490",
             "https://www.instagram.com/mohit12162/",
             "https://www.youtube.com/@rideswithmohit",
+            "https://dev.to/mohit_00777",
         ],
     },
 };
@@ -161,7 +160,7 @@ export default function ProfilePage() {
                                 <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" /></svg>
                             </div>
                             <h2 className="text-xl font-bold text-white">Content Creator</h2>
-                            <p className="text-sm text-gray-400 mb-6">Posting coding tutorials & tech reviews</p>
+                            <p className="text-sm text-gray-400 mb-6">Riding vlogs on my YouTube channel</p>
                             <a href="https://www.youtube.com/@rideswithmohit" target="_blank" rel="noopener noreferrer"
                                 className="mt-auto px-6 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700 transition font-medium w-full">
                                 Visit Channel
@@ -203,7 +202,7 @@ export default function ProfilePage() {
                 <section id="about" className="mb-16">
                     <h2 className={h2}>Who I Am and What I Build</h2>
                     <p className={p}>
-                        I&apos;m Mohit Koli, a <strong className="text-white">Senior Web Developer and Full Stack Engineer</strong> based in New Delhi, India, with three-plus years of professional experience. I build modern websites, dashboards and custom web applications with <strong className="text-white">Next.js, React, PHP and Laravel</strong>, alongside JavaScript, Tailwind CSS, MySQL, REST APIs and technical SEO. I also handle Android and iOS app deployment end to end, from developer account to a live Play Store or App Store listing.
+                        I&apos;m Mohit Koli, a <strong className="text-white">software developer and full stack engineer</strong> based in New Delhi, India, with three-plus years of professional experience. I build websites, Android and iOS apps, dashboards and custom software. On the web I work with <strong className="text-white">Next.js, React, PHP and Laravel</strong>, alongside JavaScript, Tailwind CSS, MySQL, REST APIs and technical SEO. I build mobile apps in <strong className="text-white">React Native</strong>. App publishing is one of my specialities: I take apps from an empty developer account to a live Play Store or App Store listing, whether I built the app or someone else did.
                     </p>
                     <p className={p}>
                         I studied for a B.Tech in Computer Science Engineering at Bhagwan Parshuram Institute of Technology (2019&ndash;2023). My first role was at Danstring Technology (2023&ndash;2024), building and customising website themes and plugins and keeping sites fast, responsive and SEO-friendly. At GPDM Agency LLP (2024&ndash;2025) I worked on custom e-commerce themes, third-party app integrations and storefront performance.
@@ -240,13 +239,8 @@ export default function ProfilePage() {
                         Prices are read from the vendor&apos;s own pricing page before an article is published, and the date they were checked is printed on the article itself &mdash; the hosting guides carry lines such as &ldquo;prices checked on&rdquo; with the exact day. Promotional prices change, and usually revert when a sale ends, so the hosting guides show the renewal rate next to the introductory one. Always confirm the final figure on the vendor&apos;s checkout screen before you pay.
                     </p>
                     <p className={p}>
-                        Some links on this site are affiliate links. If you buy through one, the company pays me a commission and you pay the same price either way. Every paid link is marked with <code className="text-gray-200">rel=&quot;nofollow sponsored&quot;</code>. The programmes currently live are Hostinger, Namecheap, Bluehost and Dynadot; GoDaddy and Shopify are written about here but are not affiliate partners, and no link to either earns anything.
-                    </p>
-                    <p className={p}>
-                        No company has paid for a review, approved a draft or seen an article before publication, and a commission does not move anything up a list. Where a product I earn from is the wrong choice, the article says so. The full details are on the{" "}
-                        <Link href="/affiliate-disclosure" className={a}>affiliate disclosure</Link>{" "}
-                        page. If you spot a price that is out of date, email{" "}
-                        <a href="mailto:contact@mohitkoli.in" className={a}>contact@mohitkoli.in</a>{" "}
+                        If you spot a price that is out of date, email{" "}
+                        <a href="mailto:info@mohitkoli.in" className={a}>info@mohitkoli.in</a>{" "}
                         and I will correct it.
                     </p>
                 </section>
@@ -270,14 +264,15 @@ export default function ProfilePage() {
                 <section id="contact-details">
                     <h2 className={h2}>Freelance Work and Contact</h2>
                     <p className={p}>
-                        I&apos;m available for freelance projects: business websites, website redesigns, SEO-aware development, performance upgrades, dashboards and custom web applications. See the{" "}
-                        <Link href="/services" className={a}>web development services</Link>{" "}
+                        I&apos;m available for freelance projects: business websites, Android and iOS apps, app publishing, custom software, dashboards, redesigns and performance work. See the{" "}
+                        <Link href="/services" className={a}>web, app and software development services</Link>,{" "}
+                        <Link href="/services/app-development" className={a}>app development</Link>{" "}
                         and{" "}
                         <Link href="/services/app-deployment" className={a}>app deployment</Link>{" "}
                         pages for details, or reach me directly:
                     </p>
                     <ul className="list-disc list-inside text-gray-300 space-y-3">
-                        <li><strong className="text-white">Email:</strong> <a href="mailto:contact@mohitkoli.in" className={a}>contact@mohitkoli.in</a></li>
+                        <li><strong className="text-white">Email:</strong> <a href="mailto:info@mohitkoli.in" className={a}>info@mohitkoli.in</a></li>
                         <li><strong className="text-white">Alternate email:</strong> <a href="mailto:mohitkoli12162@gmail.com" className={a}>mohitkoli12162@gmail.com</a></li>
                         <li><strong className="text-white">Phone:</strong> <a href="tel:+918383868837" className={a}>+91 8383868837</a></li>
                         <li><strong className="text-white">Location:</strong> New Delhi, India</li>

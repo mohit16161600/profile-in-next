@@ -1,8 +1,30 @@
 # Mohit Koli — mohitkoli.in
 
-> Full-stack developer based in India. Publishes price-checked guides on web
-> hosting, domains, SEO and eCommerce, with pricing verified against vendor
-> storefronts on the Indian market and dated on each page.
+> Mohit Koli is a software developer in New Delhi, India. The work covers
+> websites, Android and iOS apps, custom software, and publishing apps to the Google
+> Play Store and Apple App Store. The site also publishes price-checked guides
+> on web hosting, domains, SEO and eCommerce for the Indian market.
+
+## About Mohit Koli
+
+- Experience: 3+ years. Danstring Technology (2023-2024), GPDM Agency LLP (2024-2025), Sheopals Pvt Ltd (current).
+- Education: B.Tech in Computer Science Engineering, Bhagwan Parshuram Institute of Technology, 2019-2023.
+- Services: business websites, Android and iOS app development, Play Store and App Store publishing, custom software, CRMs and dashboards, e-commerce, redesign and speed work, technical SEO.
+- Web stack: Next.js, React, Node.js, PHP, Laravel, MySQL.
+- Mobile stack: React Native, for Android and iOS.
+- Contact: info@mohitkoli.in
+
+- [Services](https://mohitkoli.in/services): What each service includes, plus questions to ask before hiring.
+- [App development](https://mohitkoli.in/services/app-development): Android and iOS apps in React Native, with three apps live on Google Play as examples.
+- [App deployment](https://mohitkoli.in/services/app-deployment): Publishing Android and iOS apps, timelines and common rejections.
+- [Sheopals CRM case study](https://mohitkoli.in/projects/sheopals-crm): Custom CRM with role-based access, automation and webhook integrations.
+- [PrimeCare website](https://primecares.co.in/): Live healthcare website, delivered with a three-person product team.
+- [Prime Care app](https://play.google.com/store/apps/details?id=in.co.primecares.app): Patient app on Google Play, built in React Native.
+- [DriftLoad app](https://play.google.com/store/apps/details?id=in.driftload.app): Truck booking app on Google Play, built in React Native.
+- [Driftload Driver app](https://play.google.com/store/apps/details?id=in.driftload.driver): Driver and fleet app on Google Play, built in React Native.
+- [Profile](https://mohitkoli.in/profile): Background, work history and how the guides are researched.
+
+## About the guides
 
 All prices quoted are in INR for the Indian storefront and carry the month they
 were checked. Intro rates and renewal rates are always stated separately,
@@ -48,10 +70,9 @@ because they differ substantially in this category.
 
 ## About
 
-- [Homepage](https://mohitkoli.in): Full-stack developer, freelance, India.
+- [Homepage](https://mohitkoli.in): Software, web and app developer, freelance, India.
 - [Blog index](https://mohitkoli.in/blog): All guides.
 
 ## Note
 
-Affiliate links appear on some pages and are disclosed on those pages. Prices
-change frequently — always confirm on the vendor's own checkout.
+Prices change frequently — always confirm on the vendor's own checkout.

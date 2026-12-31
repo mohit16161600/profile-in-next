@@ -33,20 +33,20 @@ export default function Hero() {
               </span>
               {/* Not "available for new projects" — Mohit is in a full-time role and a public
                   availability badge is a risk at work. The live dot now signals an active site. */}
-              Full Stack Developer · India
+              Software Developer · Web &amp; Mobile Apps
             </div>
 
             <h1 className="hero-item hero-item-2 text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-4 leading-tight tracking-tight">
               Hi, I&apos;m <span className="text-white">Mohit Koli</span>
               <br />
               <span className="text-4xl md:text-5xl lg:text-6xl mt-4 block h-[1.2em]">
-                <Typewriter words={["Web Developer.", "Programmer.", "Senior Coder.", "Full Stack Engineer."]} />
+                <Typewriter words={["Software Developer.", "Web Developer.", "App Developer.", "Full Stack Engineer."]} />
               </span>
             </h1>
 
-            <h2 className="hero-item hero-item-3 text-xl text-gray-400 mb-10 leading-relaxed max-w-2xl mx-auto lg:mx-0 font-normal">
-              I am a <strong>Senior Full Stack Developer</strong> and <strong>Freelance Web Specialist</strong> based in India. I architect scalable ecosystems using <strong>React</strong>, <strong>Next.js</strong>, and <strong>PHP Laravel</strong> to drive digital performance and scale.
-            </h2>
+            <p className="hero-item hero-item-3 text-xl text-gray-400 mb-10 leading-relaxed max-w-2xl mx-auto lg:mx-0 font-normal">
+              I&apos;m a <strong>Senior Software Developer</strong> and <strong>freelancer</strong> based in New Delhi, India. I build websites, <strong>Android and iOS apps</strong>, and custom software, and I publish apps to the Play Store and App Store.
+            </p>
 
             <div className="hero-item hero-item-4 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <Link href="/#projects" className="px-8 py-4 bg-primary-600 text-white rounded-xl font-semibold shadow-lg shadow-primary-600/25 hover:bg-primary-500 hover:scale-105 hover:shadow-primary-600/40 transition-all duration-300 flex items-center justify-center group">
@@ -68,8 +68,8 @@ export default function Hero() {
                 20+ Projects
               </div>
               <div className="flex items-center gap-2">
-                <span className="p-1 rounded-full bg-yellow-500/20 text-yellow-500"><svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg></span>
-                Rated 5/5
+                <span className="p-1 rounded-full bg-yellow-500/20 text-yellow-500"><svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7"></path></svg></span>
+                B.Tech CSE
               </div>
             </div>
           </div>
@@ -84,7 +84,7 @@ export default function Hero() {
               <div className="relative w-full h-full rounded-full border-[6px] border-white/10 shadow-[0_0_50px_rgba(239,68,68,0.2)] overflow-hidden z-10 hover:scale-[1.02] transition-transform duration-500">
                 <Image
                   src="/assets/mohit-koli-profile-photo.jpg"
-                  alt="Mohit Koli - Senior Full Stack Web Developer & Software Programmer India"
+                  alt="Mohit Koli, software developer in New Delhi, India"
                   fill
                   className="object-cover"
                   preload
@@ -110,8 +110,8 @@ export default function Hero() {
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                 </div>
                 <div>
-                  <p className="text-xs text-gray-400 font-medium uppercase tracking-wider">Status</p>
-                  <p className="font-bold text-white">Top Rated</p>
+                  <p className="text-xs text-gray-400 font-medium uppercase tracking-wider">Based in</p>
+                  <p className="font-bold text-white">New Delhi</p>
                 </div>
               </div>
             </div>

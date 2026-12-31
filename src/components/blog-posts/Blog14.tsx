@@ -66,7 +66,7 @@ const personSchema = {
     "CRM Development",
     "Webhook Automation",
   ],
-  email: "contact@mohitkoli.in",
+  email: "info@mohitkoli.in",
   telephone: "+91 8383868837",
 };
 
@@ -210,7 +210,7 @@ export default function Blog14() {
         </p>
         <ul className="list-disc list-inside text-gray-300 space-y-3 mb-4">
           <li><strong>Phone:</strong> <a href="tel:+918383868837" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">+91 8383868837</a></li>
-          <li><strong>Primary Email:</strong> <a href="mailto:contact@mohitkoli.in" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">contact@mohitkoli.in</a></li>
+          <li><strong>Primary Email:</strong> <a href="mailto:info@mohitkoli.in" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">info@mohitkoli.in</a></li>
           <li><strong>Alternate Email:</strong> <a href="mailto:mohitkoli12162@gmail.com" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">mohitkoli12162@gmail.com</a></li>
           <li><strong>Website:</strong> <a href="https://mohitkoli.in" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">mohitkoli.in</a></li>
           <li><strong>GitHub:</strong> <a href="https://github.com/mohit16161600" target="_blank" rel="noopener noreferrer" className="text-primary-400 hover:text-primary-300 underline underline-offset-2">github.com/mohit16161600</a></li>

@@ -18,8 +18,6 @@ export const metadata: Metadata = {
     alternates: {
         canonical: "https://mohitkoli.in/projects/sheopals-crm",
     },
-    // ~100-word case study: too thin to index; still linked and followed.
-    robots: { index: false, follow: true },
     openGraph: {
         title: "Sheopals CRM Case Study | Custom CRM Development by Mohit Koli",
         description:
@@ -141,14 +139,8 @@ const structuredData = {
     headline: "Sheopals CRM Case Study",
     description:
         "A case study covering the design and development of a custom CRM and internal operations dashboard for Sheopals.",
-    author: {
-        "@type": "Person",
-        name: "Mohit Koli",
-    },
-    publisher: {
-        "@type": "Person",
-        name: "Mohit Koli",
-    },
+    author: { "@id": "https://mohitkoli.in/#person" },
+    publisher: { "@id": "https://mohitkoli.in/#person" },
     url: "https://mohitkoli.in/projects/sheopals-crm",
     about: [
         "Custom CRM development",

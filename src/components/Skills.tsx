@@ -18,14 +18,14 @@ export default function Skills() {
               <span className="w-10 h-10 bg-primary-500/20 rounded-xl flex items-center justify-center text-primary-400 mr-4 group-hover:scale-110 transition-transform">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
               </span>
-              Frontend
+              Frontend &amp; Mobile Apps
             </h3>
             <p className="text-sm text-gray-400 leading-relaxed mb-6">
-              Building fast, responsive, and conversion-focused interfaces with modern frontend architecture,
-              reusable component systems, and SEO-friendly page structure.
+              Building fast, responsive websites and Android and iOS apps, with reusable components and
+              SEO-friendly page structure on the web.
             </p>
             <div className="flex flex-wrap gap-2">
-              {['React.js', 'Next.js', 'Tailwind CSS', 'HTML5/CSS3', 'JavaScript (ES6+)', 'TypeScript', 'Responsive Design', 'Framer Motion', 'UI/UX Implementation', 'Semantic HTML'].map((skill) => (
+              {['React Native', 'Android Apps', 'iOS Apps', 'React.js', 'Next.js', 'Tailwind CSS', 'HTML5/CSS3', 'JavaScript (ES6+)', 'TypeScript', 'Responsive Design', 'Framer Motion', 'UI/UX Implementation', 'Semantic HTML'].map((skill) => (
                 <span key={skill} className="px-3 py-1.5 bg-white/5 text-gray-300 rounded-lg text-sm font-medium hover:bg-primary-500/20 hover:text-primary-300 transition-colors border border-white/10">
                   {skill}
                 </span>

@@ -24,8 +24,6 @@ export const metadata: Metadata = {
         "aab signing keystore",
     ],
     alternates: { canonical: CANONICAL },
-    // ~170-word service page: too thin to index; still linked and followed.
-    robots: { index: false, follow: true },
     openGraph: {
         title: "App Deployment Service: Play Store & App Store, Fast",
         description:
@@ -106,6 +104,10 @@ const REJECTIONS = [
 ];
 
 const FAQ = [
+    {
+        q: "Can you build the app as well as publish it?",
+        a: "Yes. I build Android and iOS apps along with the backend and admin panel behind them, then publish them on both stores. If you already have a finished app, you can hire me for the publishing alone.",
+    },
     {
         q: "How fast can my app go live?",
         a: "Preparation takes one to two days. After that it is review time, which is not in anyone's control: Apple reviews most submissions within 24 to 48 hours, and Google Play usually decides in a few days. So an app with an existing developer account is commonly live within three to five days of starting.",
@@ -211,10 +213,10 @@ export default function AppDeploymentPage() {
                         Start your deployment
                     </Link>
                     <a
-                        href="mailto:contact@mohitkoli.in?subject=App%20deployment"
+                        href="mailto:info@mohitkoli.in?subject=App%20deployment"
                         className="inline-flex items-center rounded-xl border border-white/15 px-6 py-3 text-sm font-semibold text-gray-200 hover:border-white/40 hover:text-white"
                     >
-                        contact@mohitkoli.in
+                        info@mohitkoli.in
                     </a>
                 </div>
 
@@ -226,6 +228,18 @@ export default function AppDeploymentPage() {
                             <p className="mt-2 text-gray-400 leading-7">{item.body}</p>
                         </article>
                     ))}
+                </div>
+
+                <div className="mt-16 rounded-2xl border border-primary-500/30 bg-white/[0.03] p-6 md:p-8">
+                    <h2 className="text-2xl font-bold text-white">Do not have the app yet? I build those too</h2>
+                    <p className="mt-4 leading-8 text-gray-300">
+                        I develop Android and iOS apps in React Native, including the backend and admin panel they run on. Having one
+                        developer for the build and the release means store rules on privacy, permissions and test logins
+                        are planned from the start, not discovered in a rejection email.
+                    </p>
+                    <Link href="/services/app-development" className="mt-4 inline-block font-semibold text-primary-400 underline underline-offset-4 hover:text-primary-300">
+                        See the app development service
+                    </Link>
                 </div>
 
                 <h2 className="mt-16 text-3xl font-bold text-white">How the days actually go</h2>
